@@ -197,7 +197,7 @@ export default function RelatoNovo({ abrirGrupo }) {
       </div>
 
       <div className="graph-wrap" style={{ marginTop: 24 }}>
-        <Graph nos={grafo?.nos} arestas={grafo?.arestas} mini={false} onGrupo={abrirGrupo} />
+        <Graph nos={grafo?.nos} arestas={grafo?.arestas} grupos={base?.grupos} mini={false} onGrupo={abrirGrupo} />
         <Legenda completo />
       </div>
     </>
