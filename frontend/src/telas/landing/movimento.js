@@ -106,7 +106,7 @@ export function montarMovimento(root) {
     }
 
     // cards e seções que sobem ao entrar
-    gsap.utils.toArray(root.querySelectorAll('.lp-cab, .lp-rede__quadro, .lp-result__grade > *, .lp-testar__in > *, .lp-fecho__in > *')).forEach((el, i) => {
+    gsap.utils.toArray(root.querySelectorAll('.lp-cab, .lp-result__grade > *, .lp-testar__in > *, .lp-fecho__in > *')).forEach((el, i) => {
       gsap.from(el, {
         y: 32,
         opacity: 0,

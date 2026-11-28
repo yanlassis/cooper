@@ -67,7 +67,7 @@ function distSegmento(px, py, ax, ay, bx, by) {
   return Math.hypot(px - (ax + k * dx), py - (ay + k * dy))
 }
 
-export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escuro', regiaoCheia = false } = {}) {
+export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escuro', regiaoCheia = false, regiao: modoRegiao = '' } = {}) {
   const COR = TEMAS[tema] || TEMAS.escuro
   const ctx = canvas.getContext('2d')
   const rnd = aleatorio(1407)
@@ -99,6 +99,12 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escur
   const animando = () => !reduzido && visivel && !pausado && abaVisivel && nos.length > 0
 
   function regiao() {
+    if (modoRegiao === 'centro') {
+      // hero no estilo do triângulo: o grafo é o objeto central, entre o título e a coluna da direita
+      return largura >= 1024
+        ? { x0: largura * 0.36, x1: largura * 0.68, y0: altura * 0.2, y1: altura * 0.74, alfa: 1 }
+        : { x0: largura * 0.06, x1: largura * 0.94, y0: altura * 0.46, y1: altura * 0.66, alfa: 1 }
+    }
     if (regiaoCheia) {
       const m = Math.min(largura, altura) * 0.08
       return { x0: m, x1: largura - m, y0: m + 16, y1: altura - m, alfa: 1 }

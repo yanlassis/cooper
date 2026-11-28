@@ -51,76 +51,34 @@ export function landingHtml() {
     </header>
 
     <main>
-      <section class="lp-heroi" id="topo" aria-label="Apresentação">
-        <div class="lp-heroi__palco">
-          <h1 class="lp-heroi__tit"><span class="a">O Cooper vê</span> <span class="b">a quadrilha.</span></h1>
-
-          <div class="lp-rolo" aria-label="Três relatos de bancos diferentes que o Cooper liga à mesma quadrilha">
-            <div class="lp-rolo__trilho" id="lp-trilho">
-              <div class="lp-quadro">
-                <div class="lp-relato">
-                  <div class="lp-relato__topo"><span class="lp-relato__banco">Banco do Brasil</span><span class="lp-relato__id">R-118 · Recife</span></div>
-                  <p>Recebeu ligação de quem dizia ser <mark>Rafael, da central de segurança</mark>. Ele passou o <mark>protocolo SEG-40917</mark> e pediu para mover o saldo para uma conta de proteção no <mark>Banco Inter</mark>.</p>
-                  <div class="lp-relato__pe"><span class="lp-tag">R$ 2.480</span><span class="lp-tag">03/10</span></div>
-                </div>
-              </div>
-              <div class="lp-quadro">
-                <div class="lp-relato">
-                  <div class="lp-relato__topo"><span class="lp-relato__banco">Caixa</span><span class="lp-relato__id">R-157 · Belo Horizonte</span></div>
-                  <p>A vítima, 71 anos, conta que o <mark>"Rafael"</mark> sabia o nome completo e parte do CPF. Passou o <mark>protocolo SEG-41388</mark> e a chave aleatória de uma conta no <mark>Banco Inter</mark>.</p>
-                  <div class="lp-relato__pe"><span class="lp-tag">R$ 4.100</span><span class="lp-tag">09/10</span></div>
-                </div>
-              </div>
-              <div class="lp-quadro">
-                <div class="lp-relato">
-                  <div class="lp-relato__topo"><span class="lp-relato__banco">Nubank</span><span class="lp-relato__id">R-203 · Porto Alegre</span></div>
-                  <p>Ligaram dizendo que o cartão foi clonado. O atendente, <mark>Rafael</mark>, pediu um código do SMS e passou o <mark>protocolo SEG-42051</mark>. O Pix caiu numa conta do <mark>Banco Inter</mark>.</p>
-                  <div class="lp-relato__pe"><span class="lp-tag">R$ 1.250</span><span class="lp-tag">17/10</span></div>
-                </div>
-              </div>
-              <div class="lp-quadro lp-quadro--final">
-                <div class="lp-relato">
-                  <div class="lp-relato__topo"><span class="lp-relato__banco">Uma quadrilha · falsa central</span><span class="lp-tag lp-tag--acc">3 relatos</span></div>
-                  <p>Três bancos, três chaves Pix diferentes. O mesmo <b>"Rafael"</b>, o mesmo <b>protocolo SEG-</b> e o mesmo <b>banco de destino</b>. Para o Cooper, é uma quadrilha só.</p>
-                  <div class="lp-relato__pe"><span class="lp-tag lp-tag--risco">quadrilha provável</span><span class="lp-tag">03–17/10</span></div>
-                </div>
-              </div>
+      <section class="lp-vhero" id="topo">
+        <canvas class="lp-vhero__canvas" id="lp-grafo" aria-label="Grafo de relatos de golpe ligados por chave Pix, telefone e perfil"></canvas>
+        <div class="lp-wrap lp-vhero__grade">
+          <div class="lp-vhero__esq">
+            <h1 class="lp-vhero__tit">Relatos soltos.<br />Uma quadrilha.</h1>
+            <p class="lp-vhero__lead">O Cooper lê os relatos das vítimas de golpe no Pix e liga os casos da mesma quadrilha, com a prova de cada ligação.</p>
+            <div class="lp-vhero__ctas">
+              <button type="button" class="lp-b lp-b--cheio" data-ir-app="relato-novo">Testar um relato</button>
+              <a class="lp-b lp-b--contorno" href="/painel" target="_blank" rel="noopener">Abrir o painel</a>
             </div>
           </div>
-
-          <div class="lp-heroi__apoio">
-            <p>Cada banco vê só o golpe do próprio cliente. O Cooper lê os relatos das vítimas, liga os casos da mesma quadrilha e entrega ao analista um dossiê com as provas.</p>
-            <button type="button" class="m-btn m-btn--cheio" data-ir-app="relato-novo">Testar um relato</button>
+          <div class="lp-vhero__dir" aria-label="Para quem é">
+            <p>Para analistas de fraude</p>
+            <p>que recebem o MED 2.0</p>
+            <p>e precisam ligar os casos</p>
           </div>
-          <p class="lp-heroi__contador" aria-live="polite"><b id="lp-cont-n">1 relato lido</b> · <span id="lp-cont-t">um banco, um golpe</span></p>
         </div>
-      </section>
-
-      <section class="lp-sec lp-rede" id="rede">
-        <div class="lp-wrap">
-          <div class="lp-cab">
-            <h2 class="lp-h2">Cada ponto é um relato. <em>Cada linha, uma pista em comum.</em></h2>
-            <p class="lp-texto">Relatos de golpe simulados, já ligados pelo Cooper. Passe o mouse num ponto para ler o relato, ou numa linha para ver a pista que liga os casos. Os pontos podem ser arrastados.</p>
-          </div>
-          <div class="lp-rede__quadro">
-            <canvas class="lp-rede__canvas" id="lp-grafo" aria-label="Grafo de relatos ligados por chave Pix, telefone e traços em comum"></canvas>
-            <button type="button" class="lp-pausa" id="lp-pausa" aria-pressed="false" aria-label="Pausar animação do grafo">
-              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="0.8"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8"/></svg>
-            </button>
-            <div class="lp-info" id="lp-info" role="status" aria-live="polite" hidden></div>
-          </div>
-          <ul class="lp-legenda" aria-label="Legenda do grafo">
-            <li><i class="lp-leg lp-leg--relato"></i>relato de uma vítima</li>
-            <li><i class="lp-leg lp-leg--pista"></i>pista em comum: chave Pix, telefone ou perfil</li>
-            <li><i class="lp-leg lp-leg--laranja"></i>conta laranja provável</li>
-            <li><i class="lp-leg lp-leg--reforco"></i>pista de reforço: nome, frase ou protocolo</li>
-            <li><i class="lp-leg lp-leg--isolado"></i>caso sem quadrilha</li>
-          </ul>
-          <dl class="lp-fatos" id="lp-fatos">
-            <div><dt>relatos analisados</dt><dd data-fato="relatos">—</dd></div>
-            <div><dt>quadrilhas encontradas</dt><dd data-fato="grupos">—</dd></div>
-            <div><dt>dos relatos ligados a alguma quadrilha</dt><dd data-fato="pct">—</dd></div>
-            <div><dt>de prejuízo somado nas quadrilhas</dt><dd data-fato="prejuizo">—</dd></div>
+        <p class="lp-vhero__dica">Passe o mouse num ponto para ler o relato · arraste para mover</p>
+        <button type="button" class="lp-pausa lp-vhero__pausa" id="lp-pausa" aria-pressed="false" aria-label="Pausar animação do grafo">
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="0.8"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8"/></svg>
+        </button>
+        <div class="lp-info" id="lp-info" role="status" aria-live="polite" hidden></div>
+        <div class="lp-wrap lp-vhero__base">
+          <dl class="lp-fatos lp-vhero__fatos" id="lp-fatos">
+            <div><dd data-fato="relatos">—</dd><dt>relatos analisados</dt></div>
+            <div><dd data-fato="grupos">—</dd><dt>quadrilhas encontradas</dt></div>
+            <div><dd data-fato="pct">—</dd><dt>dos relatos ligados</dt></div>
+            <div><dd data-fato="prejuizo">—</dd><dt>de prejuízo somado</dt></div>
           </dl>
         </div>
       </section>

@@ -5,7 +5,6 @@ import { escapeHtml } from '../../escapeHtml.js'
 import { criarGrafoHero } from './grafoHero.js'
 import { criarInfoGrafo } from './infoGrafo.js'
 import { montarMovimento, rolarNumero } from './movimento.js'
-import { montarRolo } from './rolo.js'
 import { landingHtml } from './secoes.js'
 
 const brl = (v) =>
@@ -50,13 +49,10 @@ export async function renderLanding(container, { onAbrirApp }) {
   const $ = (sel) => root.querySelector(sel)
   const reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-  // --- herói: rolo de relatos ---
-  const rolo = montarRolo(root)
-
   // --- rede: grafo real, interativo (arrastar + detalhes de relatos e ligações) ---
   let grafo = null
   const onInfo = criarInfoGrafo($('#lp-info'), { fechar: () => grafo?.fecharInfo() })
-  grafo = criarGrafoHero($('#lp-grafo'), { reduzido, onInfo, tema: 'claro', regiaoCheia: true })
+  grafo = criarGrafoHero($('#lp-grafo'), { reduzido, onInfo, tema: 'claro', regiao: 'centro' })
   const btnPausa = $('#lp-pausa')
   if (reduzido) btnPausa.hidden = true
   btnPausa.addEventListener('click', () => {
@@ -72,7 +68,6 @@ export async function renderLanding(container, { onAbrirApp }) {
 
   const destruir = () => {
     grafo.destruir()
-    rolo.destruir()
     mov.destruir()
     instancia = null
   }
@@ -97,9 +92,8 @@ export async function renderLanding(container, { onAbrirApp }) {
         pct: n.pct_ligados != null ? `${String(n.pct_ligados).replace('.', ',')}%` : '—',
         prejuizo: n.prejuizo_agrupado != null ? brl(n.prejuizo_agrupado) : '—',
       }
-      mov.aoEntrar($('#lp-fatos'), () =>
-        Object.entries(fatos).forEach(([k, v]) => rolarNumero(root.querySelector(`[data-fato="${k}"]`), v))
-      )
+      // os fatos estão na primeira dobra (herói): rolam assim que os dados chegam
+      Object.entries(fatos).forEach(([k, v]) => rolarNumero(root.querySelector(`[data-fato="${k}"]`), v))
       mov.atualizar()
     })
     .catch(() => {
