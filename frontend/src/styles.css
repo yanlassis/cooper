@@ -54,10 +54,10 @@ h1, h2, h3 {
 
 h1 {
   font-family: var(--m-f-display);
-  font-size: 46px;
-  font-weight: 400;
-  letter-spacing: -0.03em;
-  line-height: 1;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
 }
 h2 { font-size: 22px; }
 h3 { font-size: 17px; letter-spacing: -0.02em; font-weight: 600; }

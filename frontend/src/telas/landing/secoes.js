@@ -56,14 +56,13 @@ export function landingHtml() {
         <div class="lp-hero__veu" aria-hidden="true"></div>
         <div class="lp-wrap lp-hero__in">
           <div class="lp-hero__texto">
-            <p class="m-eyebrow lp-hero__eyebrow" data-intro>Pix · MED 2.0 · golpes em rede</p>
             <h1 class="lp-display" data-intro>
               <span class="lp-linha">Relatos soltos.</span>
               <span class="lp-linha"><em>Uma quadrilha.</em></span>
             </h1>
             <p class="lp-hero__lead" data-intro>
-              O Cooper lê o relato de cada vítima, extrai as pistas e liga os casos que repetem a mesma chave Pix,
-              o mesmo telefone ou a mesma conta laranja.
+              O Cooper lê o relato de cada vítima de golpe no Pix, extrai as pistas e liga os casos que repetem
+              a mesma chave, o mesmo telefone ou a mesma conta laranja.
             </p>
             <div class="lp-hero__ctas" data-intro>
               <button type="button" class="m-btn m-btn--cheio" data-ir-app="relato-novo">Testar um relato ${seta}</button>
@@ -89,7 +88,6 @@ export function landingHtml() {
 
       <section class="lp-sec lp-manifesto" id="manifesto">
         <div class="lp-wrap">
-          <p class="m-eyebrow">O problema</p>
           <p class="lp-manifesto__texto" id="lp-manifesto">
             Cada vítima registra o golpe sozinha, num boletim, num banco. Do outro lado, a mesma quadrilha repete
             a chave, o telefone e o roteiro. O Cooper liga os pontos que ninguém está olhando junto.
@@ -106,7 +104,6 @@ export function landingHtml() {
       <section class="lp-sec lp-como" id="como">
         <div class="lp-wrap lp-como__in">
           <div class="lp-como__lado">
-            <p class="m-eyebrow">Como funciona</p>
             <h2 class="lp-h2">Do relato ao dossiê, <em>em três passos.</em></h2>
             <ol class="lp-passos">
               <li class="lp-passo is-ativo" data-passo="0">
@@ -206,7 +203,6 @@ export function landingHtml() {
       <section class="lp-sec lp-result" id="resultados">
         <div class="lp-wrap">
           <div class="lp-cab">
-            <p class="m-eyebrow">Resultados · conjunto de teste</p>
             <h2 class="lp-h2">Precisão que dá <em>para auditar.</em></h2>
           </div>
           <div class="lp-result__grade">
@@ -232,7 +228,6 @@ export function landingHtml() {
       <section class="lp-sec lp-testar" id="testar">
         <div class="lp-wrap lp-testar__in">
           <div>
-            <p class="m-eyebrow">Ao vivo</p>
             <h2 class="lp-h2">Mande um relato. <em>Veja a ligação.</em></h2>
             <p class="lp-texto">Os casos abaixo são relatos de teste. Cada clique chama <code>POST /relatos</code> na API de verdade.</p>
             <div class="lp-casos" role="group" aria-label="Relatos de teste">

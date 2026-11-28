@@ -37,7 +37,7 @@
 }
 
 .lp em {
-  font-style: italic;
+  font-style: normal;
 }
 
 .lp code {
@@ -52,11 +52,12 @@
 /* ---------- títulos ---------- */
 .lp-display {
   font-family: var(--m-f-display);
-  font-weight: 400;
-  font-size: clamp(52px, 7vw, 108px);
-  line-height: 0.96;
-  letter-spacing: -0.035em;
+  font-weight: 600;
+  font-size: clamp(46px, 6.4vw, 96px);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
   color: #fff;
+  text-wrap: balance;
 }
 
 .lp-display .lp-linha {
@@ -64,27 +65,30 @@
 }
 
 .lp-display em {
+  font-style: normal;
   color: var(--m-cobalto-luz);
 }
 
 .lp-h2 {
   font-family: var(--m-f-display);
-  font-weight: 400;
-  font-size: clamp(40px, 5.2vw, 72px);
-  line-height: 1;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  font-size: clamp(34px, 4.2vw, 58px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
   color: var(--m-tinta);
-  margin-top: 16px;
+  text-wrap: balance;
 }
 
 .lp-h2 em {
-  color: var(--m-cobalto);
+  font-style: normal;
+  color: #6b7789;
 }
 
 .lp-texto {
   color: var(--m-grafite);
   max-width: 46ch;
-  margin-top: 28px;
+  margin-top: 24px;
+  text-wrap: pretty;
 }
 
 /* ---------- nav ---------- */
@@ -187,13 +191,9 @@
   max-width: 720px;
 }
 
-.lp-hero__eyebrow {
-  color: var(--m-sobre-tinta-fraco);
-  margin-bottom: 28px;
-}
-
 .lp-hero__lead {
-  margin-top: 32px;
+  margin-top: 28px;
+  text-wrap: pretty;
   max-width: 29em;
   font-size: clamp(17px, 1.35vw, 20px);
   line-height: 1.5;
@@ -303,11 +303,12 @@
 
 /* manifesto */
 .lp-manifesto__texto {
-  margin-top: 24px;
   font-family: var(--m-f-display);
-  font-size: clamp(32px, 4.3vw, 62px);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  font-weight: 500;
+  font-size: clamp(28px, 3.5vw, 50px);
+  line-height: 1.14;
+  letter-spacing: -0.035em;
+  text-wrap: pretty;
   max-width: 1050px;
 }
 
@@ -319,7 +320,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0;
-  margin: 64px 0 0;
+  margin: 56px 0 0;
   border-top: 1px solid var(--m-linha);
 }
 
@@ -335,10 +336,11 @@
 .lp-fatos dd {
   order: -1;
   margin: 0;
-  font-family: var(--m-f-mono);
-  font-size: clamp(28px, 3vw, 40px);
-  font-weight: 500;
-  letter-spacing: -0.04em;
+  font-family: var(--m-f-display);
+  font-size: clamp(30px, 3.2vw, 44px);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
   line-height: 1.1;
   color: var(--m-tinta);
 }
@@ -368,7 +370,7 @@
 
 .lp-passos {
   list-style: none;
-  margin: 40px 0 0;
+  margin: 36px 0 0;
   padding: 0;
   display: grid;
   gap: 4px;
@@ -395,16 +397,19 @@
 }
 
 .lp-passo__n {
-  font-family: var(--m-f-mono);
-  font-size: 13px;
+  font-family: var(--m-f-display);
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
   color: var(--m-cobalto);
-  padding-top: 4px;
+  padding-top: 3px;
 }
 
 .lp-passo h3 {
-  font-size: 20px;
+  font-family: var(--m-f-display);
+  font-size: 21px;
   font-weight: 600;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 .lp-passo p {
@@ -646,10 +651,10 @@
 
 .lp-dossie h4 {
   font-family: var(--m-f-display);
-  font-weight: 400;
-  font-size: 32px;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
 }
 
 .lp-dossie__nums {
@@ -667,10 +672,11 @@
 }
 
 .lp-dossie__nums strong {
-  font-family: var(--m-f-mono);
+  font-family: var(--m-f-display);
   font-size: 22px;
-  font-weight: 500;
-  letter-spacing: -0.04em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
 }
 
 .lp-dossie__nums span {
@@ -738,9 +744,10 @@
 }
 
 .lp-card-escuro h3 {
+  font-family: var(--m-f-display);
   font-size: 22px;
-  font-weight: 500;
-  letter-spacing: -0.02em;
+  font-weight: 600;
+  letter-spacing: -0.03em;
   margin-top: 6px;
 }
 
@@ -754,7 +761,8 @@
 
 .lp-num-grande {
   font-family: var(--m-f-display);
-  font-size: clamp(96px, 11vw, 160px);
+  font-weight: 600;
+  font-size: clamp(88px, 9vw, 136px);
   line-height: 0.9;
   letter-spacing: -0.04em;
   color: var(--m-cobalto-luz);
@@ -782,10 +790,11 @@
 }
 
 .lp-stat strong {
-  font-family: var(--m-f-mono);
+  font-family: var(--m-f-display);
   font-size: clamp(40px, 4.2vw, 60px);
-  font-weight: 500;
-  letter-spacing: -0.05em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
   line-height: 1;
 }
 
@@ -1124,14 +1133,16 @@
 
 .lp-fecho__tit {
   font-family: var(--m-f-display);
-  font-weight: 400;
-  font-size: clamp(46px, 6.6vw, 104px);
-  line-height: 0.98;
-  letter-spacing: -0.035em;
-  max-width: 13ch;
+  font-weight: 600;
+  font-size: clamp(42px, 6vw, 88px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  max-width: 14ch;
+  text-wrap: balance;
 }
 
 .lp-fecho__tit em {
+  font-style: normal;
   color: var(--m-cobalto-luz);
 }
 
