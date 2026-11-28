@@ -57,20 +57,29 @@ _FONTE: Counter = Counter()
 
 @lru_cache(maxsize=1)
 def _extracoes() -> dict[str, Extracao]:
+    """Extração do LLM (cache/extracao/). O que faltar no cache cai na regex, lida do texto.
+
+    O gabarito (oráculo) só entra com COOPER_ORACULO=1, para desenvolvimento: a demo nunca o usa.
+    """
     out = {}
+    usar_oraculo = os.environ.get("COOPER_ORACULO") == "1"
+    rel = _relatos()
     oraculo = None
     for r in _ids():
         p = CACHE_EXTRACAO / f"{r}.json"
         if p.exists():
             out[r] = Extracao(**json.loads(p.read_text()))
             _FONTE["cache"] += 1
-        else:
+        elif usar_oraculo:
             if oraculo is None:
                 from dados.oraculo import carregar_gabarito, extracao
-                por = {f["id"]: f for f in carregar_gabarito()["relatos"]}
-                oraculo = (por, extracao)
+                oraculo = ({f["id"]: f for f in carregar_gabarito()["relatos"]}, extracao)
             out[r] = oraculo[1](oraculo[0][r])
             _FONTE["oraculo"] += 1
+        else:
+            from .regex_base import extrair
+            out[r] = extrair(r, rel[r].texto)
+            _FONTE["regex"] += 1
     return out
 
 
