@@ -39,7 +39,7 @@ export function landingHtml() {
   <div class="lp">
     <header class="lp-nav" id="lp-nav">
       <div class="lp-wrap lp-nav__in">
-        ${marcaHtml({ attrs: 'href="#topo" aria-label="Cooper, início"', traco: 'currentColor', pontos: '#6f86ff' })}
+        ${marcaHtml({ attrs: 'href="#topo" aria-label="Cooper, início"', traco: 'currentColor', pontos: '#2a45e0' })}
         <nav class="lp-nav__links" aria-label="Seções">
           <a class="m-link" href="#como">Como funciona</a>
           <a class="m-link" href="#resultados">Resultados</a>
@@ -51,39 +51,64 @@ export function landingHtml() {
     </header>
 
     <main>
-      <section class="lp-hero" id="topo">
-        <canvas class="lp-hero__grafo" id="lp-grafo" aria-hidden="true"></canvas>
-        <div class="lp-hero__veu" aria-hidden="true"></div>
-        <div class="lp-wrap lp-hero__in">
-          <div class="lp-hero__texto">
-            <h1 class="lp-display" data-intro>
-              <span class="lp-linha">Relatos soltos.</span>
-              <span class="lp-linha"><em>Uma quadrilha.</em></span>
-            </h1>
-            <p class="lp-hero__lead" data-intro>
-              O Cooper lê o relato de cada vítima de golpe no Pix, extrai as pistas e liga os casos que repetem
-              a mesma chave, o mesmo telefone ou a mesma conta laranja.
-            </p>
-            <div class="lp-hero__ctas" data-intro>
-              <button type="button" class="m-btn m-btn--cheio" data-ir-app="relato-novo">Testar um relato ${seta}</button>
-              <a class="m-btn m-btn--vidro" href="#como">Ver como funciona</a>
+      <section class="lp-heroi" id="topo" aria-label="Apresentação">
+        <div class="lp-heroi__palco">
+          <h1 class="lp-heroi__tit"><span class="a">O Cooper vê</span> <span class="b">a quadrilha.</span></h1>
+
+          <div class="lp-rolo" aria-label="Três relatos de bancos diferentes que o Cooper liga à mesma quadrilha">
+            <div class="lp-rolo__trilho" id="lp-trilho">
+              <div class="lp-quadro">
+                <div class="lp-relato">
+                  <div class="lp-relato__topo"><span class="lp-relato__banco">Banco do Brasil</span><span class="lp-relato__id">R-118 · Recife</span></div>
+                  <p>Recebeu ligação de quem dizia ser <mark>Rafael, da central de segurança</mark>. Ele passou o <mark>protocolo SEG-40917</mark> e pediu para mover o saldo para uma conta de proteção no <mark>Banco Inter</mark>.</p>
+                  <div class="lp-relato__pe"><span class="lp-tag">R$ 2.480</span><span class="lp-tag">03/10</span></div>
+                </div>
+              </div>
+              <div class="lp-quadro">
+                <div class="lp-relato">
+                  <div class="lp-relato__topo"><span class="lp-relato__banco">Caixa</span><span class="lp-relato__id">R-157 · Belo Horizonte</span></div>
+                  <p>A vítima, 71 anos, conta que o <mark>"Rafael"</mark> sabia o nome completo e parte do CPF. Passou o <mark>protocolo SEG-41388</mark> e a chave aleatória de uma conta no <mark>Banco Inter</mark>.</p>
+                  <div class="lp-relato__pe"><span class="lp-tag">R$ 4.100</span><span class="lp-tag">09/10</span></div>
+                </div>
+              </div>
+              <div class="lp-quadro">
+                <div class="lp-relato">
+                  <div class="lp-relato__topo"><span class="lp-relato__banco">Nubank</span><span class="lp-relato__id">R-203 · Porto Alegre</span></div>
+                  <p>Ligaram dizendo que o cartão foi clonado. O atendente, <mark>Rafael</mark>, pediu um código do SMS e passou o <mark>protocolo SEG-42051</mark>. O Pix caiu numa conta do <mark>Banco Inter</mark>.</p>
+                  <div class="lp-relato__pe"><span class="lp-tag">R$ 1.250</span><span class="lp-tag">17/10</span></div>
+                </div>
+              </div>
+              <div class="lp-quadro lp-quadro--final">
+                <div class="lp-relato">
+                  <div class="lp-relato__topo"><span class="lp-relato__banco">Uma quadrilha · falsa central</span><span class="lp-tag lp-tag--acc">3 relatos</span></div>
+                  <p>Três bancos, três chaves Pix diferentes. O mesmo <b>"Rafael"</b>, o mesmo <b>protocolo SEG-</b> e o mesmo <b>banco de destino</b>. Para o Cooper, é uma quadrilha só.</p>
+                  <div class="lp-relato__pe"><span class="lp-tag lp-tag--risco">quadrilha provável</span><span class="lp-tag">03–17/10</span></div>
+                </div>
+              </div>
             </div>
           </div>
+
+          <div class="lp-heroi__apoio">
+            <p>Cada banco vê só o golpe do próprio cliente. O Cooper lê os relatos das vítimas, liga os casos da mesma quadrilha e entrega ao analista um dossiê com as provas.</p>
+            <button type="button" class="m-btn m-btn--cheio" data-ir-app="relato-novo">Testar um relato</button>
+          </div>
+          <p class="lp-heroi__contador" aria-live="polite"><b id="lp-cont-n">1 relato lido</b> · <span id="lp-cont-t">um banco, um golpe</span></p>
         </div>
-        <div class="lp-wrap lp-hero__base" data-intro>
-          <button type="button" class="lp-pausa" id="lp-pausa" aria-pressed="false" aria-label="Pausar animação do grafo">
-            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="0.8"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8"/></svg>
-          </button>
-        </div>
-        <div class="lp-info" id="lp-info" role="status" aria-live="polite" hidden></div>
       </section>
 
-      <section class="lp-sec lp-manifesto" id="manifesto">
+      <section class="lp-sec lp-rede" id="rede">
         <div class="lp-wrap">
-          <p class="lp-manifesto__texto" id="lp-manifesto">
-            Cada vítima registra o golpe sozinha, num boletim, num banco. Do outro lado, a mesma quadrilha repete
-            a chave, o telefone e o roteiro. O Cooper liga os pontos que ninguém está olhando junto.
-          </p>
+          <div class="lp-cab">
+            <h2 class="lp-h2">Cada ponto é um relato. <em>Cada linha, uma pista em comum.</em></h2>
+            <p class="lp-texto">O conjunto de teste, ligado pelo Cooper. Arraste os pontos e passe o mouse para ver o relato, a chave ou a ligação.</p>
+          </div>
+          <div class="lp-rede__quadro">
+            <canvas class="lp-rede__canvas" id="lp-grafo" aria-label="Grafo de relatos ligados por chave Pix, telefone e traços em comum"></canvas>
+            <button type="button" class="lp-pausa" id="lp-pausa" aria-pressed="false" aria-label="Pausar animação do grafo">
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="0.8"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8"/></svg>
+            </button>
+            <div class="lp-info" id="lp-info" role="status" aria-live="polite" hidden></div>
+          </div>
           <dl class="lp-fatos" id="lp-fatos">
             <div><dt>relatos no conjunto de teste</dt><dd data-fato="relatos">—</dd></div>
             <div><dt>quadrilhas encontradas</dt><dd data-fato="grupos">—</dd></div>
@@ -247,12 +272,12 @@ export function landingHtml() {
           <h2 class="lp-fecho__tit">Ligue o próximo relato <em>antes</em> da próxima vítima.</h2>
           <div class="lp-hero__ctas">
             <button type="button" class="m-btn m-btn--cheio" data-ir-app="relato-novo">Testar um relato ${seta}</button>
-            <a class="m-btn m-btn--vidro" href="/painel" target="_blank" rel="noopener">Abrir o painel ↗</a>
+            <a class="lp-link" href="/painel" target="_blank" rel="noopener">Abrir o painel ↗</a>
           </div>
         </div>
         <footer class="lp-wrap lp-rodape">
           <div class="lp-rodape__in">
-            ${marcaHtml({ attrs: 'href="#topo"', traco: 'currentColor', pontos: '#6f86ff' })}
+            ${marcaHtml({ attrs: 'href="#topo"', traco: 'currentColor', pontos: '#2a45e0' })}
             <span>Protótipo com dados sintéticos · 2026</span>
           </div>
         </footer>
