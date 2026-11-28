@@ -32,7 +32,9 @@
   --r-pill: 999px;
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --font: 'Geist', Inter, 'Segoe UI', system-ui, sans-serif;
+  --font: var(--m-f-sans);
+  --font-display: var(--m-f-display);
+  --font-mono: var(--m-f-mono);
 }
 
 * {
@@ -101,10 +103,11 @@ input:focus-visible {
 }
 
 .cooper-headline {
-  font-size: clamp(26px, 2.3vw, 34px);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
+  font-family: var(--font-display);
+  font-size: clamp(36px, 3.4vw, 52px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 
 .cooper-title-lead {
@@ -267,8 +270,11 @@ input:focus-visible {
 }
 
 .cooper-sidebar {
-  background: var(--surface);
-  border-right: 1px solid var(--line-soft);
+  background: var(--m-tinta);
+  color: var(--m-sobre-tinta);
+  position: sticky;
+  top: 0;
+  height: 100vh;
   padding: 24px 16px;
   display: flex;
   flex-direction: column;
@@ -289,8 +295,16 @@ input:focus-visible {
 .cooper-marca__nome {
   font-size: 22px;
   font-weight: 600;
-  letter-spacing: -0.05em;
-  color: var(--ink);
+  letter-spacing: -0.055em;
+  color: #fff;
+}
+
+.cooper-marca svg {
+  transition: transform 400ms var(--m-ease-out);
+}
+
+.cooper-marca:hover svg {
+  transform: rotate(-12deg);
 }
 
 .cooper-nav {
@@ -303,7 +317,7 @@ input:focus-visible {
   appearance: none;
   border: none;
   background: transparent;
-  color: var(--muted);
+  color: #b7c0d0;
   font-size: 14px;
   font-weight: 500;
   text-align: left;
@@ -318,26 +332,41 @@ input:focus-visible {
 }
 
 .cooper-nav__item:hover {
-  background: rgba(255, 255, 255, 0.7);
-  color: var(--ink);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
 }
 
 .cooper-nav__item.is-active {
-  background: var(--ink);
-  color: var(--paper);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
 }
 
 .cooper-nav__badge {
-  font-size: 13px;
-  opacity: 0.65;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.55;
 }
 
 .cooper-sidebar__rodape {
   margin-top: auto;
   padding: 14px 10px 0;
-  border-top: 1px solid var(--line-soft);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   font-size: 13px;
-  color: var(--muted);
+  color: var(--m-sobre-tinta-fraco);
+}
+
+.cooper-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cooper-sidebar .cooper-link {
+  color: var(--m-sobre-tinta);
+}
+
+.cooper-sidebar .cooper-link:hover:not(:disabled) {
+  color: #fff;
 }
 
 .cooper-main {

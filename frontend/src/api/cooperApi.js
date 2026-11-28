@@ -35,6 +35,17 @@ export async function buscarMetricas() {
   }
 }
 
+export async function buscarGrupos(modo = 'completo') {
+  try {
+    const data = await fetchJsonComTimeout(`${API_BASE}/grupos?modo=${encodeURIComponent(modo)}`)
+    return { data, origem: 'api' }
+  } catch (err) {
+    console.warn('[Cooper] API indisponível para GET /grupos, usando mock:', err.message)
+    const data = await fetchJsonComTimeout(`/mock/grupos_${modo === 'chave' ? 'chave' : 'completo'}.json`)
+    return { data, origem: 'mock', erroApi: err.message }
+  }
+}
+
 export async function verificarSaude() {
   try {
     return await fetchJsonComTimeout(`${API_BASE}/saude`, {}, 3000)
