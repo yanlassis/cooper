@@ -71,19 +71,11 @@ export function landingHtml() {
           </div>
         </div>
         <div class="lp-wrap lp-hero__base" data-intro>
-          <div class="lp-vidro lp-status">
-            <span class="m-ponto-vivo is-off" id="lp-status-ponto"></span>
-            <span id="lp-status-txt">Conectando à API…</span>
-          </div>
-          <div class="lp-vidro lp-legenda" aria-live="polite">
-            <span class="lp-legenda__rot">Em destaque</span>
-            <span class="lp-legenda__nome" id="lp-legenda-nome">—</span>
-            <span class="lp-legenda__val" id="lp-legenda-val"></span>
-            <button type="button" class="lp-pausa" id="lp-pausa" aria-pressed="false" aria-label="Pausar animação do grafo">
-              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="0.8"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8"/></svg>
-            </button>
-          </div>
+          <button type="button" class="lp-pausa" id="lp-pausa" aria-pressed="false" aria-label="Pausar animação do grafo">
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="0.8"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8"/></svg>
+          </button>
         </div>
+        <div class="lp-info" id="lp-info" role="status" aria-live="polite" hidden></div>
       </section>
 
       <section class="lp-sec lp-manifesto" id="manifesto">

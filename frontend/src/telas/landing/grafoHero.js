@@ -1,14 +1,17 @@
 // Grafo do hero: os nós e arestas reais de GET /grupos (x, y vêm do backend) desenhados em canvas 2D.
-// Relatos começam soltos, as arestas acendem grupo a grupo até fechar as quadrilhas; depois pulsos
-// correm pelas ligações, o grupo em destaque gira e, de tempos em tempos, um relato novo chega e se liga.
+// Relatos começam soltos e as arestas acendem grupo a grupo até fechar as quadrilhas; depois pulsos
+// correm pelas ligações e, de tempos em tempos, um relato novo chega e se liga.
+// Interação: passar o mouse destaca um relato/ligação e pede os detalhes (onInfo); clicar fixa;
+// arrastar move a bolinha (as conexões acompanham). No toque, só tap (não trava a rolagem).
 // Sem WebGL; para quando sai da tela, com a aba oculta, no botão de pausa e com reduced-motion.
 
 const COR = {
   aresta: 'rgba(111, 134, 255, 0.26)',
   arestaForte: 'rgba(140, 158, 255, 0.85)',
+  arestaFoco: '#c9d3ff',
   relato: 'rgba(201, 209, 221, 0.78)',
   relatoForte: '#ffffff',
-  isolado: 'rgba(133, 145, 166, 0.32)',
+  isolado: 'rgba(133, 145, 166, 0.45)',
   hub: '#2a45e0',
   hubBorda: '#6f86ff',
   risco: '#e5675f',
@@ -21,6 +24,8 @@ const T_ENTRE_GRUPOS = 0.65
 const T_LIGAR = 1.5
 const T_DESTAQUE = 3.4
 const T_NOVO = 7.5
+const RAIO_TOQUE_NO = 14
+const RAIO_TOQUE_ARESTA = 6
 
 const ease = (t) => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3)
 const lerp = (a, b, t) => a + (b - a) * t
@@ -33,7 +38,15 @@ function aleatorio(semente) {
   }
 }
 
-export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
+function distSegmento(px, py, ax, ay, bx, by) {
+  const dx = bx - ax
+  const dy = by - ay
+  const L = dx * dx + dy * dy || 1
+  const k = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / L))
+  return Math.hypot(px - (ax + k * dx), py - (ay + k * dy))
+}
+
+export function criarGrafoHero(canvas, { onInfo, reduzido = false } = {}) {
   const ctx = canvas.getContext('2d')
   const rnd = aleatorio(1407)
   let largura = 0
@@ -56,7 +69,12 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
   let novo = null
   let proximoNovo = 0
 
-  const rodando = () => !reduzido && visivel && !pausado && abaVisivel && nos.length > 0
+  // interação
+  let foco = null // { tipo: 'no' | 'aresta', alvo }
+  let fixo = false // foco fixado por clique
+  let arraste = null // { no, dx, dy, moveu, pointerId }
+
+  const animando = () => !reduzido && visivel && !pausado && abaVisivel && nos.length > 0
 
   function regiao() {
     const largo = largura >= 900
@@ -76,8 +94,14 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
     const offY = r.y0 + ((r.y1 - r.y0) - (maxY - minY) * escala) / 2
     const espalhar = Math.min(largura, altura) * 0.16
     nos.forEach((n) => {
-      n.tx = offX + (n.x - minX) * escala
-      n.ty = offY + (n.y - minY) * escala
+      if (n.fx != null) {
+        // posição escolhida pelo usuário, guardada relativa à tela (sobrevive a resize)
+        n.tx = n.fx * largura
+        n.ty = n.fy * altura
+      } else {
+        n.tx = offX + (n.x - minX) * escala
+        n.ty = offY + (n.y - minY) * escala
+      }
       n.sx = n.tx + (n.jx - 0.5) * espalhar * 2
       n.sy = n.ty + (n.jy - 0.5) * espalhar * 2
     })
@@ -113,6 +137,9 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
       if (!a.b.grupo_id && a.a.grupo_id) a.b.grupo_id = a.a.grupo_id
       if (!a.a.grupo_id && a.b.grupo_id) a.a.grupo_id = a.b.grupo_id
     })
+    nos.forEach((n) => {
+      n.grau = arestas.filter((a) => a.a === n || a.b === n).length
+    })
     hubsPorGrupo = new Map()
     nos.filter((n) => n.hub && n.grupo_id).forEach((n) => {
       if (!hubsPorGrupo.has(n.grupo_id)) hubsPorGrupo.set(n.grupo_id, [])
@@ -125,29 +152,20 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
     tFormado = T_INICIO + Math.max(0, grupos.length - 1) * T_ENTRE_GRUPOS + T_LIGAR
     proximoNovo = tFormado + 2.2
     t = reduzido ? tFormado + 1 : 0
+    destaque = 0
     posicionar()
-    if (reduzido) {
-      trocarDestaque(0)
-      desenhar()
-    } else {
-      iniciar()
-    }
-  }
-
-  function trocarDestaque(i) {
-    if (!grupos.length) return
-    destaque = ((i % grupos.length) + grupos.length) % grupos.length
-    const g = rotuloGrupo.get(grupos[destaque])
-    if (g && onDestaque) onDestaque(g)
+    if (reduzido) desenhar()
+    else iniciar()
   }
 
   function posNo(n) {
-    if (n.hub) return [n.tx, n.ty]
+    if (n.hub || n.solto) return [n.tx, n.ty]
     const p = ease((t - n.inicioLigar) / T_LIGAR)
     return [lerp(n.sx, n.tx, p), lerp(n.sy, n.ty, p)]
   }
 
   function alfaNo(n) {
+    if (n.solto) return 1
     if (n.hub) return ease((t - n.inicioLigar) / 0.5)
     return ease((t - n.entra) / 0.6)
   }
@@ -170,25 +188,48 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
     }
   }
 
+  // ---------- foco e vizinhança ----------
+  function grupoEmFoco() {
+    if (!foco) return grupos[destaque]
+    if (foco.tipo === 'no') return foco.alvo.grupo_id || null
+    return foco.alvo.a.grupo_id || foco.alvo.b.grupo_id || null
+  }
+
+  function arestaLigadaAoFoco(a) {
+    if (!foco) return false
+    if (foco.tipo === 'aresta') return foco.alvo === a
+    return a.a === foco.alvo || a.b === foco.alvo
+  }
+
+  function noLigadoAoFoco(n) {
+    if (!foco) return false
+    if (foco.tipo === 'aresta') return foco.alvo.a === n || foco.alvo.b === n
+    if (foco.alvo === n) return true
+    return arestas.some((a) => (a.a === foco.alvo && a.b === n) || (a.b === foco.alvo && a.a === n))
+  }
+
   function desenhar() {
     ctx.clearRect(0, 0, largura, altura)
     if (!nos.length) return
     const r = regiao()
-    ctx.globalAlpha = r.alfa
-    const gDest = grupos[destaque]
+    const alfaBase = foco ? Math.max(r.alfa, 0.9) : r.alfa
+    ctx.globalAlpha = alfaBase
+    const gDest = grupoEmFoco()
 
     // arestas
     arestas.forEach((a) => {
-      const inicio = a.a.inicioLigar ?? T_INICIO
+      const inicio = a.a.solto || a.b.solto ? -99 : a.a.inicioLigar ?? T_INICIO
       const p = ease((t - inicio - 0.15) / (T_LIGAR - 0.15))
       if (p <= 0) return
       const [ax, ay] = posNo(a.a)
       const [bx, by] = posNo(a.b)
-      const forte = gDest && a.a.grupo_id === gDest
+      const noFoco = arestaLigadaAoFoco(a)
+      const forte = noFoco || (gDest && a.a.grupo_id === gDest)
       ctx.beginPath()
       ctx.setLineDash(a.tipo === 'traco' ? [3, 4] : [])
-      ctx.strokeStyle = forte ? COR.arestaForte : COR.aresta
-      ctx.lineWidth = forte ? 1.3 : 1
+      ctx.strokeStyle = noFoco ? COR.arestaFoco : forte ? COR.arestaForte : COR.aresta
+      ctx.lineWidth = noFoco ? 2 : forte ? 1.3 : 1
+      ctx.globalAlpha = foco && !forte ? alfaBase * 0.45 : alfaBase
       ctx.moveTo(ax, ay)
       ctx.lineTo(lerp(ax, bx, p), lerp(ay, by, p))
       ctx.stroke()
@@ -199,10 +240,9 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
         const f = ((t / periodo + a.fase) % 1 + 1) % 1
         ctx.beginPath()
         ctx.fillStyle = COR.pulso
-        ctx.globalAlpha = r.alfa * (forte ? 0.95 : 0.45) * Math.sin(f * Math.PI)
+        ctx.globalAlpha = alfaBase * (forte ? 0.95 : 0.45) * Math.sin(f * Math.PI)
         ctx.arc(lerp(ax, bx, f), lerp(ay, by, f), forte ? 1.8 : 1.3, 0, Math.PI * 2)
         ctx.fill()
-        ctx.globalAlpha = r.alfa
       }
     })
     ctx.setLineDash([])
@@ -212,47 +252,58 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
       const alfa = alfaNo(n)
       if (alfa <= 0) return
       const [x, y] = posNo(n)
-      const forte = gDest && n.grupo_id === gDest
-      ctx.globalAlpha = r.alfa * alfa
+      const ehFoco = foco?.tipo === 'no' && foco.alvo === n
+      const vizinho = noLigadoAoFoco(n)
+      const forte = vizinho || (gDest && n.grupo_id === gDest)
+      ctx.globalAlpha = alfaBase * alfa * (foco && !forte ? 0.5 : 1)
+
+      if (ehFoco) {
+        ctx.beginPath()
+        ctx.strokeStyle = COR.relatoForte
+        ctx.lineWidth = 1.5
+        ctx.arc(x, y, n.hub ? 12 : 9, 0, Math.PI * 2)
+        ctx.stroke()
+      }
       if (n.hub) {
-        if (forte) {
+        if (forte && !reduzido) {
           const onda = (t % 2.4) / 2.4
           ctx.beginPath()
           ctx.strokeStyle = COR.hubBorda
-          ctx.globalAlpha = r.alfa * alfa * (1 - onda) * 0.7
+          const a0 = ctx.globalAlpha
+          ctx.globalAlpha = a0 * (1 - onda) * 0.7
           ctx.lineWidth = 1
           ctx.arc(x, y, 7 + onda * 16, 0, Math.PI * 2)
           ctx.stroke()
-          ctx.globalAlpha = r.alfa * alfa
+          ctx.globalAlpha = a0
         }
         ctx.beginPath()
         ctx.fillStyle = COR.hub
         ctx.strokeStyle = n.status === 'laranja_provavel' ? COR.risco : COR.hubBorda
         ctx.lineWidth = 1.5
-        ctx.arc(x, y, forte ? 6.5 : 5.5, 0, Math.PI * 2)
+        ctx.arc(x, y, ehFoco ? 7.5 : forte ? 6.5 : 5.5, 0, Math.PI * 2)
         ctx.fill()
         ctx.stroke()
       } else {
         ctx.beginPath()
-        ctx.fillStyle = !n.grupo_id ? COR.isolado : forte ? COR.relatoForte : COR.relato
-        ctx.arc(x, y, !n.grupo_id ? 2.6 : forte ? 3.8 : 3.2, 0, Math.PI * 2)
+        ctx.fillStyle = ehFoco || vizinho ? COR.relatoForte : !n.grupo_id ? COR.isolado : forte ? COR.relatoForte : COR.relato
+        ctx.arc(x, y, ehFoco ? 5 : !n.grupo_id ? 2.8 : forte ? 3.8 : 3.2, 0, Math.PI * 2)
         ctx.fill()
       }
     })
 
-    // rótulo do grupo em destaque, ao lado do hub
+    // rótulo do grupo em destaque/foco, acima do cluster
     if (gDest && t > tFormado) {
       const hub = (hubsPorGrupo.get(gDest) || [])[0]
       const g = rotuloGrupo.get(gDest)
       if (hub && g) {
-        ctx.globalAlpha = r.alfa * 0.95
+        ctx.globalAlpha = alfaBase * 0.95
         ctx.font = '500 11px "Geist Mono", ui-monospace, monospace'
-        ctx.fillStyle = COR.rotulo
         const texto = `${g.id} · ${g.n_relatos} relatos`
         const lt = ctx.measureText(texto).width
-        // acima do cluster: o hub mais alto do grupo
-        const topo = Math.min(...nos.filter((n) => n.grupo_id === gDest).map((n) => n.ty))
-        const xT = Math.min(Math.max(hub.tx - lt / 2, 8), largura - lt - 8)
+        const membros = nos.filter((n) => n.grupo_id === gDest)
+        const topo = Math.min(...membros.map((n) => posNo(n)[1]))
+        const xC = membros.reduce((s, n) => s + posNo(n)[0], 0) / membros.length
+        const xT = Math.min(Math.max(xC - lt / 2, 8), largura - lt - 8)
         const yT = Math.max(topo - 26, 12)
         ctx.fillStyle = 'rgba(12, 20, 36, 0.85)'
         ctx.strokeStyle = 'rgba(111, 134, 255, 0.45)'
@@ -273,6 +324,7 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
       const x = lerp(novo.x0, novo.x1, p)
       const y = lerp(novo.y0, novo.y1, p)
       const some = dt > 3.2 ? 1 - ease((dt - 3.2) / 0.8) : 1
+      const [hx, hy] = posNo(novo.hub)
       ctx.globalAlpha = r.alfa * some
       if (dt > 1.4) {
         const pl = ease((dt - 1.4) / 0.5)
@@ -280,7 +332,7 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
         ctx.strokeStyle = COR.arestaForte
         ctx.lineWidth = 1.4
         ctx.moveTo(x, y)
-        ctx.lineTo(lerp(x, novo.hub.tx, pl), lerp(y, novo.hub.ty, pl))
+        ctx.lineTo(lerp(x, hx, pl), lerp(y, hy, pl))
         ctx.stroke()
         if (dt < 2.6) {
           const onda = ease((dt - 1.9) / 0.7)
@@ -288,7 +340,7 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
             ctx.beginPath()
             ctx.strokeStyle = COR.relatoForte
             ctx.globalAlpha = r.alfa * (1 - onda)
-            ctx.arc(novo.hub.tx, novo.hub.ty, 6 + onda * 26, 0, Math.PI * 2)
+            ctx.arc(hx, hy, 6 + onda * 26, 0, Math.PI * 2)
             ctx.stroke()
             ctx.globalAlpha = r.alfa * some
           }
@@ -308,17 +360,17 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
 
   function quadro(agora) {
     raf = 0
-    if (!rodando()) return
+    if (!animando()) return
     const dt = Math.min(0.05, (agora - ultimo) / 1000 || 0)
     ultimo = agora
     const antes = t
     t += dt
-    if (t >= tFormado && antes < tFormado) trocarDestaque(0)
-    if (t > tFormado && Math.floor((t - tFormado) / T_DESTAQUE) !== Math.floor((antes - tFormado) / T_DESTAQUE)) {
-      trocarDestaque(destaque + 1)
+    // o destaque automático só gira quando ninguém está olhando para um ponto
+    if (!foco && t > tFormado && Math.floor((t - tFormado) / T_DESTAQUE) !== Math.floor((antes - tFormado) / T_DESTAQUE)) {
+      destaque = (destaque + 1) % Math.max(1, grupos.length)
     }
     if (t >= proximoNovo) {
-      criarNovo()
+      if (!foco) criarNovo()
       proximoNovo = t + T_NOVO
     }
     desenhar()
@@ -326,7 +378,7 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
   }
 
   function iniciar() {
-    if (raf || !rodando()) return
+    if (raf || !animando()) return
     ultimo = performance.now()
     raf = requestAnimationFrame(quadro)
   }
@@ -335,6 +387,148 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
     if (raf) cancelAnimationFrame(raf)
     raf = 0
   }
+
+  // redesenha na hora quando o loop não está rodando (pausa, reduced-motion)
+  const atualizar = () => {
+    if (!raf) desenhar()
+  }
+
+  // ---------- interação ----------
+  function pontoLocal(e) {
+    const caixa = canvas.getBoundingClientRect()
+    return [e.clientX - caixa.left, e.clientY - caixa.top]
+  }
+
+  function acharAlvo(x, y) {
+    let melhor = null
+    let dMelhor = RAIO_TOQUE_NO
+    nos.forEach((n) => {
+      if (alfaNo(n) < 0.5) return
+      const [nx, ny] = posNo(n)
+      const d = Math.hypot(nx - x, ny - y)
+      if (d < dMelhor) {
+        dMelhor = d
+        melhor = { tipo: 'no', alvo: n }
+      }
+    })
+    if (melhor) return melhor
+    let dAresta = RAIO_TOQUE_ARESTA
+    arestas.forEach((a) => {
+      const [ax, ay] = posNo(a.a)
+      const [bx, by] = posNo(a.b)
+      const d = distSegmento(x, y, ax, ay, bx, by)
+      if (d < dAresta) {
+        dAresta = d
+        melhor = { tipo: 'aresta', alvo: a }
+      }
+    })
+    return melhor
+  }
+
+  function emitir(x, y) {
+    if (!onInfo) return
+    if (!foco) return onInfo(null)
+    onInfo({ ...foco, x, y, fixo, grupo: rotuloGrupo.get(grupoEmFoco()) || null })
+  }
+
+  function definirFoco(novoFoco, x, y) {
+    const mudou = novoFoco?.alvo !== foco?.alvo
+    foco = novoFoco
+    if (mudou || fixo) emitir(x, y)
+    atualizar()
+  }
+
+  function onMove(e) {
+    const [x, y] = pontoLocal(e)
+    if (arraste && arraste.pointerId === e.pointerId) {
+      const n = arraste.no
+      const nx = Math.max(6, Math.min(largura - 6, x - arraste.dx))
+      const ny = Math.max(6, Math.min(altura - 6, y - arraste.dy))
+      if (Math.hypot(nx - n.tx, ny - n.ty) > 1) arraste.moveu = true
+      n.tx = nx
+      n.ty = ny
+      n.fx = nx / largura
+      n.fy = ny / altura
+      n.solto = true
+      emitir(nx, ny)
+      atualizar()
+      return
+    }
+    if (e.pointerType === 'touch' || fixo) return
+    const alvo = acharAlvo(x, y)
+    canvas.style.cursor = alvo ? (alvo.tipo === 'no' ? 'grab' : 'pointer') : ''
+    if (alvo?.alvo !== foco?.alvo) definirFoco(alvo, x, y)
+  }
+
+  function onDown(e) {
+    const [x, y] = pontoLocal(e)
+    const alvo = acharAlvo(x, y)
+    if (!alvo) {
+      if (fixo) {
+        fixo = false
+        definirFoco(null, x, y)
+      }
+      return
+    }
+    // toque: só mostra os detalhes (arrastar travaria a rolagem da página)
+    if (e.pointerType === 'touch') {
+      fixo = true
+      definirFoco(alvo, x, y)
+      emitir(x, y)
+      return
+    }
+    if (alvo.tipo === 'no') {
+      const [nx, ny] = posNo(alvo.alvo)
+      const jaFixo = fixo && foco?.alvo === alvo.alvo
+      arraste = { no: alvo.alvo, dx: x - nx, dy: y - ny, moveu: false, pointerId: e.pointerId, jaFixo }
+      canvas.setPointerCapture(e.pointerId)
+      canvas.style.cursor = 'grabbing'
+      e.preventDefault()
+    }
+    foco = alvo
+  }
+
+  function onUp(e) {
+    const [x, y] = pontoLocal(e)
+    if (arraste && arraste.pointerId === e.pointerId) {
+      const clique = !arraste.moveu
+      const estavaFixo = arraste.jaFixo
+      canvas.releasePointerCapture?.(e.pointerId)
+      canvas.style.cursor = 'grab'
+      arraste = null
+      if (clique) fixo = !estavaFixo
+      emitir(x, y)
+      atualizar()
+      return
+    }
+    if (e.pointerType !== 'touch' && foco?.tipo === 'aresta') {
+      fixo = true
+      emitir(x, y)
+    }
+  }
+
+  function onLeave() {
+    if (arraste || fixo) return
+    canvas.style.cursor = ''
+    definirFoco(null, 0, 0)
+  }
+
+  function onKey(e) {
+    if (e.key === 'Escape' && foco) {
+      fixo = false
+      definirFoco(null, 0, 0)
+    }
+  }
+
+  canvas.addEventListener('pointermove', onMove)
+  canvas.addEventListener('pointerdown', onDown)
+  canvas.addEventListener('pointerup', onUp)
+  canvas.addEventListener('pointercancel', onUp)
+  canvas.addEventListener('pointerleave', onLeave)
+  document.addEventListener('keydown', onKey)
+
+  // só em dev: posições na tela, para testes de interação no navegador
+  if (import.meta.env.DEV) canvas._nos = () => nos.map((n) => ({ id: n.id, tipo: n.tipo, x: posNo(n)[0], y: posNo(n)[1] }))
 
   const ro = new ResizeObserver(redimensionar)
   ro.observe(canvas)
@@ -351,6 +545,10 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
 
   return {
     definirDados,
+    fecharInfo() {
+      fixo = false
+      definirFoco(null, 0, 0)
+    },
     alternarPausa() {
       pausado = !pausado
       pausado ? parar() : iniciar()
@@ -361,6 +559,12 @@ export function criarGrafoHero(canvas, { onDestaque, reduzido = false } = {}) {
       ro.disconnect()
       io.disconnect()
       document.removeEventListener('visibilitychange', onAba)
+      document.removeEventListener('keydown', onKey)
+      canvas.removeEventListener('pointermove', onMove)
+      canvas.removeEventListener('pointerdown', onDown)
+      canvas.removeEventListener('pointerup', onUp)
+      canvas.removeEventListener('pointercancel', onUp)
+      canvas.removeEventListener('pointerleave', onLeave)
     },
   }
 }

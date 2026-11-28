@@ -46,6 +46,11 @@ export async function buscarGrupos(modo = 'completo') {
   }
 }
 
+export async function buscarDetalheGrupo(grupoId) {
+  const data = await fetchJsonComTimeout(`${API_BASE}/grupos/${encodeURIComponent(grupoId)}`)
+  return { data, origem: 'api' }
+}
+
 export async function verificarSaude() {
   try {
     return await fetchJsonComTimeout(`${API_BASE}/saude`, {}, 3000)
