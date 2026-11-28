@@ -144,34 +144,38 @@ const estilo = [
       'border-color': '#f6c2bd',
     },
   },
-  // Arestas sutis em repouso para leitura limpa
+  // Arestas no estilo de link analysis: relato -> pista em linha sólida com gradiente (cinza no
+  // relato, cobalto na pista); ligação por traço (relato <-> relato) é uma curva pontilhada discreta
+  // que acende no hover.
   {
     selector: 'edge',
     style: {
-      width: 1,
-      'line-color': '#9aa8bc',
-      'curve-style': 'straight',
-      opacity: 0.34,
+      width: 1.3,
+      'curve-style': 'bezier',
+      'line-cap': 'round',
+      'line-fill': 'linear-gradient',
+      'line-gradient-stop-colors': '#c3cbd8 #2a45e0',
+      'line-gradient-stop-positions': '0% 100%',
+      opacity: 0.5,
       'z-index': 5,
     },
   },
+  { selector: 'edge[tipo = "telefone"]', style: { width: 1.6, opacity: 0.7 } },
   {
-    selector: 'edge[tipo = "traco"], edge[tipo = "telefone"]',
+    selector: 'edge[tipo = "traco"]',
     style: {
+      'curve-style': 'unbundled-bezier',
+      'control-point-distances': 26,
+      'control-point-weights': 0.5,
+      'line-fill': 'solid',
+      'line-color': '#6f86ff',
       'line-style': 'dashed',
-      'line-dash-pattern': [5, 4],
-      'line-color': COBALTO,
-      width: 1.5,
-      opacity: 0.62,
+      'line-dash-pattern': [1, 5],
+      width: 1.6,
+      opacity: 0.32,
     },
   },
-  {
-    selector: 'edge[confianca = "baixa"]',
-    style: {
-      opacity: 0.25,
-      'line-style': 'dashed',
-    },
-  },
+  { selector: 'edge[confianca = "baixa"]', style: { opacity: 0.2 } },
   // Estados interativos (spotlight no hover)
   {
     selector: '.dim',
@@ -182,11 +186,15 @@ const estilo = [
   {
     selector: 'edge.active-edge',
     style: {
-      opacity: 0.95,
-      width: 2,
-      'line-color': COBALTO,
+      opacity: 1,
+      width: 2.2,
+      'line-gradient-stop-colors': '#6f86ff #2a45e0',
       'z-index': 25,
     },
+  },
+  {
+    selector: 'edge.active-edge[tipo = "traco"]',
+    style: { 'line-color': COBALTO, 'line-dash-pattern': [2, 4], opacity: 0.95 },
   },
   {
     selector: 'node.active-node',
@@ -525,7 +533,13 @@ export default function Graph({ nos, arestas, grupos, onGrupo, mini = false }) {
       setHoverInfo(null)
     })
 
-    const ro = new ResizeObserver(() => cy.resize())
+    // quando a área do grafo muda de tamanho, reenquadra tudo
+    let tReenq = null
+    const ro = new ResizeObserver(() => {
+      cy.resize()
+      clearTimeout(tReenq)
+      tReenq = setTimeout(() => cy.elements().length && cy.fit(undefined, 36), 120)
+    })
     ro.observe(boxRef.current)
 
     return () => {
@@ -576,10 +590,10 @@ export default function Graph({ nos, arestas, grupos, onGrupo, mini = false }) {
           el.animate({ position: n.position }, { duration: 480, easing: 'ease-in-out-cubic' })
         }
       })
-      cy.animate(
-        { fit: { eles: cy.elements(), padding: 36 } },
-        { duration: 480, easing: 'ease-in-out-cubic' },
-      )
+      // enquadra depois que os nós chegam às posições novas (antes enquadrava as antigas e cortava)
+      setTimeout(() => {
+        if (cyRef.current === cy) cy.animate({ fit: { eles: cy.elements(), padding: 36 } }, { duration: 320, easing: 'ease-in-out-cubic' })
+      }, 500)
     }
   }, [nos, arestas, grupos])
 

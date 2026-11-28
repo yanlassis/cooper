@@ -1087,3 +1087,97 @@ h2 { letter-spacing: -0.03em; }
 
 .ent-row > div { min-width: 0; }
 .ent-row .mono { overflow-wrap: anywhere; }
+
+/* ============ Painel: a manchete é o dado, o grafo é o quadro ============ */
+.main:has(.pq) { padding-top: 26px; padding-bottom: 18px; max-width: none; }
+.pq {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 18px;
+  height: calc(100vh - 44px);
+  min-height: 560px;
+}
+.pq-topo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 32px;
+  row-gap: 10px;
+  align-items: start;
+}
+.pq-manchete {
+  grid-column: 1;
+  margin: 0;
+  max-width: 34em;
+  font-size: clamp(22px, 2.05vw, 31px);
+  font-weight: 450;
+  line-height: 1.22;
+  letter-spacing: -0.028em;
+  color: #3a4456;
+  text-wrap: balance;
+}
+.pq-num {
+  font-weight: 650;
+  color: var(--tinta, #0c1424);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.pq-modo {
+  grid-column: 2;
+  grid-row: 1;
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: #eef1f6;
+  border: 1px solid #dde3ea;
+}
+.pq-modo button {
+  border: 0;
+  background: transparent;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font: 500 14px var(--m-f-sans, 'Geist', system-ui, sans-serif);
+  color: #4a5568;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.18s, color 0.18s;
+}
+.pq-modo button:hover { color: #0c1424; }
+.pq-modo button.on { background: #0c1424; color: #fff; }
+.pq-modo button:focus-visible { outline: 2px solid #2a45e0; outline-offset: 2px; }
+.pq-nota {
+  grid-column: 1 / -1;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 22px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4a5568;
+}
+.pq-laranja {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #a12a24;
+  cursor: help;
+}
+.pq-laranja i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d6453d;
+  box-shadow: 0 0 0 4px rgba(214, 69, 61, 0.14);
+}
+.pq-quadro { min-height: 0; display: flex; flex-direction: column; }
+.pq-quadro .graph-container { flex: 1 1 auto; min-height: 0; }
+.pq-quadro .graph { height: 100% !important; min-height: 300px; }
+.pq-quadro .legend { padding: 9px 18px; font-size: 12.5px; }
+
+@media (max-width: 900px) {
+  .pq { height: auto; }
+  .pq-topo { grid-template-columns: 1fr; }
+  .pq-modo { grid-column: 1; grid-row: auto; justify-self: start; }
+  .pq-quadro .graph { height: 480px !important; }
+}
+.legend .dash { border-top-style: dotted !important; border-top-width: 2px !important; }
