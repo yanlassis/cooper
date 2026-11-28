@@ -29,10 +29,10 @@
 
 ## 3. Checklist de QA antes de congelar o código (15:15)
 
-- [ ] **Testes automatizados verdes:** `.venv/Scripts/python -m pytest -q backend/tests` (incluindo `test_nucleo.py` e `test_api_qa.py`).
+- [ ] **Testes automatizados verdes:** `make test`, que roda `test_nucleo.py` e `test_api_qa.py` (no Windows: `.venv\Scripts\python -m pytest -q backend/tests`).
 - [ ] **Verificação dos 5 relatos ao vivo:**
-  - `.venv/Scripts/python -m dados.verificar_ao_vivo --extrator regex` → `5/5 certos`
-  - `.venv/Scripts/python -m dados.verificar_ao_vivo --extrator llm` → `5/5 certos` (assim que o P2 plugar a extração real)
+  - `.venv/bin/python -m dados.verificar_ao_vivo --extrator regex` → `5/5 certos`
+  - `.venv/bin/python -m dados.verificar_ao_vivo --extrator llm` → `5/5 certos` (assim que o P2 plugar a extração real)
 - [ ] **API sobe em segundos** (calibração lida de `dados/calibracao.json`, sem erro 500 ao abrir o front).
 - [ ] **`GET /metricas`** devolve os dois modos nos 20% de teste e aparece corretamente na tela de **Métricas**.
 - [ ] **Tela de Relato Novo** testa com sucesso:
