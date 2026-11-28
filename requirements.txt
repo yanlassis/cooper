@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+networkx
+scikit-learn
+rapidfuzz
+httpx
+unidecode
+google-genai
+anthropic
+python-dotenv
+pytest
