@@ -44,7 +44,7 @@ export function landingHtml() {
           <a class="m-link" href="#como">Como funciona</a>
           <a class="m-link" href="#resultados">Resultados</a>
           <a class="m-link" href="#testar">Testar</a>
-          <a class="m-link" href="/painel" target="_blank" rel="noopener">Painel ↗</a>
+          <a class="m-link" href="/painel">Painel</a>
         </nav>
         <button type="button" class="m-btn m-btn--cheio m-btn--sm" data-ir-app="relato-novo">Testar um relato</button>
       </div>
@@ -59,7 +59,7 @@ export function landingHtml() {
             <p class="lp-vhero__lead">O Cooper lê os relatos das vítimas de golpe no Pix e liga os casos da mesma quadrilha, com a prova de cada ligação.</p>
             <div class="lp-vhero__ctas">
               <button type="button" class="lp-b lp-b--cheio" data-ir-app="relato-novo">Testar um relato</button>
-              <a class="lp-b lp-b--contorno" href="/painel" target="_blank" rel="noopener">Abrir o painel</a>
+              <a class="lp-b lp-b--contorno" href="/painel">Abrir o painel</a>
             </div>
           </div>
           <div class="lp-vhero__dir" aria-label="Para quem é">
@@ -241,7 +241,7 @@ export function landingHtml() {
           <h2 class="lp-fecho__tit">Ligue o próximo relato <em>antes</em> da próxima vítima.</h2>
           <div class="lp-hero__ctas">
             <button type="button" class="m-btn m-btn--cheio" data-ir-app="relato-novo">Testar um relato ${seta}</button>
-            <a class="lp-link" href="/painel" target="_blank" rel="noopener">Abrir o painel ↗</a>
+            <a class="lp-link" href="/painel">Abrir o painel ${seta}</a>
           </div>
         </div>
         <footer class="lp-wrap lp-rodape">
