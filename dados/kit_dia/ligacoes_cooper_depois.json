@@ -1,0 +1,40 @@
+[
+ {
+  "a": "K03",
+  "b": "K12",
+  "confianca": "alta",
+  "motivo": "Ligados por mesmo telefone do golpista.",
+  "tracos": [
+   "telefone:47996341082"
+  ]
+ },
+ {
+  "a": "K11",
+  "b": "K03",
+  "confianca": "media",
+  "motivo": "Ligados por mesmo link/perfil.",
+  "tracos": [
+   "link_perfil: site:rendafacil-invest.com"
+  ]
+ },
+ {
+  "a": "K01",
+  "b": "K04",
+  "confianca": "media",
+  "motivo": "Ligados por mesmo telefone de contato, mesmo nome de atendente, mesmo primeiro nome.",
+  "tracos": [
+   "telefone_contato: 83981274410",
+   "nome_completo: marcelo fontes",
+   "primeiro_nome: marcelo"
+  ]
+ },
+ {
+  "a": "K09",
+  "b": "K10",
+  "confianca": "media",
+  "motivo": "Ligados por mesmo link/perfil.",
+  "tracos": [
+   "link_perfil: site:megaofertascelulares.com.br"
+  ]
+ }
+]

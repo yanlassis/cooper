@@ -1,0 +1,55 @@
+{
+ "relato_id": "K03",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "(47) 9 9634-1082",
+   "evidencia": "O WhatsApp dele era (47) 9 9634-1082"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Kátia Regina Moura",
+  "evidencia": "fiz um pix de 1310,67 para a  Kátia Regina Moura do mercado pago"
+ },
+ "banco_destino": {
+  "valor": "mercado pago",
+  "evidencia": "Kátia Regina Moura do mercado pago"
+ },
+ "valor_total": {
+  "valor": "1310,67",
+  "evidencia": "fiz um pix de 1310,67"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "um suposto gerente de investimento me adicionou a um grupo de whatzapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "um suposto gerente de investimento me adicionou a um grupo de whatzapp falando sobre uma oportunidade de investimento"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima foi adicionada a um grupo de WhatsApp sobre investimentos, fez um Pix para uma suposta plataforma e depois foi cobrada uma taxa de liberação para saque, resultando em golpe.",
+  "evidencia": "um suposto gerente de investimento me adicionou a um grupo de whatzapp falando sobre uma oportunidade de investimento aí eu achei interessante fiz um pix de 1310,67 para a  Kátia Regina Moura do mercado pago \te apareceu um valor no susposto painel da plataforma dele  rendafacil-invest.com sendo que quando fui saca me pediram para manda uma taxa de liberação mandei e depois disso ele sumiu"
+ },
+ "sinais": [
+  {
+   "valor": "Cobrança de taxa posterior para saque",
+   "evidencia": "quando fui saca me pediram para manda uma taxa de liberação mandei e depois disso ele sumiu"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Henrique Bastos",
+   "evidencia": "O nome que ele usou foi Henrique Bastos"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "rendafacil-invest.com",
+   "evidencia": "rendafacil-invest.com"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

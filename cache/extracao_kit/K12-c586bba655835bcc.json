@@ -1,0 +1,53 @@
+{
+ "relato_id": "K12",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "(47) 9 9634-1082",
+   "evidencia": "(47) 9 9634-1082"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "marcos vinicius",
+  "evidencia": "marcos vinicius"
+ },
+ "banco_destino": {
+  "valor": "mercado pago",
+  "evidencia": "mercado pago"
+ },
+ "valor_total": {
+  "valor": "1605.24 reais",
+  "evidencia": "1605.24 reais"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "email",
+  "evidencia": "mandou um email"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "uma oportunidade de investimento atraves de recebe.22@outlook, e whatpaspp (47) 9 9634-1082 ele usava mercado pago e falou que era rendimento garantido"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima foi contactada por email e WhatsApp com uma falsa oportunidade de investimento com rendimento garantido, perdendo dinheiro no Mercado Pago.",
+  "evidencia": "um rapaz chamado marcos vinicius me mandou um email com uma oportunidade de investimento atraves de recebe.22@outlook, e whatpaspp (47) 9 9634-1082 ele usava mercado pago e falou que era rendimento garantido, perdi 1605.24 reais"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "marcos vinicius",
+   "evidencia": "marcos vinicius"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "recebe.22@outlook",
+   "evidencia": "recebe.22@outlook"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "rendimento garantido",
+   "evidencia": "rendimento garantido"
+  }
+ },
+ "revisar": false
+}

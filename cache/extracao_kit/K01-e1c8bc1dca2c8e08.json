@@ -1,0 +1,48 @@
+{
+ "relato_id": "K01",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "1ef2ebec-6a49-f13e-c99b-3eb030dbe76c",
+   "evidencia": "chave aleatória 1ef2ebec-6a49-f13e-c99b-3eb030dbe76c"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Elaine Cristina Paes",
+  "evidencia": "apareceu um nome Elaine Cristina Paes"
+ },
+ "banco_destino": {
+  "valor": "c6",
+  "evidencia": "no c6"
+ },
+ "valor_total": {
+  "valor": "R$ 2.369,01",
+  "evidencia": "R$ 2.369,01"
+ },
+ "data_fato": null,
+ "canal": null,
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "um homem chamado Marcelo Fontes disse que minha conta ia ser bloqueada e pediu um pix para uma conta segura para proteger o dinheiro"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima foi alertada de que sua conta seria bloqueada e fez um Pix para uma suposta conta segura.",
+  "evidencia": "um homem chamado Marcelo Fontes disse que minha conta ia ser bloqueada e pediu um pix para uma conta segura para proteger o dinheiro, me passou um numero para ligar se caísse (83) 9 8127-4410, e fiz um pix de R$ 2.369,01 para a chave aleatória 1ef2ebec-6a49-f13e-c99b-3eb030dbe76c e apareceu um nome Elaine Cristina Paes no c6, depois que o pix caiu  ele sumiu e descobri que era golpe"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Marcelo Fontes",
+   "evidencia": "um homem chamado Marcelo Fontes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(83) 9 8127-4410",
+   "evidencia": "(83) 9 8127-4410"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "K02",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(11) 99568-4963",
+   "evidencia": "(11) 99568-4963 Jaqueline Souto"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Jaqueline Souto",
+  "evidencia": "Jaqueline Souto"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "banco Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 2.443,25",
+  "evidencia": "R$ 2.443,25"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "me ligaram da central de segurança"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "me ligaram da central de segurança do meu banco e me falaram que havia uma compra suspeita e que minha conta seria bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima recebeu uma ligação de uma falsa central de segurança informando sobre uma compra suspeita e foi induzida a realizar um Pix para uma suposta conta segura.",
+  "evidencia": "me ligaram da central de segurança do meu banco e me falaram que havia uma compra suspeita e que minha conta seria bloqueada para proteger o dinheiro e que era para eu fazer um pix para uma conta segura."
+ },
+ "sinais": [
+  {
+   "valor": "alegação de compra suspeita e ameaça de bloqueio de conta",
+   "evidencia": "me falaram que havia uma compra suspeita e que minha conta seria bloqueada para proteger o dinheiro"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Marcelo Fontes",
+   "evidencia": "Marcelo Fontes"
+  },
+  "protocolo": {
+   "valor": "ATD-801423",
+   "evidencia": "ATD-801423"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

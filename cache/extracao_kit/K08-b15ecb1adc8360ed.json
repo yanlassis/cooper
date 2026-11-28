@@ -1,0 +1,45 @@
+{
+ "relato_id": "K08",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "contato.91@outlook.com",
+   "evidencia": "eu envie o pix para a chave contato.91@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": null,
+ "banco_destino": null,
+ "valor_total": {
+  "valor": "R$ 2.226,98",
+  "evidencia": "R$ 2.226,98"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "um anuncio de um celular com um grande desconto no instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi um anuncio de um celular com um grande desconto no instagram, quem estava divulgando era uma leticia em um inta @megaoferta.celulares, apos conversar com essa leticiae acordar o valor de R$ 2.226,98, eu envie o pix para a chave contato.91@outlook.com e nunca recebi o produto."
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima comprou um celular anunciado no Instagram por uma suposta loja, pagou via Pix e nunca recebeu o produto.",
+  "evidencia": "vi um anuncio de um celular com um grande desconto no instagram, quem estava divulgando era uma leticia em um inta @megaoferta.celulares, apos conversar com essa leticiae acordar o valor de R$ 2.226,98, eu envie o pix para a chave contato.91@outlook.com e nunca recebi o produto."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "leticia",
+   "evidencia": "quem estava divulgando era uma leticia"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@megaoferta.celulares",
+   "evidencia": "@megaoferta.celulares"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

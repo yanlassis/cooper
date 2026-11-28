@@ -1,0 +1,38 @@
+{
+ "Sem IA, só chave": {
+  "certas": 1,
+  "possiveis": 7,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 0,
+  "quadrilhas": 3
+ },
+ "Sem IA, chave + traços": {
+  "certas": 3,
+  "possiveis": 7,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 1,
+  "quadrilhas": 3
+ },
+ "Cooper oficial (antes de #28)": {
+  "certas": 3,
+  "possiveis": 7,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 1,
+  "quadrilhas": 3
+ },
+ "Cooper depois de #28": {
+  "certas": 4,
+  "possiveis": 7,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 1,
+  "quadrilhas": 3
+ }
+}

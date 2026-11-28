@@ -1,0 +1,29 @@
+{
+ "Sem IA, só chave": {
+  "certas": 2,
+  "possiveis": 12,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 0,
+  "quadrilhas": 3
+ },
+ "Sem IA, chave + traços": {
+  "certas": 4,
+  "possiveis": 12,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 1,
+  "quadrilhas": 3
+ },
+ "Cooper (LLM + ligação)": {
+  "certas": 4,
+  "possiveis": 12,
+  "erradas": 0,
+  "isolados_ok": 2,
+  "isolados": 2,
+  "inteiras": 1,
+  "quadrilhas": 3
+ }
+}

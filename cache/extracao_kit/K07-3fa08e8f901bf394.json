@@ -1,0 +1,50 @@
+{
+ "relato_id": "K07",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(11) 96966-2763",
+   "evidencia": "chave pix (11) 96966-2763"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": null,
+ "banco_destino": null,
+ "valor_total": {
+  "valor": "R$ 3.075,96",
+  "evidencia": "R$ 3.075,96"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação de uma falsa central de segurança do banco"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "falsa central de segurança do banco"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima recebeu uma ligação de uma falsa central de segurança do banco informando que sua conta seria bloqueada e foi induzida a realizar um Pix para uma conta segura.",
+  "evidencia": "recebi uma ligação de uma falsa central de segurança do banco, usando o nome de Marcelo Fontes, falando que minha conta seria bloqueada caso não mandasse um pix de R$ 3.075,96 para uma \"Conta segura\", de chave pix (11) 96966-2763 que protegeria o meu dinheiro"
+ },
+ "sinais": [
+  {
+   "valor": "ameaça de bloqueio de conta",
+   "evidencia": "falando que minha conta seria bloqueada caso não mandasse um pix"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Marcelo Fontes",
+   "evidencia": "usando o nome de Marcelo Fontes"
+  },
+  "protocolo": {
+   "valor": "ATD-643699",
+   "evidencia": "protocolo ATD-643699"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}
