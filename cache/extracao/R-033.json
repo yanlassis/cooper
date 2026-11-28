@@ -1,0 +1,70 @@
+{
+ "relato_id": "R-033",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Jose.santos91@hotmail.com",
+   "evidencia": "Jose.santos91@hotmail.com"
+  },
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Aparecida Santos",
+  "evidencia": "José Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "3747.02",
+  "evidencia": "O primeiro de 2248.21 ... O segundo foi de 1498.81"
+ },
+ "data_fato": {
+  "valor": "2026-10-21",
+  "evidencia": "2026-10-21"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação absurda"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação absurda de uma pessoa dizendo ser a Dra. Patrícia Albuquerque do Banco do Brasil. Falou que minha conta estava comprometida"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por funcionária do Banco do Brasil e induziu a vítima a fazer dois Pix.",
+  "evidencia": "recebi uma ligação absurda de uma pessoa dizendo ser a Dra. Patrícia Albuquerque do Banco do Brasil. Falou que minha conta estava comprometida... fiz dois pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Eu, assustado, fiz dois pix"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/415944",
+   "evidencia": "2026/415944"
+  },
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "21919862635",
+   "evidencia": "21919862635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

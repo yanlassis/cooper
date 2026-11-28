@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-032",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Vieira",
+  "evidencia": "Marcos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "2068.21",
+  "evidencia": "2068.21"
+ },
+ "data_fato": {
+  "valor": "2026-10-31",
+  "evidencia": "2026-10-31"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação de um homem dizendo se chamar Ricardo de Menezes, afirmando que minha conta no Neon tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser da central do banco e convenceu a vítima a transferir dinheiro.",
+  "evidencia": "recebi uma ligação de um homem dizendo se chamar Ricardo de Menezes, afirmando que minha conta no Neon tinha sido invadida."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Fiquei muito nervosa, achei que ia perder tudo."
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-421540",
+   "evidencia": "SEG-421540"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

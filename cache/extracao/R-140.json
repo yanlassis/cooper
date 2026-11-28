@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-140",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "21924777277",
+   "evidencia": "21924777277"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Carlos Vieira",
+  "evidencia": "Vanessa Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "Caixa"
+ },
+ "valor_total": {
+  "valor": "R$ 4871.42",
+  "evidencia": "R$ 4871.42"
+ },
+ "data_fato": {
+  "valor": "2026-10-09",
+  "evidencia": "2026-10-09"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação urgente"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "alguém que dizia ser do setor de segurança do Nubank. O atendente Ricardo me alarmou dizendo que minhas senhas haviam vazado."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança informando vazamento de senhas e fez um Pix.",
+  "evidencia": "recebi uma ligação urgente de alguém que dizia ser do setor de segurança do Nubank. O atendente Ricardo me alarmou dizendo que minhas senhas haviam vazado. Sob forte pressão psicológica, fiz um Pix de R$ 4871.42"
+ },
+ "sinais": [
+  {
+   "valor": "pressão psicológica",
+   "evidencia": "Sob forte pressão psicológica"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

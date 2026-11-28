@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-073",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "81 90170 9495",
+   "evidencia": "81 90170 9495"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 71 92782-4443",
+   "evidencia": "+55 71 92782-4443"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Thiago Henrique Lopes",
+  "evidencia": "Thiago Henrique Lopes"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "banco Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 1408,92",
+  "evidencia": "R$ 1408,92"
+ },
+ "data_fato": {
+  "valor": "30/11/2026",
+  "evidencia": "30/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "suposto filho meu dizendo que mudou de número"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima pelo WhatsApp, alegando mudança de número, e pediu dinheiro emprestado.",
+  "evidencia": "Recebi uma mensagem no WhatsApp do número +55 71 92782-4443 de um suposto filho meu dizendo que mudou de número. [...] Pediram dinheiro emprestado urgente"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "71 94946 4996",
+   "evidencia": "71 94946 4996"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-185",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "luiz.rodrigues18@bol.com.br",
+   "evidencia": "luiz.rodrigues18@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Luiz Cristina Rodrigues",
+  "evidencia": "Luiz Cristina Rodrigues"
+ },
+ "banco_destino": {
+  "valor": "Mercado Pago",
+  "evidencia": "Mercado Pago"
+ },
+ "valor_total": {
+  "valor": "R$ 1350.57",
+  "evidencia": "R$ 1350.57"
+ },
+ "data_fato": {
+  "valor": "11/11/2026",
+  "evidencia": "11/11/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "achei um site de emprego"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_emprego",
+  "evidencia": "achei um site de emprego que parecia muito sério. Eles disseram que eu precisava pagar uma taxa de cadastro para garantir a vaga"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou site de emprego falso e pagou taxa de cadastro solicitada pelos golpistas.",
+  "evidencia": "achei um site de emprego... Eles disseram que eu precisava pagar uma taxa de cadastro para garantir a vaga. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

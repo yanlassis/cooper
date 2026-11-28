@@ -1,0 +1,52 @@
+{
+ "relato_id": "R-011",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "87810085449",
+   "evidencia": "87810085449"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "51958684597",
+   "evidencia": "51958684597"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Antônio Cristina Ferreira",
+  "evidencia": "Antônio Cristina Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "PicPay"
+ },
+ "valor_total": {
+  "valor": "1412.8",
+  "evidencia": "R$ 1412.8"
+ },
+ "data_fato": {
+  "valor": "02/11/2026",
+  "evidencia": "02/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "golpe pelo Instagram de investimento que prometia um lucro muito alto e rápido"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima foi atraída por um investimento falso no Instagram, enviou dinheiro via Pix para uma chave CPF e os golpistas sumiram.",
+  "evidencia": "cai num golpe pelo Instagram de investimento que prometia um lucro muito alto e rápido. Falei com uma pessoa que me passou a chave 87810085449 no nome de Antônio Cristina Ferreira. Fiz um pix de R$ 1412.8 da minha conta do Bradesco para o PicPay achando que ia render. Depois mandei mensagem pro número 51958684597 mas ninguém me respondeu mais e sumiram com meu dinheiro."
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "urgente"
+  }
+ ],
+ "assinatura": null,
+ "revisar": false
+}

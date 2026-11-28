@@ -1,0 +1,67 @@
+{
+ "relato_id": "R-295",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Thiago Eduardo Santos",
+  "evidencia": "Thiago Eduardo Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2785.84",
+  "evidencia": "R$ 2785.84"
+ },
+ "data_fato": {
+  "valor": "22/11/2026",
+  "evidencia": "22/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone tocou e diziam ser do Bradesco"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta bloqueada em 30 minutos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central, acessou site falso e fez transferência Pix.",
+  "evidencia": "diziam ser do Bradesco. Usaram a conversa de que eu tinha uma \"conta bloqueada em 30 minutos\". Mandaram entrar no site www.token-seguranca.net e ligar no 21 91986 2635."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

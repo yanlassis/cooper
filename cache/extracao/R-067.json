@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-067",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "LARISSA APARECIDA SANTOS",
+  "evidencia": "LARISSA APARECIDA SANTOS"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 4209,09",
+  "evidencia": "R$ 4209,09"
+ },
+ "data_fato": {
+  "valor": "22/10/2026",
+  "evidencia": "22/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação no meu Itaú falando de fraude."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista ligou se passando pelo banco alegando fraude e indicou chave Pix para transferência.",
+  "evidencia": "recebi uma ligação no meu Itaú falando de fraude. Me deram o protocolo SEG-742232 e mandaram eu transferir para a chave pix e1db3a7a-a0ec-bcde-d92a-f01c034c6745."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-742232",
+   "evidencia": "SEG-742232"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

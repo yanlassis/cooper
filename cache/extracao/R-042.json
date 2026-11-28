@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-042",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Lucas.soares14@outlook.com",
+   "evidencia": "Lucas.soares14@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas Eduardo Soares",
+  "evidencia": "Lucas Eduardo Soares"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 1519.3",
+  "evidencia": "R$ 1519.3"
+ },
+ "data_fato": {
+  "valor": "01/10/2026",
+  "evidencia": "01/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta havia sido invadida e que eu precisava transferir um valor para regularizar"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central dizendo que a conta foi invadida e fazendo transferência via Pix.",
+  "evidencia": "disse ser da segurança do meu banco Santander. O atendente falou que minha conta havia sido invadida e que eu precisava transferir um valor para regularizar"
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "ou eu teria a conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

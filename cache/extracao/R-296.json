@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-296",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Larissa A. Santos",
+  "evidencia": "Larissa A. Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 4289.62",
+  "evidencia": "R$ 4289.62"
+ },
+ "data_fato": {
+  "valor": "20 de outubro de 2026",
+  "evidencia": "20 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "O visor do meu telefone marcou a chamada 67995023224 e diziam que minha conta do Mercado Pago estava em perigo"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta do Mercado Pago estava em perigo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação informando conta em perigo e fez Pix após ameaça de bloqueio.",
+  "evidencia": "diziam que minha conta do Mercado Pago estava em perigo. O golpista que me ligou passou o contato 11 90533 0697 e repetiu que \"sua conta será bloqueada em 30 minutos\"."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

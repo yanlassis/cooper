@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-172",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "antonio.costa15@yahoo.com.br",
+   "evidencia": "antonio.costa15@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Antonio Cristina Costa",
+  "evidencia": "Antonio Cristina Costa"
+ },
+ "banco_destino": {
+  "valor": "Inter",
+  "evidencia": "banco Inter"
+ },
+ "valor_total": {
+  "valor": "R$ 1943,92",
+  "evidencia": "R$ 1943,92"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei uma página de loja que prometia roupas super baratas"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produtos em loja falsa no Instagram com promessa de promoção e frete grátis, fez o pagamento via Pix e o perfil sumiu.",
+  "evidencia": "achei uma página de loja que prometia roupas super baratas, com a frase frete grátis até meia-noite. Como era época de promoções, acreditei. Fiz uma compra e paguei um Pix no valor de R$ 1943,92 para a chave antonio.costa15@yahoo.com.br, titular Antonio Cristina Costa, em uma conta do banco Inter. Depois que o pagamento caiu lá no Inter, o perfil sumiu"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis até meia-noite",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ },
+ "revisar": false
+}

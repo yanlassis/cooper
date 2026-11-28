@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-207",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Lucas.soares14@outlook.com",
+   "evidencia": "Lucas.soares14@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas E. Soares",
+  "evidencia": "Lucas E. Soares"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 860.55",
+  "evidencia": "R$ 860.55"
+ },
+ "data_fato": {
+  "valor": "1 de outubro de 2026",
+  "evidencia": "1 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposta central do meu banco Inter informando uma invasão na minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação da falsa central do banco informando invasão e realizou Pix sob pressão.",
+  "evidencia": "Recebi uma ligação da suposta central do meu banco Inter informando uma invasão na minha conta... acabei realizando um Pix no valor de R$ 860.55"
+ },
+ "sinais": [
+  {
+   "valor": "pressão psicológica",
+   "evidencia": "Sob forte pressão psicológica"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-871741",
+   "evidencia": "SEG-871741"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

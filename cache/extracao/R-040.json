@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-040",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 94967 7155",
+   "evidencia": "62 94967 7155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "1677.17",
+  "evidencia": "1677.17 reais"
+ },
+ "data_fato": {
+  "valor": "2026-10-20",
+  "evidencia": "2026-10-20"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mandaram mensagem no meu WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "mandaram mensagem no meu WhatsApp... fingindo ser meu filho, dizendo que tava com número novo."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima pelo WhatsApp com número novo e obteve Pix.",
+  "evidencia": "mandaram mensagem no meu WhatsApp... fingindo ser meu filho, dizendo que tava com número novo. Acreditando nisso, fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

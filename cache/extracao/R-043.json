@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-043",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1150.74",
+  "evidencia": "R$ 1150.74"
+ },
+ "data_fato": {
+  "valor": "19/10/2026",
+  "evidencia": "19/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo ser meu filho. Falou que mudou de número e pediu urgência para eu pagar uma conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho com número novo e fez Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp de um número desconhecido dizendo ser meu filho. Falou que mudou de número e pediu urgência para eu pagar uma conta para ele."
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "pediu urgência para eu pagar uma conta para ele"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-092",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "84944513212",
+   "evidencia": "84944513212"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 99769 5864",
+   "evidencia": "62 99769 5864"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Diego Eduardo Gomes",
+  "evidencia": "Diego Eduardo Gomes"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "banco Santander"
+ },
+ "valor_total": {
+  "valor": "1308.97",
+  "evidencia": "1308.97"
+ },
+ "data_fato": {
+  "valor": "30/11/2026",
+  "evidencia": "30/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém dizendo que era meu filho"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser o filho da vítima no WhatsApp usando a frase 'meu celular caiu na água' e induziu transferência via Pix.",
+  "evidencia": "Recebi uma mensagem no WhatsApp do número 62 99769 5864 de alguém dizendo que era meu filho, falando a frase típica meu celular caiu na água. Fiquei desesperada achando que era ele mesmo. O rapaz que se chamava Sandro me orientou a fazer uma transferência urgente. Acabei fazendo um Pix de 1308.97 reais da minha conta do Santander para a chave 84944513212, cuja titularidade é de Diego Eduardo Gomes no banco Santander."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "transferência urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

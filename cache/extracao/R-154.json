@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-154",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "34 90617 3625",
+   "evidencia": "34 90617 3625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62906718476",
+   "evidencia": "número 62906718476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 483.83",
+  "evidencia": "R$ 483.83"
+ },
+ "data_fato": {
+  "valor": "05/11/2026",
+  "evidencia": "05/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser meu filho com número novo. Dizia que estava numa emergência"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima em situação de emergência pelo WhatsApp, com auxílio de um suposto atendente, aplicando golpe do Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp do número 62906718476 de alguém fingindo ser meu filho com número novo. Dizia que estava numa emergência e precisava muito de ajuda financeira. No meio da conversa, entrou um tal de Sandro para ajudar na operação."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "um tal de Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

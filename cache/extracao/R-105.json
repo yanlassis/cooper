@@ -1,0 +1,45 @@
+{
+ "relato_id": "R-105",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Leandro Henrique Pereira",
+  "evidencia": "Leandro Henrique Pereira"
+ },
+ "banco_destino": {
+  "valor": "Inter",
+  "evidencia": "Inter"
+ },
+ "valor_total": {
+  "valor": "R$ 1360.54",
+  "evidencia": "R$ 1360.54"
+ },
+ "data_fato": {
+  "valor": "15/11/2026",
+  "evidencia": "15/11/2026"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "anúncio por SMS sobre um leilão de carros que parecia muito oficial"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em golpe de falso leilão de carros divulgado por SMS e site falso.",
+  "evidencia": "cliquei em um anúncio por SMS sobre um leilão de carros... Entrei no site e dei o lance... depois do pagamento o site saiu do ar e o suposto leiloeiro sumiu"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "81997421864",
+   "evidencia": "81997421864"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

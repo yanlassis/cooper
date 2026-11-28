@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-184",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "E1DB3A7A-A0EC-BCDE-D92A-F01C034C6745",
+   "evidencia": "E1DB3A7A-A0EC-BCDE-D92A-F01C034C6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Larissa Aparecida Santos",
+  "evidencia": "Larissa Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 2548.37",
+  "evidencia": "R$ 2548.37"
+ },
+ "data_fato": {
+  "valor": "23 de outubro de 2026",
+  "evidencia": "23 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone... tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo se chamar Ricardo de Menezes, do meu banco Sicredi. Ele me deu o protocolo SEG-850832 e disse a frase que em 30 minutos a conta seria bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso funcionário do banco alegando bloqueio de conta e realizou transferência.",
+  "evidencia": "Era um homem dizendo se chamar Ricardo de Menezes... Fui obrigada a transferir R$ 2548.37 via Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-850832",
+   "evidencia": "SEG-850832"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": {
+   "valor": "em 30 minutos a conta seria bloqueada",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ },
+ "revisar": false
+}

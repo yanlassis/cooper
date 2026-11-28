@@ -1,0 +1,69 @@
+{
+ "relato_id": "R-214",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.martins46@bol.com.br",
+   "evidencia": "Rodrigo.martins46@bol.com.br"
+  },
+  {
+   "tipo": "telefone",
+   "valor": "+55 34 90617-3625",
+   "evidencia": "+55 34 90617-3625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 92992 3374",
+   "evidencia": "62 92992 3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Rocha",
+  "evidencia": "Eduarda Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1891.82",
+  "evidencia": "R$ 1135.09 ... R$ 756.73"
+ },
+ "data_fato": {
+  "valor": "15 de outubro de 2026",
+  "evidencia": "15 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém dizendo que era meu filho e mandou a frase tipica deixei o celular cair na água"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima pelo WhatsApp e pediu dinheiro emprestado com urgência.",
+  "evidencia": "Recebi uma mensagem no whatsapp... de alguém dizendo que era meu filho... me pediu dinheiro emprestado com urgência"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "com urgência"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

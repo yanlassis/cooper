@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-104",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 34 90617-3625",
+   "evidencia": "+55 34 90617-3625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62906718476",
+   "evidencia": "62906718476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda A. Rocha",
+  "evidencia": "Eduarda A. Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 574.11",
+  "evidencia": "R$ 574.11"
+ },
+ "data_fato": {
+  "valor": "10/11/2026",
+  "evidencia": "10/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém fingindo ser meu filho com número novo. Dizia estar com uma urgência terrível"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser o filho da vítima pelo WhatsApp, alegando urgência financeira.",
+  "evidencia": "recebi uma mensagem no whatsapp pelo número 62906718476 de alguém fingindo ser meu filho com número novo. Dizia estar com uma urgência terrível e precisava de ajuda financeira."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "urgência terrível"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

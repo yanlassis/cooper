@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-228",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Santos",
+  "evidencia": "José Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2906.72",
+  "evidencia": "R$ 2906.72"
+ },
+ "data_fato": {
+  "valor": "22/10/2026",
+  "evidencia": "22/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação da falsa central"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta bloqueada em 30 minutos se não atualizasse o sistema"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central da Caixa sobre bloqueio de conta e fez Pix após seguir instruções em link.",
+  "evidencia": "Recebi uma ligação da falsa central da Caixa dizendo que eu teria a conta bloqueada em 30 minutos se não atualizasse o sistema. Anotei o protocolo 2026/798308 e acessei o link https://token-seguranca.net/validar conforme instruído pelo golpista"
+ },
+ "sinais": [
+  {
+   "valor": "nervosismo",
+   "evidencia": "Por causa do nervosismo, acabei fazendo um Pix"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/798308",
+   "evidencia": "2026/798308"
+  },
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

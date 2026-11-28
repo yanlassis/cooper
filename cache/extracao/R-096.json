@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-096",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF C. Ltda",
+  "evidencia": "AchadinhosBF C. Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "banco Itaú"
+ },
+ "valor_total": {
+  "valor": "607.92",
+  "evidencia": "607.92"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "promoção de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima achou loja falsa no Instagram, conversou com atendente e realizou Pix para conta no Itaú.",
+  "evidencia": "estive navegando no Instagram em São Luís/MA quando achei uma loja com promoção de Black Friday. Falei com a atendente Bruna que me passou os dados para pagamento. Fiz um Pix de 607.92 reais da minha conta do Santander para a chave 30908453060921, cadastrada em nome de AchadinhosBF C. Ltda no banco Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

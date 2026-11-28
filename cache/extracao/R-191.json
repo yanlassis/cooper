@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-191",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Vanessa.costa19@gmail.com",
+   "evidencia": "chave Vanessa.costa19@gmail.com."
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "VANESSA APARESIDA COSTA",
+  "evidencia": "em nome de VANESSA APARESIDA COSTA"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "para a conta do Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4867.01",
+  "evidencia": "no valor de R$ 4867.01"
+ },
+ "data_fato": {
+  "valor": "03/11/2026",
+  "evidencia": "No dia 03/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação muito estranha"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizia se chamar Patrícia Albuquerque e que trabalhava na segurança do Itaú. Ela me deixou apavorada dizendo que minha conta seria objeto de fraude"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando fraude na conta e foi induzida a acessar site falso e realizar Pix.",
+  "evidencia": "recebi uma ligação muito estranha de uma mulher que dizia se chamar Patrícia Albuquerque e que trabalhava na segurança do Itaú. Ela me deixou apavorada dizendo que minha conta seria objeto de fraude e que eu teria a conta bloqueada em 30 minutos se não fizesse o que ela pedia."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "se chamar Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "número 21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

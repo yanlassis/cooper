@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-107",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 4967-7155",
+   "evidencia": "(62) 9 4967-7155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 748.9",
+  "evidencia": "R$ 748.9"
+ },
+ "data_fato": {
+  "valor": "29/10/2026",
+  "evidencia": "29/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "contato se passando pelo meu familiar com a desculpa clássica de que o celular caiu na água"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por familiar no WhatsApp afirmando que o celular havia caído na água, solicitando ajuda financeira.",
+  "evidencia": "Recebi uma mensagem no whatsapp do número (62) 9 4967-7155 de um contato se passando pelo meu familiar com a desculpa clássica de que o celular caiu na água."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "me apressando para fazer uma ajuda financeira urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "celular caiu na água",
+   "evidencia": "celular caiu na água"
+  }
+ },
+ "revisar": false
+}

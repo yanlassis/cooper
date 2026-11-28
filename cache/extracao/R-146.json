@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-146",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "84984582838",
+   "evidencia": "84984582838"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel Cristina Soares",
+  "evidencia": "Gabriel Cristina Soares"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 2810.03",
+  "evidencia": "R$ 2810.03"
+ },
+ "data_fato": {
+  "valor": "2026-11-01",
+  "evidencia": "2026-11-01"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "cobrança falsa de conta de consumo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu SMS com cobrança falsa e efetuou pagamento via Pix.",
+  "evidencia": "recebi um SMS em Recife/PE com uma cobrança falsa de conta de consumo. O golpista usou a frase típica \"meu celular caiu na água\" e me deu o telefone de contato (81) 9 3747-6923. Paguei um valor de R$ 2810.03 via Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(81) 9 3747-6923",
+   "evidencia": "(81) 9 3747-6923"
+  },
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

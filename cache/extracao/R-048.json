@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-048",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 461.81",
+  "evidencia": "R$ 461.81"
+ },
+ "data_fato": {
+  "valor": "22 de outubro de 2026",
+  "evidencia": "22 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém fingindo ser meu filho com um número novo, pedindo dinheiro emprestado"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem de golpista se passando pelo filho no WhatsApp e realizou Pix.",
+  "evidencia": "Recebi uma mensagem no WhatsApp de alguém fingindo ser meu filho com um número novo, pedindo dinheiro emprestado. Como sou idoso, acabei acreditando e fiz uma transferência Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

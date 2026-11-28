@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-194",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "3430e140-ddc4-faf3-0326-d53be2ceae62",
+   "evidencia": "3430e140-ddc4-faf3-0326-d53be2ceae62"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila da Silva Alves",
+  "evidencia": "titulada por Camila da Silva Alves."
+ },
+ "banco_destino": {
+  "valor": "Inter",
+  "evidencia": "para o banco Inter."
+ },
+ "valor_total": {
+  "valor": "R$ 5183.61",
+  "evidencia": "Pix de R$ 5183.61"
+ },
+ "data_fato": {
+  "valor": "15/11/2026",
+  "evidencia": "no dia 15/11/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "achei um anúncio de aluguel de temporada pela internet."
+ },
+ "roteiro_tipo": {
+  "valor": "falso_aluguel",
+  "evidencia": "achei um anúncio de aluguel de temporada pela internet. Conversei com um homem que se identificou como Ricardo. Para garantir a reserva, fiz um Pix"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou anúncio falso de aluguel de temporada e fez Pix de sinal para reserva.",
+  "evidencia": "achei um anúncio de aluguel de temporada pela internet. Conversei com um homem que se identificou como Ricardo. Para garantir a reserva, fiz um Pix de R$ 5183.61"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "identificou como Ricardo."
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,57 @@
+{
+ "relato_id": "R-066",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Aparecida Santos",
+  "evidencia": "José Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 3800,11",
+  "evidencia": "R$ 3800,11"
+ },
+ "data_fato": {
+  "valor": "29/10/2026",
+  "evidencia": "29/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Meu celular tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram que eram da Caixa"
+ },
+ "roteiro_resumo": {
+  "valor": "Falsos funcionários da Caixa induziram a vítima a acessar link e fazer Pix para chave de e-mail.",
+  "evidencia": "Disseram que eram da Caixa e me deram o protocolo 2026/096704. Mandaram entrar em token-seguranca.net/validar e ligar no (21) 9 1986-2635. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/096704",
+   "evidencia": "2026/096704"
+  },
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

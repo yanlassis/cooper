@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-245",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Pedro.barbosa29@outlook.com",
+   "evidencia": "Pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "PEDRO CRISTINA BARBOSA",
+  "evidencia": "PEDRO CRISTINA BARBOSA"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 3513.67",
+  "evidencia": "R$ 3513.67"
+ },
+ "data_fato": {
+  "valor": "19/11/2026",
+  "evidencia": "19/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação da suposta segurança do Santander"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação da suposta segurança do Santander. A atendente que se chamou Patrícia abriu o protocolo 2026/373586 e me instruiu a entrar no site www.token-seguranca.net para evitar a invasão da minha conta."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do Santander, acessou site falso e fez Pix de segurança.",
+  "evidencia": "recebi uma ligação da suposta segurança do Santander. A atendente que se chamou Patrícia abriu o protocolo 2026/373586 e me instruiu a entrar no site www.token-seguranca.net para evitar a invasão da minha conta. Na correria e confusão, acabei realizando um Pix de R$ 3513.67 para outra conta do próprio Santander"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Na correria e confusão"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia"
+  },
+  "protocolo": {
+   "valor": "2026/373586",
+   "evidencia": "2026/373586"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-200",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "chave rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62929923374",
+   "evidencia": "número 62929923374."
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "titulada por Rodrigo Cristina Martins."
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "para o Banco Pan,"
+ },
+ "valor_total": {
+  "valor": "R$ 1474.69",
+  "evidencia": "Pix de R$ 1474.69"
+ },
+ "data_fato": {
+  "valor": "12/10/2026",
+  "evidencia": "No dia 12/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "pessoa disse que deixei o celular cair na água e que precisava de dinheiro urgente."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser familiar no WhatsApp alegando perda de celular e pediu dinheiro com urgência.",
+  "evidencia": "recebi uma mensagem no WhatsApp de número 62929923374. A pessoa disse que deixei o celular cair na água e que precisava de dinheiro urgente."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "precisava de dinheiro urgente."
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "atendente chamado Sandro."
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

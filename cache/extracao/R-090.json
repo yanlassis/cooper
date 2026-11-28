@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-090",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 92 93336-7513",
+   "evidencia": "+55 92 93336-7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 903.35",
+  "evidencia": "R$ 903.35"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi um anúncio no instagram @achadinhos.blackfriday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em perfil falso de Instagram e realizou Pix para conta em C6 Bank.",
+  "evidencia": "vi um anúncio no instagram @achadinhos.blackfriday. Falei com a atendente Bruna e decidi comprar um item. Fiz um Pix de R$ 903.35"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

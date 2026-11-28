@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-237",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(48) 9 7226-6247",
+   "evidencia": "chave usada foi (48) 9 7226-6247"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Maria H. Martins",
+  "evidencia": "Maria H. Martins"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 608.11",
+  "evidencia": "R$ 608.11"
+ },
+ "data_fato": {
+  "valor": "13/11/2026",
+  "evidencia": "13/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "loja de Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei um celular numa loja de Instagram"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou celular em loja falsa no Instagram após promoção de frete grátis, fez Pix e não recebeu o produto.",
+  "evidencia": "Comprei um celular numa loja de Instagram... fiz um Pix... O produto não veio e a página sumiu do ar"
+ },
+ "sinais": [
+  {
+   "valor": "Desaparecimento",
+   "evidencia": "página sumiu do ar"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis até meia-noite",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ },
+ "revisar": false
+}

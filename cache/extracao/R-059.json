@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-059",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 61 91919-2122",
+   "evidencia": "chave +55 61 91919-2122"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "27 99381 8957",
+   "evidencia": "WhatsApp do número 27 99381 8957"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Camila da Silva Barbosa",
+  "evidencia": "titular Camila da Silva Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "para o Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 5,480.83",
+  "evidencia": "R$ 5,480.83"
+ },
+ "data_fato": {
+  "valor": "04/11/2026",
+  "evidencia": "04/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi um WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "golpista fingindo ser meu parente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se fingindo de parente em emergência e realizou Pix.",
+  "evidencia": "recebi um WhatsApp do número 27 99381 8957 de um golpista fingindo ser meu parente. Um atendente chamado Rodrigo me ajudou na suposta emergência. Fiz um Pix de R$ 5,480.83"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Rodrigo",
+   "evidencia": "atendente chamado Rodrigo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

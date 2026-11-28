@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-016",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline H. Carvalho",
+  "evidencia": "Aline H. Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "250.85",
+  "evidencia": "R$ 250.85"
+ },
+ "data_fato": {
+  "valor": "05/11/2026",
+  "evidencia": "05/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "inventar de comprar um produto pela internet... Vi o anúncio no Instagram"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima fez compra em loja falsa divulgada no Instagram e transferiu dinheiro para conta no C6 Bank.",
+  "evidencia": "Fui inventar de comprar um produto pela internet em Brasília/DF, no dia 05/11/2026. Vi o anúncio no Instagram pelo link_perfil achadinhosbf.com.br. A Bruna me atendeu e disse a frase_tipica frete grátis só até meia noite. Como eu não tinha a chave digitada, fiz a transferência de R$ 250.85 direto para a conta no C6 Bank da titular Aline H. Carvalho."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "achadinhosbf.com.br",
+   "evidencia": "achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ },
+ "revisar": false
+}

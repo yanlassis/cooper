@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-035",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "471.054.865-86"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Juliana H. Ribeiro",
+  "evidencia": "Juliana H. Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "1964.84",
+  "evidencia": "1964.84 reais"
+ },
+ "data_fato": {
+  "valor": "2026-10-14",
+  "evidencia": "2026-10-14"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu celular tocou e era um homem chamado Ricardo Menezes"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "homem chamado Ricardo Menezes dizendo que trabalhava na central de segurança... falou que minha conta no Inter tinha sofrido invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista ligou se passando por central de segurança de banco alegando invasão.",
+  "evidencia": "meu celular tocou e era um homem chamado Ricardo Menezes dizendo que trabalhava na central de segurança... falou que minha conta no Inter tinha sofrido invasão."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

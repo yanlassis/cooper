@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-212",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "VANESSA APARECIDA COSTA",
+  "evidencia": "VANESSA APARECIDA COSTA"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4948.4",
+  "evidencia": "R$ 4948.4"
+ },
+ "data_fato": {
+  "valor": "06 de novembro de 2026",
+  "evidencia": "06 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Me ligaram"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Me ligaram dizendo que minha conta havia sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central dizendo que a conta foi invadida e transferiu valor via Pix.",
+  "evidencia": "Me ligaram dizendo que minha conta havia sido invadida... acabei realizando uma transferência via Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Na pressa e no pavor de perder minhas economias"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/301103",
+   "evidencia": "2026/301103"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

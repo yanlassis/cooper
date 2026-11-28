@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-163",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "na chave 9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "em nome de Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "para o próprio Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2285.98",
+  "evidencia": "R$ 2285.98"
+ },
+ "data_fato": {
+  "valor": "03/11/2026",
+  "evidencia": "03/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma chamada"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "hackers acessaram minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu chamada sobre hackers acessando a conta e fez transferência Pix sob ameaça de bloqueio.",
+  "evidencia": "recebi uma chamada falando que hackers acessaram minha conta. Falaram aquela frase clássica de que a conta bloqueada em 30 minutos."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

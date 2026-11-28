@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-153",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(91) 9 8703-9860",
+   "evidencia": "(91) 9 8703-9860"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas d. Vieira",
+  "evidencia": "Lucas d. Vieira"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "banco PicPay"
+ },
+ "valor_total": {
+  "valor": "R$ 3355.49",
+  "evidencia": "R$ 3355.49"
+ },
+ "data_fato": {
+  "valor": "24 de novembro de 2026",
+  "evidencia": "24 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "navegando na internet"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "achei uma proposta de investimento muito vantajosa"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou falso investimento na internet com promessa de alta rentabilidade e realizou transferência via Pix.",
+  "evidencia": "achei uma proposta de investimento muito vantajosa. Como sou aposentado, resolvi testar para ter uma renda extra. Conversei com o pessoal e realizei uma transferência via Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

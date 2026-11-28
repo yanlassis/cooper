@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-138",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "47105486586",
+   "evidencia": "47105486586"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana H. Ribeiro",
+  "evidencia": "Juliana H. Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 2560.63",
+  "evidencia": "R$ 2560.63"
+ },
+ "data_fato": {
+  "valor": "2026-10-12",
+  "evidencia": "2026-10-12"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma chamada"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma chamada dizendo que sua conta será bloqueada em 30 minutos."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu chamada de falsa central sobre bloqueio de conta e realizou um Pix.",
+  "evidencia": "recebi uma chamada dizendo que sua conta será bloqueada em 30 minutos. Como sou cliente do C6 Bank, fiquei em pânico achando que iam roubar minhas economias. O falso atendente me induziu a fazer um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência / prazo de bloqueio",
+   "evidencia": "conta será bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

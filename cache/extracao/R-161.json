@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-161",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Lucas.soares14@outlook.com",
+   "evidencia": "usando a chave Lucas.soares14@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas E. Soares",
+  "evidencia": "em nome de Lucas E. Soares"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "para a conta do C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 1132.19",
+  "evidencia": "R$ 1132.19"
+ },
+ "data_fato": {
+  "valor": "05/10/2026",
+  "evidencia": "No dia 05/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposta central da Caixa"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão da conta e fez Pix após ameaça de bloqueio.",
+  "evidencia": "recebi uma ligação na minha casa da suposta central da Caixa, meu banco. Um homem que se identificou como Ricardo Menezes me deixou muito assustado, dizendo que minha conta estava sendo invadida e que em 30 minutos a conta seria bloqueada se eu não fizesse a verificação. Na confusão, acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "dizendo que minha conta estava sendo invadida e que em 30 minutos a conta seria bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

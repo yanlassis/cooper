@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-268",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(92) 9 3336-7513",
+   "evidencia": "chave Pix (92) 9 3336-7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 205,29",
+  "evidencia": "R$ 205,29"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei uma promoção imperdível no Instagram pelo link www.achadinhosbf.com.br"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou falsa promoção no Instagram, comprou produto que nunca chegou e realizou Pix.",
+  "evidencia": "achei uma promoção imperdível no Instagram pelo link www.achadinhosbf.com.br. A atendente Bruna me convenceu dizendo frete grátis só até meia noite."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "atendente Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

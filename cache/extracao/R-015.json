@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-015",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Larissa Aparecida Santos",
+  "evidencia": "Larissa Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "1108.06",
+  "evidencia": "R$ 1108.06"
+ },
+ "data_fato": {
+  "valor": "28 de outubro de 2026",
+  "evidencia": "28 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que eram da segurança do meu banco. O atendente que se chamou Ricardo de Menezes falou que minha conta no C6 Bank estava sendo invadida e eu precisava fazer uma transferência de segurança"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas fingiram ser da segurança do banco, alegaram invasão de conta e induziram a vítima a fazer um Pix de segurança.",
+  "evidencia": "recebi uma ligação no meu visor aparecendo o número 48994440872 dizendo que eram da segurança do meu banco. O atendente que se chamou Ricardo de Menezes falou que minha conta no C6 Bank estava sendo invadida e eu precisava fazer uma transferência de segurança. Liguei no telefone_contato 11905330697 como orientaram e acabei fazendo um Pix de R$ 1108.06"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11905330697",
+   "evidencia": "11905330697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

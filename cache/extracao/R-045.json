@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-045",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro C. Barbosa",
+  "evidencia": "Pedro C. Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 1353.81",
+  "evidencia": "R$ 1353.81"
+ },
+ "data_fato": {
+  "valor": "16/11/2026",
+  "evidencia": "16/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta Neon estava sob ataque"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingindo ser central de segurança ligou dizendo que a conta estava sob ataque e aplicou golpe do Pix.",
+  "evidencia": "A atendente Patrícia disse que minha conta Neon estava sob ataque e me passou o protocolo 2026/878189. Mandou eu acessar o link www.token-seguranca.net e ligar no (21) 9 1986-2635. Com medo de perder tudo, fiz um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "link enviado",
+   "evidencia": "www.token-seguranca.net"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia"
+  },
+  "protocolo": {
+   "valor": "2026/878189",
+   "evidencia": "2026/878189"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-109",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(92) 9 3336-7513",
+   "evidencia": "(92) 9 3336-7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "1009.05 reais",
+  "evidencia": "1009.05 reais"
+ },
+ "data_fato": {
+  "valor": "02/11/2026",
+  "evidencia": "02/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Encontrei uma loja no Instagram vendendo roupas com preços ótimos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou roupas em loja falsa no Instagram sob pressão de promoção por tempo limitado.",
+  "evidencia": "Encontrei uma loja no Instagram vendendo roupas com preços ótimos. A atendente Bruna me empurrou a compra dizendo que era frete grátis só até meia noite."
+ },
+ "sinais": [
+  {
+   "valor": "pressão",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

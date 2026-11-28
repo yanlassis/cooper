@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-126",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "cd716f27-ae36-4dc3-aad5-bd974d0d8f16",
+   "evidencia": "cd716f27-ae36-4dc3-aad5-bd974d0d8f16"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Daniel C. Alves",
+  "evidencia": "Daniel C. Alves"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "Caixa"
+ },
+ "valor_total": {
+  "valor": "R$ 3046.88",
+  "evidencia": "R$ 3046.88"
+ },
+ "data_fato": {
+  "valor": "2026-11-05",
+  "evidencia": "2026-11-05"
+ },
+ "canal": {
+  "valor": "outro",
+  "evidencia": "anúncio de aluguel de temporada"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_aluguel",
+  "evidencia": "caí em um anúncio de aluguel de temporada. Falei com um atendente chamado Bruno que me convenceu a pagar um sinal."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em anúncio falso de aluguel de temporada e pagou um sinal via Pix.",
+  "evidencia": "caí em um anúncio de aluguel de temporada. Falei com um atendente chamado Bruno que me convenceu a pagar um sinal. Fiz um Pix de R$ 3046.88 da minha conta Nubank para a Caixa."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruno",
+   "evidencia": "Bruno"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

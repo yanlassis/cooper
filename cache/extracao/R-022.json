@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-022",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Camila.alves66@outlook.com",
+   "evidencia": "Camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Aparecida Alves",
+  "evidencia": "Camila Aparecida Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 871.29",
+  "evidencia": "R$ 871.29"
+ },
+ "data_fato": {
+  "valor": "2026-11-22",
+  "evidencia": "2026-11-22"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi uma promoção que parecia muito boa"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em falso anúncio no Instagram e não recebeu.",
+  "evidencia": "vi uma promoção que parecia muito boa no Rio de Janeiro/RJ. Comprei e fiz o pagamento via Pix... O produto nunca chegou"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

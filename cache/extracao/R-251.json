@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-251",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "971.992.078-61",
+   "evidencia": "971.992.078-61"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José da Silva Lopes",
+  "evidencia": "José da Silva Lopes"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "1620.68 reais",
+  "evidencia": "1620.68 reais"
+ },
+ "data_fato": {
+  "valor": "13/11/2026",
+  "evidencia": "13/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Vi uma propaganda de Black Friday que parecia muito real. Falei com uma atendente chamada Ricardo que me convenceu a comprar. Fiz um Pix pelo meu Itaú no valor de 1620.68 reais para a chave 971.992.078-61, em nome de José da Silva Lopes, com conta no Bradesco. O produto nunca chegou"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em falsa propaganda de Black Friday no Instagram e não recebeu.",
+  "evidencia": "Vi uma propaganda de Black Friday que parecia muito real. Falei com uma atendente chamada Ricardo que me convenceu a comprar. Fiz um Pix pelo meu Itaú no valor de 1620.68 reais para a chave 971.992.078-61, em nome de José da Silva Lopes, com conta no Bradesco. O produto nunca chegou"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

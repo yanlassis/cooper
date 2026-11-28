@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-264",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "34 90617 3625",
+   "evidencia": "chave Pix 34 90617 3625"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1.821,29",
+  "evidencia": "R$ 1.821,29"
+ },
+ "data_fato": {
+  "valor": "03/11/2026",
+  "evidencia": "03/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém fingindo ser meu filho com número novo, pedindo dinheiro emprestado com urgência"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho com número novo e fez Pix.",
+  "evidencia": "alguém fingindo ser meu filho com número novo, pedindo dinheiro emprestado com urgência."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "com urgência"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

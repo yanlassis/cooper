@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-113",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(34) 9 0617-3625",
+   "evidencia": "(34) 9 0617-3625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 0671-8476",
+   "evidencia": "(62) 9 0671-8476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 457.64",
+  "evidencia": "R$ 457.64"
+ },
+ "data_fato": {
+  "valor": "02/11/2026",
+  "evidencia": "02/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mandaram mensagem no meu WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém falando que o celular caiu na água e precisava de um Pix rápido. Como achei que era parente"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista enviou mensagem no WhatsApp fingindo ser parente com celular quebrado, aplicando golpe do Pix.",
+  "evidencia": "mandaram mensagem no meu WhatsApp pelo (62) 9 0671-8476 de alguém falando que o celular caiu na água e precisava de um Pix rápido. Como achei que era parente, acabei transferindo"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

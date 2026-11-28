@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-270",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 51 95347-3380",
+   "evidencia": "chave Pix +55 51 95347-3380"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Daniel Cristina Pereira",
+  "evidencia": "Daniel Cristina Pereira"
+ },
+ "banco_destino": {
+  "valor": "Nubank",
+  "evidencia": "Nubank"
+ },
+ "valor_total": {
+  "valor": "R$ 4.560,79",
+  "evidencia": "R$ 4.560,79"
+ },
+ "data_fato": {
+  "valor": "06/11/2026",
+  "evidencia": "06/11/2026"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "recebi um SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_emprego",
+  "evidencia": "falsa proposta de emprego. A atendente Adriana me cobrou uma taxa de cadastro para garantir a vaga"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu SMS com falsa proposta de emprego, pagou taxa de cadastro via Pix e foi bloqueada.",
+  "evidencia": "recebi um SMS com uma falsa proposta de emprego. A atendente Adriana me cobrou uma taxa de cadastro para garantir a vaga."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Adriana",
+   "evidencia": "atendente Adriana"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

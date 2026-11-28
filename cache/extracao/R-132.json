@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-132",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF C. Ltda",
+  "evidencia": "AchadinhosBF C. Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 553.11",
+  "evidencia": "R$ 553.11"
+ },
+ "data_fato": {
+  "valor": "2026-11-16",
+  "evidencia": "2026-11-16"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi o perfil @achadinhos.blackfriday com umas promoções muito boas de Black Friday. Falei com a atendente Bruna pelo chat, achando que era tudo sério. Comprei os produtos e fiz um Pix"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima viu anúncio de promoções de Black Friday no Instagram, comprou produtos de perfil falso e fez um Pix.",
+  "evidencia": "vi o perfil @achadinhos.blackfriday com umas promoções muito boas de Black Friday. Falei com a atendente Bruna pelo chat, achando que era tudo sério. Comprei os produtos e fiz um Pix de R$ 553.11 para a chave 30908453060921, no banco Itaú, para a empresa AchadinhosBF C. Ltda."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

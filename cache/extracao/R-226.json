@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-226",
+ "chaves_pix": [],
+ "telefones_golpista": [
+  {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Pedro Cristina Barbosa",
+  "evidencia": "Pedro Cristina Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 3714.99",
+  "evidencia": "R$ 3714.99"
+ },
+ "data_fato": {
+  "valor": "19/11/2026",
+  "evidencia": "19/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação na minha residência"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta estava comprometida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do PagBank sobre conta comprometida e fez transferência Pix.",
+  "evidencia": "A pessoa que se apresentou como doutora Patrícia Albuquerque do PagBank me assustou dizendo que minha conta estava comprometida. Me deram o telefone +55 21 91986-2635 e pediram para eu entrar no site www.token-seguranca.net"
+ },
+ "sinais": [
+  {
+   "valor": "muito medo",
+   "evidencia": "Com muito medo, acabei fazendo um Pix"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

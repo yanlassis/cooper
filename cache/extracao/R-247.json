@@ -1,0 +1,58 @@
+{
+ "relato_id": "R-247",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 62 94967-7155",
+   "evidencia": "+55 62 94967-7155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 699.66",
+  "evidencia": "R$ 699.66"
+ },
+ "data_fato": {
+  "valor": "21/10/2026",
+  "evidencia": "21/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser um familiar próximo, dizendo que meu celular caiu na água e precisava de ajuda urgente com um pagamento"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista fingindo ser parente com celular quebrado e realizou Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp do número +55 62 94967-7155 de alguém fingindo ser um familiar próximo, dizendo que meu celular caiu na água e precisava de ajuda urgente com um pagamento. Acreditando na história, fiz um Pix de R$ 699.66"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "ajuda urgente com um pagamento"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

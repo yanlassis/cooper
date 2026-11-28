@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-288",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "65dcffc2-3ace-9d58-23aa-4bdf8186f02f",
+   "evidencia": "65dcffc2-3ace-9d58-23aa-4bdf8186f02f"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Cristina Pereira",
+  "evidencia": "Thiago Cristina Pereira"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "3289.96",
+  "evidencia": "3289.96"
+ },
+ "data_fato": {
+  "valor": "17 de outubro de 2026",
+  "evidencia": "17 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Comprei em uma página de Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei em uma página de Instagram uma oferta imperdível. Conversei com o atendente Ricardo Souza, efetuei um Pix"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima realizou compra em página falsa do Instagram após conversar com suposto atendente.",
+  "evidencia": "Comprei em uma página de Instagram uma oferta imperdível. Conversei com o atendente Ricardo Souza, efetuei um Pix no valor de 3289.96"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Souza",
+   "evidencia": "Ricardo Souza"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

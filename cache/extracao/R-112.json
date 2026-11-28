@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-112",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "aa3f6dab-aeb7-32fe-8d6f-ca3ae7910a69",
+   "evidencia": "aa3f6dab-aeb7-32fe-8d6f-ca3ae7910a69"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(98) 9 5811-6778",
+   "evidencia": "(98) 9 5811-6778"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Lucas Aparecida Vieira",
+  "evidencia": "Lucas Aparecida Vieira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 5061.12",
+  "evidencia": "R$ 5061.12"
+ },
+ "data_fato": {
+  "valor": "01/10/2026",
+  "evidencia": "01/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém se passando por meu filho, dizendo que o celular dele tinha quebrado e pediu dinheiro urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou pelo filho da vítima no WhatsApp alegando que o celular quebrou e exigindo Pix urgente.",
+  "evidencia": "recebi uma mensagem no WhatsApp pelo número (98) 9 5811-6778. Era alguém se passando por meu filho, dizendo que o celular dele tinha quebrado e pediu dinheiro urgente"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência",
+   "evidencia": "pediu dinheiro urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "98907361320",
+   "evidencia": "98907361320"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

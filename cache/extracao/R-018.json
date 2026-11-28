@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-018",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "48 97226 6247",
+   "evidencia": "48 97226 6247"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Maria Henrique Martins",
+  "evidencia": "Maria Henrique Martins"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "195.96",
+  "evidencia": "R$ 195.96"
+ },
+ "data_fato": {
+  "valor": "15/11/2026",
+  "evidencia": "15/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei o perfil @achadinhos.blackfriday. A conversa começou e repetiram que era frete grátis só até meia noite. Fiz uma compra"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em perfil falso de Instagram com falsas promoções de Black Friday e pagou via Pix (chave telefone).",
+  "evidencia": "Estava navegando no Instagram dia 15/11/2026 em Natal/RN e achei o perfil @achadinhos.blackfriday. A conversa começou e repetiram que era frete grátis só até meia noite. Fiz uma compra e paguei R$ 195.96 via Pix para a chave 48 97226 6247, da titular Maria Henrique Martins, cuja conta é do C6 Bank."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ },
+ "revisar": false
+}

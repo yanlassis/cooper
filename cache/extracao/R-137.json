@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-137",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E",
+   "evidencia": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel C. Rocha",
+  "evidencia": "Gabriel C. Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1807.29",
+  "evidencia": "R$ 1807.29"
+ },
+ "data_fato": {
+  "valor": "2026-10-25",
+  "evidencia": "2026-10-25"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "Um contato com foto do meu familiar pediu dinheiro alegando urgência."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima foi contactada no WhatsApp por perfil se passando por familiar e fez um Pix.",
+  "evidencia": "Um contato com foto do meu familiar pediu dinheiro alegando urgência. Fui orientado a fazer um Pix de R$ 1807.29 da minha conta do Nubank para o Banco do Brasil."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "alegando urgência"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

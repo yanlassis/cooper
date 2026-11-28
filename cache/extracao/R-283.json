@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-283",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "813.16",
+  "evidencia": "813.16"
+ },
+ "data_fato": {
+  "valor": "31 de outubro de 2026",
+  "evidencia": "31 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta estava comprometida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso atendente sobre o Itaú e fez Pix para conta em outro banco.",
+  "evidencia": "recebi uma ligação sobre o meu Itaú. Um atendente chamado Ricardo Menezes me convenceu que minha conta estava comprometida. Fiz uma transferência de 813.16 via Pix para o Bradesco"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

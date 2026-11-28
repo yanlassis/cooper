@@ -1,0 +1,42 @@
+{
+ "relato_id": "R-088",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "8275A902-AF71-867B-1DE3-185A39A7D059",
+   "evidencia": "8275A902-AF71-867B-1DE3-185A39A7D059"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Augusto Rodrigues",
+  "evidencia": "Pedro Augusto Rodrigues"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2995.86",
+  "evidencia": "R$ 2995.86"
+ },
+ "data_fato": {
+  "valor": "18/10/2026",
+  "evidencia": "18/10/2026"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "recebi um SMS de cobrança... se tratava de boleto falso"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu SMS com cobrança falsa e pagou via Pix usando chave aleatória.",
+  "evidencia": "recebi um SMS de cobrança que achei ser legítimo. Paguei pelo Banco do Brasil um Pix no valor de R$ 2995.86 utilizando a chave 8275A902-AF71-867B-1DE3-185A39A7D059 destinada ao Bradesco"
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

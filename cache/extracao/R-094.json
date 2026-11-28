@@ -1,0 +1,66 @@
+{
+ "relato_id": "R-094",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Jose Aparecida Santos",
+  "evidencia": "Jose Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "banco Bradesco"
+ },
+ "valor_total": {
+  "valor": "1078.95",
+  "evidencia": "1078.95"
+ },
+ "data_fato": {
+  "valor": "21 de outubro de 2026",
+  "evidencia": "21 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação no meu telefone"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta bloqueada em 30 minutos"
+ },
+ "roteiro_resumo": {
+  "valor": "Falsa atendente ligou dizendo que a conta seria bloqueada, enviou link e vítima fez Pix.",
+  "evidencia": "Recebi uma ligação no meu telefone com o visor mostrando o número 71 90961 6151 de uma mulher que se identificou como doutora Patrícia Albuquerque, dizendo que eu tinha que resolver uma urgência pois estaria com a conta bloqueada em 30 minutos. Ela me mandou acessar o link token-seguranca.net/validar e fazer a verificação. Na pressa e nervosismo, acabei fazendo um Pix de 1078.95 reais da minha conta do Itaú para a chave jose.santos91@hotmail.com em nome de Jose Aparecida Santos no banco Bradesco."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "urgência"
+  },
+  {
+   "valor": "pressa e nervosismo",
+   "evidencia": "pressa e nervosismo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "doutora Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

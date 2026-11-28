@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-215",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Rodrigo C. Martins",
+  "evidencia": "Rodrigo C. Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 667.08",
+  "evidencia": "R$ 667.08"
+ },
+ "data_fato": {
+  "valor": "14 de outubro de 2026",
+  "evidencia": "14 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mandaram mensagem no meu whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que era meu parente e usaram a frase tipica deixei o celular cair na água"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser parente no WhatsApp usando desculpa de celular quebrado para pedir transferência.",
+  "evidencia": "mandaram mensagem no meu whatsapp dizendo que era meu parente... me convenceram a transferir uma quantia para ajudar"
+ },
+ "sinais": [
+  {
+   "valor": "desespero",
+   "evidencia": "Estou desesperada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

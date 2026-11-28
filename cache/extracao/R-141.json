@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-141",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF C. Ltda",
+  "evidencia": "AchadinhosBF C. Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 654,36",
+  "evidencia": "R$ 654,36"
+ },
+ "data_fato": {
+  "valor": "2026-11-20",
+  "evidencia": "2026-11-20"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "promoção de Black Friday que parecia super confiável, o www.achadinhosbf.com.br"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em site falso de Black Friday após ver anúncio no Instagram e não recebeu o produto.",
+  "evidencia": "achei um perfil com promoção de Black Friday que parecia super confiável, o www.achadinhosbf.com.br. Falei com uma atendente chamada Bruna que me convenceu a fechar a compra. Fiz um pix no valor de R$ 654,36 para a chave 30.908.453/0609-21, em nome de AchadinhosBF C. Ltda, cuja conta é no Itaú. Sou de Florianópolis/SC e uso o Banco do Brasil. Assim que fiz o pagamento, sumiram e o produto nunca chegou."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

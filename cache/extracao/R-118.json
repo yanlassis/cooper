@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-118",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "47105486586",
+   "evidencia": "47105486586"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 2160.08",
+  "evidencia": "R$ 2160.08"
+ },
+ "data_fato": {
+  "valor": "2026-10-11",
+  "evidencia": "2026-10-11"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação muito estranha no meu telefone fixo"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "rapaz que se identificou como Ricardo Menezes da segurança da Caixa... conta ia ser bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "Idoso recebeu ligação em telefone fixo de falsa central da Caixa sobre bloqueio de conta e fez Pix para conta de testes.",
+  "evidencia": "recebi uma ligação muito estranha no meu telefone fixo. Era um rapaz que se identificou como Ricardo Menezes da segurança da Caixa... mandou eu fazer um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Apavorado",
+   "evidencia": "o que me deixou apavorado"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-089406",
+   "evidencia": "SEG-089406"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

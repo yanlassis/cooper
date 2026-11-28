@@ -1,0 +1,47 @@
+{
+ "relato_id": "R-082",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 19 90538-8656",
+   "evidencia": "+55 19 90538-8656"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "48963819075",
+   "evidencia": "48963819075"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Juliana Aparecida Gomes",
+  "evidencia": "Juliana Aparecida Gomes"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 101.27",
+  "evidencia": "R$ 101.27"
+ },
+ "data_fato": {
+  "valor": "19/10/2026",
+  "evidencia": "19/10/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "navegando na internet"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "achei uma proposta de investimento que parecia muito boa"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou proposta de investimento falsa na internet e transferiu dinheiro via Pix.",
+  "evidencia": "achei uma proposta de investimento que parecia muito boa. Entrei em contato pelo número 48963819075 e me instruíram a mandar um Pix. Fiz uma transferência de R$ 101.27 pelo Mercado Pago para a chave Pix +55 19 90538-8656 no Banco Pan"
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

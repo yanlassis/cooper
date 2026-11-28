@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-027",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "47105486586",
+   "evidencia": "47105486586"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "11905330697",
+   "evidencia": "11905330697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Juliana Ribeiro",
+  "evidencia": "Juliana Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4428.51",
+  "evidencia": "R$ 4428.51"
+ },
+ "data_fato": {
+  "valor": "2026-10-18",
+  "evidencia": "2026-10-18"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposto atendente... conta bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista ligou dizendo que a conta seria bloqueada.",
+  "evidencia": "recebi uma ligação de um suposto atendente... Com medo, acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "medo",
+   "evidencia": "Com medo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-253",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(81) 9 9252-1988",
+   "evidencia": "(81) 9 9252-1988"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Francisco Carlos Lima",
+  "evidencia": "Francisco Carlos Lima"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "1494.08 reais",
+  "evidencia": "1494.08 reais"
+ },
+ "data_fato": {
+  "valor": "12/10/2026",
+  "evidencia": "12/10/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "site"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "recebi uma cobrança que parecia ser de uma conta de consumo pelo site. Conversei com o atendente Antônio que me mandou os dados. Fiz um Pix de 1494.08 reais pelo C6 Bank para a chave (81) 9 9252-1988, que pertence a Francisco Carlos Lima com conta no Itaú."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima pagou falsa cobrança de conta de consumo recebida em site.",
+  "evidencia": "recebi uma cobrança que parecia ser de uma conta de consumo pelo site. Conversei com o atendente Antônio que me mandou os dados. Fiz um Pix de 1494.08 reais pelo C6 Bank para a chave (81) 9 9252-1988, que pertence a Francisco Carlos Lima com conta no Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Antônio",
+   "evidencia": "Antônio"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

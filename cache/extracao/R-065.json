@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-065",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 2561,15",
+  "evidencia": "R$ 2561,15"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "me ligou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "uma pessoa se passando pelo PagBank me ligou. (...) Disseram que minha conta ia ser invadida."
+ },
+ "roteiro_resumo": {
+  "valor": "Falsa central do PagBank alegou invasão de conta, exigindo ligação para contato e acesso a link malicioso.",
+  "evidencia": "uma pessoa se passando pelo PagBank me ligou. Mandaram ligar no +55 21 91986-2635 e acessar o link www.token-seguranca.net. Disseram que minha conta ia ser invadida."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

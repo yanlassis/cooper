@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-249",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.lopes6@hotmail.com",
+   "evidencia": "ana.lopes6@hotmail.com"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(27) 9 6836-6557",
+   "evidencia": "(27) 9 6836-6557"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Ana Eduardo Lopes",
+  "evidencia": "Ana Eduardo Lopes"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 5797.96",
+  "evidencia": "R$ 5797.96"
+ },
+ "data_fato": {
+  "valor": "11 de outubro de 2026",
+  "evidencia": "11 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Falei pelo WhatsApp (27) 9 6836-6557"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "tentei comprar um veículo num suposto leilão online após ver anúncios."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima tentou comprar veículo em falso leilão online e realizou Pix após contato via WhatsApp.",
+  "evidencia": "tentei comprar um veículo num suposto leilão online após ver anúncios. Falei pelo WhatsApp (27) 9 6836-6557 com um atendente chamado João, que também me passou o telefone_contato 27933921803 para alinharmos os detalhes do pagamento. Fiz um Pix de R$ 5797.96 pelo Mercado Pago para a conta do Bradesco"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "João",
+   "evidencia": "João"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "27933921803",
+   "evidencia": "27933921803"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-277",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(84) 9 4451-3212",
+   "evidencia": "(84) 9 4451-3212"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Diego Eduardo Gomes",
+  "evidencia": "Diego Eduardo Gomes"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "banco Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 1955.28",
+  "evidencia": "R$ 1955.28"
+ },
+ "data_fato": {
+  "valor": "2026-11-16",
+  "evidencia": "2026-11-16"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi um zap"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "desculpa de que deixei o celular cair na água"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima via WhatsApp utilizando a desculpa de celular quebrado.",
+  "evidencia": "recebi um zap de um número com a desculpa de que deixei o celular cair na água. Achei que era meu filho. Mandei um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

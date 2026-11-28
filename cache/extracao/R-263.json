@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-263",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Barbosa",
+  "evidencia": "Pedro Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "banco Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 2.614,21",
+  "evidencia": "R$ 2.614,21"
+ },
+ "data_fato": {
+  "valor": "20/11/2026",
+  "evidencia": "20/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma chamada no telefone visor +55 13 90976-1327"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "mulher chamada Patrícia, dizendo ser do Sicredi. Ela me informou que haviam feito empréstimos no meu nome"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do Sicredi sobre empréstimos indevidos e fez Pix.",
+  "evidencia": "dizendo ser do Sicredi. Ela me informou que haviam feito empréstimos no meu nome"
+ },
+ "sinais": [
+  {
+   "valor": "pressão psicológica",
+   "evidencia": "Sob muita pressão"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "mulher chamada Patrícia"
+  },
+  "protocolo": {
+   "valor": "2026/229529",
+   "evidencia": "2026/229529"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "número 21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

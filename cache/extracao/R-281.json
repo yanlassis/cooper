@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-281",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "chave e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Larissa Aparecida Santos",
+  "evidencia": "Larissa Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "1575.37",
+  "evidencia": "1575.37"
+ },
+ "data_fato": {
+  "valor": "24 de outubro de 2026",
+  "evidencia": "24 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que eram do Banco Pan e que minha conta tinha invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão na conta e realizou transferência via Pix.",
+  "evidencia": "recebi uma ligação no meu celular que marcava no visor o número (21) 9 2576-6282, dizendo que eram do Banco Pan e que minha conta tinha invasão. Fiquei muito assustada, puseram pressa. Acabei fazendo um pix de 1575.37 para o C6 Bank"
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "puseram pressa"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-902308",
+   "evidencia": "SEG-902308"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

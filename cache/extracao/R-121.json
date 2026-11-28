@@ -1,0 +1,47 @@
+{
+ "relato_id": "R-121",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(84) 9 4451-3212",
+   "evidencia": "(84) 9 4451-3212"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 9769-5864",
+   "evidencia": "(62) 9 9769-5864"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Diego E. Gomes",
+  "evidencia": "Diego E. Gomes"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 386.89",
+  "evidencia": "R$ 386.89"
+ },
+ "data_fato": {
+  "valor": "2026-11-17",
+  "evidencia": "2026-11-17"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no meu WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que era meu filho. Fiquei preocupada, ele pediu uma ajuda financeira"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho e fez um Pix.",
+  "evidencia": "recebi uma mensagem no meu WhatsApp de um número novo, o (62) 9 9769-5864, dizendo que era meu filho. Fiquei preocupada, ele pediu uma ajuda financeira e acabei fazendo um Pix"
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-233",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "chave 30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 1018.05",
+  "evidencia": "R$ 1018.05"
+ },
+ "data_fato": {
+  "valor": "20/11/2026",
+  "evidencia": "20/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "anúncio no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "loja com a promessa de frete grátis"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou kit de panelas em loja falsa no Instagram após ver promoção de frete grátis, pagou via Pix e o chat sumiu.",
+  "evidencia": "anúncio no Instagram de uma loja... comprei um kit de panelas e paguei... produto nunca chegou e o chat sumiu"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência/Promoção",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis até meia-noite",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ },
+ "revisar": false
+}

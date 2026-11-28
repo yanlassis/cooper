@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-150",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Eduardo Santos",
+  "evidencia": "Thiago Eduardo Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2675.06",
+  "evidencia": "R$ 2675.06"
+ },
+ "data_fato": {
+  "valor": "2026-11-27",
+  "evidencia": "2026-11-27"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no visor"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "disseram ser da central do meu banco Santander"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima idosa recebeu ligação de falsa central bancária com aviso de invasão de conta e fez Pix para chave aleatória.",
+  "evidencia": "recebi uma ligação no visor pelo número +55 84 94777-2762. Disseram ser da central do meu banco Santander, com a atendente doutora Patrícia Albuquerque me afirmando que a conta havia sido invadida. Anotei o protocolo 2026/991934. Fiz um Pix no valor de R$ 2675.06"
+ },
+ "sinais": [
+  {
+   "valor": "81 anos",
+   "evidencia": "Tenho 81 anos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "doutora Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/991934",
+   "evidencia": "2026/991934"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

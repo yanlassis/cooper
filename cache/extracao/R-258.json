@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-258",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "750.14 reais",
+  "evidencia": "750.14 reais"
+ },
+ "data_fato": {
+  "valor": "24/11/2026",
+  "evidencia": "24/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Vi um anúncio no instagram.com/achadinhos.blackfriday sobre uma promoção imperdível. A atendente Bruna me atendeu super rápido. Fiz um Pix de 750.14 reais pela minha conta do Nubank para a chave 30908453060921, da empresa AchadinhosBF Comércio Ltda no banco Itaú. Assim que paguei, sumiram do Instagram"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em perfil falso de Instagram com falsa promoção e não recebeu o produto.",
+  "evidencia": "Vi um anúncio no instagram.com/achadinhos.blackfriday sobre uma promoção imperdível. A atendente Bruna me atendeu super rápido. Fiz um Pix de 750.14 reais pela minha conta do Nubank para a chave 30908453060921, da empresa AchadinhosBF Comércio Ltda no banco Itaú. Assim que paguei, sumiram do Instagram"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "instagram.com/achadinhos.blackfriday",
+   "evidencia": "instagram.com/achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

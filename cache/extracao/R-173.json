@@ -1,0 +1,42 @@
+{
+ "relato_id": "R-173",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Augusto Gomes",
+  "evidencia": "Thiago Augusto Gomes"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "PicPay"
+ },
+ "valor_total": {
+  "valor": "R$ 5481,04",
+  "evidencia": "R$ 5481,04"
+ },
+ "data_fato": {
+  "valor": "10 de novembro de 2026",
+  "evidencia": "10 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Me ligaram"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "central de segurança do banco dizendo que tinham feito empréstimos no meu nome"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança bancária e foi induzida a transferir dinheiro para conta segura para bloquear empréstimos fraudulentos.",
+  "evidencia": "Me ligaram da tal central de segurança do banco dizendo que tinham feito empréstimos no meu nome. Mandaram eu transferir o dinheiro para uma conta segura para bloquear as fraudes. Fiz um Pix de R$ 5481,04 sem usar chave, direto para a conta do PicPay em nome de Thiago Augusto Gomes."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

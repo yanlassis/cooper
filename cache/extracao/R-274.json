@@ -1,0 +1,50 @@
+{
+ "relato_id": "R-274",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 0671-8476",
+   "evidencia": "(62) 9 0671-8476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Rocha",
+  "evidencia": "Eduarda Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 424.59",
+  "evidencia": "R$ 424.59"
+ },
+ "data_fato": {
+  "valor": "2026-11-01",
+  "evidencia": "2026-11-01"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "se passando por familiar"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser familiar no WhatsApp e pediu ajuda financeira.",
+  "evidencia": "recebi uma mensagem pelo WhatsApp do número (62) 9 0671-8476 de alguém dizendo que o celular caiu na água e se passando por familiar. Pediram ajuda financeira e fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "o celular caiu na água",
+   "evidencia": "celular caiu na água"
+  }
+ },
+ "revisar": false
+}

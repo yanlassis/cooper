@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-174",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 1182,01",
+  "evidencia": "R$ 1182,01"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi um anúncio no Instagram no perfil achadinhosbf.com.br com a frase frete grátis só até meia noite"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em golpe de loja falsa no Instagram, pagando via Pix por produtos que nunca foram entregues.",
+  "evidencia": "vi um anúncio no Instagram no perfil achadinhosbf.com.br com a frase frete grátis só até meia noite. Achei que era confiável e comprei umas coisas. Paguei R$ 1182,01 via Pix para o titular Aline Henrique Carvalho, sem chave pix, direto para o C6 Bank."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "achadinhosbf.com.br",
+   "evidencia": "achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ },
+ "revisar": false
+}

@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-222",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "PEDRO CRISTINA BARBOSA",
+  "evidencia": "PEDRO CRISTINA BARBOSA"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 1431.1",
+  "evidencia": "R$ 1431.1"
+ },
+ "data_fato": {
+  "valor": "19/11/2026",
+  "evidencia": "19/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone tocou com uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta tinha sido invadida por hackers"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão por hackers e foi induzida a transferir dinheiro.",
+  "evidencia": "informando que minha conta tinha sido invadida por hackers. Me passaram o telefone_contato (21) 9 1986-2635 e mandaram acessar o link https://token-seguranca.net/validar para cancelar umas transações suspeitas"
+ },
+ "sinais": [
+  {
+   "valor": "muito nervosa",
+   "evidencia": "Fiquei muito nervosa, tenho 80 anos e não entendo bem dessas tecnologias."
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

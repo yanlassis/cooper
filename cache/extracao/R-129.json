@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-129",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "camila.alves66@outlook.com",
+   "evidencia": "camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Alves",
+  "evidencia": "Camila Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 713.94",
+  "evidencia": "R$ 713.94"
+ },
+ "data_fato": {
+  "valor": "2026-11-21",
+  "evidencia": "2026-11-21"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "perfil @achadinhos.blackfriday do Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi uma promoção imperdível no perfil @achadinhos.blackfriday do Instagram. Falei com a atendente Bruna e comprei um produto."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em perfil falso no Instagram e fez Pix, mas não recebeu a mercadoria.",
+  "evidencia": "vi uma promoção imperdível no perfil @achadinhos.blackfriday do Instagram. Falei com a atendente Bruna e comprei um produto. Fiz um Pix de R$ 713.94 do Itaú para o próprio Itaú"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

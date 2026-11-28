@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-183",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "bruno.santos84@outlook.com",
+   "evidencia": "bruno.santos84@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Bruno Cristina Santos",
+  "evidencia": "Bruno Cristina Santos"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 4022.24",
+  "evidencia": "R$ 4022.24"
+ },
+ "data_fato": {
+  "valor": "10/10/2026",
+  "evidencia": "10/10/2026"
+ },
+ "canal": {
+  "valor": "outro",
+  "evidencia": "recebi uma cobrança"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "recebi uma cobrança que parecia ser da minha conta de consumo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima pagou uma cobrança falsa de conta de consumo acreditando ser verídica.",
+  "evidencia": "recebi uma cobrança que parecia ser da minha conta de consumo... Acabei fazendo um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Wellington",
+   "evidencia": "Wellington"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

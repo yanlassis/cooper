@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-279",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "80557809590",
+   "evidencia": "80557809590"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Rafael Augusto Gomes",
+  "evidencia": "Rafael Augusto Gomes"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "banco Caixa"
+ },
+ "valor_total": {
+  "valor": "R$ 5214.4",
+  "evidencia": "R$ 5214.4"
+ },
+ "data_fato": {
+  "valor": "2026-11-26",
+  "evidencia": "2026-11-26"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposta central de segurança do banco"
+ },
+ "roteiro_resumo": {
+  "valor": "Falsa central de segurança convenceu a vítima a fazer transferência de segurança.",
+  "evidencia": "recebi uma ligação de uma suposta central de segurança do banco avisando que minha conta estava comprometida. O atendente Bruno me conduziu a fazer uma transferência de segurança. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruno",
+   "evidencia": "Bruno"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

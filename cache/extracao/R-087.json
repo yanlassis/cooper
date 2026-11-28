@@ -1,0 +1,42 @@
+{
+ "relato_id": "R-087",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 84 96255-4798",
+   "evidencia": "+55 84 96255-4798"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Antônio Barbosa",
+  "evidencia": "Antônio Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Nubank",
+  "evidencia": "Nubank"
+ },
+ "valor_total": {
+  "valor": "R$ 4461.76",
+  "evidencia": "R$ 4461.76"
+ },
+ "data_fato": {
+  "valor": "25/10/2026",
+  "evidencia": "25/10/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_emprego",
+  "evidencia": "achei uma vaga de emprego tentadora no instagram. Me cobraram uma taxa para o cadastro"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou falsa vaga de emprego no Instagram e pagou taxa de cadastro.",
+  "evidencia": "achei uma vaga de emprego tentadora no instagram. Me cobraram uma taxa para o cadastro e eu fiz um Pix de R$ 4461.76"
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

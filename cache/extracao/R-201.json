@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-201",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Larissa Aparecida Santos",
+  "evidencia": "Larissa Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 4253.95",
+  "evidencia": "R$ 4253.95"
+ },
+ "data_fato": {
+  "valor": "24 de outubro de 2026",
+  "evidencia": "24 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo ser do Bradesco. Ele me deixou muito assustada, falou que minha conta tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso funcionário do banco afirmando que a conta foi invadida e realizou transferência via Pix.",
+  "evidencia": "recebi uma ligação no meu celular que aparecia o número 21 96293 5001 aqui em Niterói/RJ. Era um homem que se identificou como Ricardo de Menezes, dizendo ser do Bradesco. Ele me deixou muito assustada, falou que minha conta tinha sido invadida... Mandou eu transferir um valor de R$ 4253.95 para uma chave Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "em 30 minutos a conta seria bloqueada se eu não fizesse nada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "em 30 minutos a conta seria bloqueada se eu não fizesse nada",
+   "evidencia": "em 30 minutos a conta seria bloqueada se eu não fizesse nada"
+  }
+ },
+ "revisar": false
+}

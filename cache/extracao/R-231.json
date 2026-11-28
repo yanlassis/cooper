@@ -1,0 +1,66 @@
+{
+ "relato_id": "R-231",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "chave Pix 850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Eduardo Santos",
+  "evidencia": "Thiago Eduardo Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4847.28",
+  "evidencia": "R$ 4847.28"
+ },
+ "data_fato": {
+  "valor": "23/11/2026",
+  "evidencia": "23/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação desesperadora"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizia ser do meu banco... minha conta tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão de conta e foi induzida a acessar site falso e fazer Pix.",
+  "evidencia": "recebi uma ligação desesperadora de alguém que dizia ser do meu banco... conta tinha sido invadida... Acabei fazendo uma transferência via Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência",
+   "evidencia": "precisava agir rápido"
+  },
+  {
+   "valor": "Idosa",
+   "evidencia": "tenho 70 anos e não entendo bem dessas tecnologias"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/706037",
+   "evidencia": "2026/706037"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

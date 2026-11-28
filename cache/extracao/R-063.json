@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-063",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 1758,97",
+  "evidencia": "R$ 1758,97"
+ },
+ "data_fato": {
+  "valor": "11/10/2026",
+  "evidencia": "11/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que minha conta do PicPay tinha invasão."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas ligaram afirmando invasão na conta e instruíram transferência para proteger o saldo.",
+  "evidencia": "dizendo que minha conta do PicPay tinha invasão. Me passaram o telefone (11) 9 0533-0697 para resolver e um protocolo SEG-567924. Acabei fazendo um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-567924",
+   "evidencia": "SEG-567924"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

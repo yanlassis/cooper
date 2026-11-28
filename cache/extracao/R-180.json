@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-180",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 935,03",
+  "evidencia": "R$ 935,03"
+ },
+ "data_fato": {
+  "valor": "25/11/2026",
+  "evidencia": "25/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Acessei o perfil www.achadinhosbf.com.br no Instagram e fiz um pedido na Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima realizou pedido em perfil de loja falsa no Instagram durante a Black Friday e pagou via Pix para empresa em conta do Itaú.",
+  "evidencia": "Acessei o perfil www.achadinhosbf.com.br no Instagram e fiz um pedido na Black Friday. Fiz um Pix de R$ 935,03 para a chave 30908453060921, da empresa AchadinhosBF Comércio Ltda, no banco Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,66 @@
+{
+ "relato_id": "R-051",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "chave vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "em nome de Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "para a conta do Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4,210.92",
+  "evidencia": "R$ 4,210.92"
+ },
+ "data_fato": {
+  "valor": "02/11/2026",
+  "evidencia": "02/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizia ser da central de segurança do PagBank"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão de conta e induzida a fazer transferência Pix após acessar link malicioso e ligar para contato falso.",
+  "evidencia": "recebi uma ligação de uma pessoa que dizia ser da central de segurança do PagBank. A atendente, que se identificou como Patrícia, me disse que minha conta estava sofrendo uma invasão e que eu precisava agir rápido pra proteger minhas economias."
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "precisava agir rápido pra proteger minhas economias"
+  },
+  {
+   "valor": "nervosismo",
+   "evidencia": "Nervoso com a situação e sem saber direito o que estava fazendo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "A atendente, que se identificou como Patrícia"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

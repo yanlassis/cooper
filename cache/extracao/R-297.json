@@ -1,0 +1,58 @@
+{
+ "relato_id": "R-297",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62949677155",
+   "evidencia": "62949677155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "1311.34",
+  "evidencia": "1311.34"
+ },
+ "data_fato": {
+  "valor": "30/10/2026",
+  "evidencia": "30/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi uma mensagem no meu celular de um número que dizia ser meu filho, com o WhatsApp 62949677155"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizia ser meu filho... que o celular caiu na água, por isso estava com número novo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima foi contactada por golpista fingindo ser o filho com número novo e fez transferência Pix.",
+  "evidencia": "recebi uma mensagem no meu celular de um número que dizia ser meu filho, com o WhatsApp 62949677155. Ele me mandou mensagem dizendo que o celular caiu na água... e ele pediu pra eu fazer uma transferencia de 1311.34 pra ajudar ele a comprar um aparelho novo logo."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "comprar um aparelho novo logo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-186",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comercio Ltda",
+  "evidencia": "AchadinhosBF Comercio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 1150.18",
+  "evidencia": "R$ 1150.18"
+ },
+ "data_fato": {
+  "valor": "26/11/2026",
+  "evidencia": "26/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "lojinha de Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei umas coisas numa lojinha de Instagram... A atendente Bruna me garantiu a promoção com a frase frete grátis só até meia noite"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em loja falsa no Instagram e foi bloqueada após o pagamento.",
+  "evidencia": "Comprei umas coisas numa lojinha de Instagram... Fiz um Pix... Assim que paguei, me bloquearam."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ },
+ "revisar": false
+}

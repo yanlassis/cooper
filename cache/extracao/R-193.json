@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-193",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "no nome de Rodrigo Cristina Martins."
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "para o Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1066.91",
+  "evidencia": "de R$ 1066.91"
+ },
+ "data_fato": {
+  "valor": "09/10/2026",
+  "evidencia": "no dia 09/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "pessoa dizia ser meu filho e pediu dinheiro emprestado."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou pelo filho da vítima no WhatsApp pedindo dinheiro emprestado.",
+  "evidencia": "Recebi uma mensagem no WhatsApp de um número desconhecido, mas a pessoa dizia ser meu filho e pediu dinheiro emprestado."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "achando que era urgente."
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "atendente chamado Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

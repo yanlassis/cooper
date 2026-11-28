@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-085",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José A. Santos",
+  "evidencia": "José A. Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "1.584,54 reais",
+  "evidencia": "1.584,54 reais"
+ },
+ "data_fato": {
+  "valor": "27 de outubro de 2026",
+  "evidencia": "27 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Recebi uma ligação dizendo que minha conta no PicPay ia sofrer uma conta bloqueada em 30 minutos por invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista ligou se passando por central de segurança de aplicativo, alegando bloqueio iminente.",
+  "evidencia": "Recebi uma ligação dizendo que minha conta no PicPay ia sofrer uma conta bloqueada em 30 minutos por invasão. O homem me deu o protocolo 2026/946223 e mandou eu acessar o site token-seguranca.net/validar"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência de bloqueio",
+   "evidencia": "ia sofrer uma conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/946223",
+   "evidencia": "2026/946223"
+  },
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-136",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Cristina Barbosa",
+  "evidencia": "Pedro Cristina Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 4248.15",
+  "evidencia": "R$ 4248.15"
+ },
+ "data_fato": {
+  "valor": "2026-11-16",
+  "evidencia": "2026-11-16"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Me ligaram"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Me ligaram dizendo aquela história clássica de conta bloqueada em 30 minutos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central sobre bloqueio de conta e realizou um Pix.",
+  "evidencia": "Me ligaram dizendo aquela história clássica de conta bloqueada em 30 minutos, me passaram o contato (21) 9 1986-2635 e me deixaram apavorado achando que iam roubar todas as minhas economias. O atendente me induziu a fazer um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência / prazo de bloqueio",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

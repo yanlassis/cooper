@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-052",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "chave jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Aparecida Santos",
+  "evidencia": "titular José Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "para o Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 3,533.22",
+  "evidencia": "R$ 3,533.22"
+ },
+ "data_fato": {
+  "valor": "25/10/2026",
+  "evidencia": "25/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram que eram do Itaú e que minha conta tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do Itaú alegando invasão de conta, acessou link e realizou Pix para conta de terceiro.",
+  "evidencia": "Disseram que eram do Itaú e que minha conta tinha sido invadida. Mmandaram eu entrar no site token-seguranca.net/validar e ligar no 21 91986 2635."
+ },
+ "sinais": [
+  {
+   "valor": "apavorada",
+   "evidencia": "Eu tava tão apavorada que fiz tudo que o atendente pediu"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

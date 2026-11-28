@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-151",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "chave e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "LARISSA APARECIDA SANTOS",
+  "evidencia": "LARISSA APARECIDA SANTOS"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "banco C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 2003,99",
+  "evidencia": "R$ 2003,99"
+ },
+ "data_fato": {
+  "valor": "23 de outubro de 2026",
+  "evidencia": "23 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "disse que trabalhava na segurança da Caixa e que minha conta tava sofrendo invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso funcionário da segurança do banco alertando sobre invasão de conta e foi induzida a fazer transferência Pix para regularizar.",
+  "evidencia": "O homem que se identificou como Ricardo disse que trabalhava na segurança da Caixa e que minha conta tava sofrendo invasão. Ele me passou orientações e mandou eu fazer um pix pra regularizar a situação."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "se identificou como Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "telefone 11 90533 0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

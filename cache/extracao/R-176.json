@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-176",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Pedro.barbosa29@outlook.com",
+   "evidencia": "Pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Barbosa",
+  "evidencia": "Pedro Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 1123,4",
+  "evidencia": "R$ 1123,4"
+ },
+ "data_fato": {
+  "valor": "13 de novembro de 2026",
+  "evidencia": "13 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta ia ser bloqueada por invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária sob alegação de bloqueio de conta e fez Pix sob pressão.",
+  "evidencia": "recebi uma ligação de uma mulher chamada Patrícia, dizendo que minha conta ia ser bloqueada por invasão. Ela me mandou ligar no (21) 9 1986-2635. Sob pressão, fiz um Pix no valor de R$ 1123,4 para a chave Pedro.barbosa29@outlook.com, do titular Pedro Barbosa, no banco Santander."
+ },
+ "sinais": [
+  {
+   "valor": "pressão",
+   "evidencia": "Sob pressão"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-199",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Camila.alves66@outlook.com",
+   "evidencia": "chave Camila.alves66@outlook.com"
+  },
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "chave 30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comercio Ltda",
+  "evidencia": "em nome de Camila Aparecida Alves. (...) AchadinhosBF Comercio Ltda."
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "para o Itaú foi de R$ 636.49 (...) para o Itaú também"
+ },
+ "valor_total": {
+  "valor": "R$ 1060.82",
+  "evidencia": "A primeira (...) foi de R$ 636.49 (...) A segunda foi de R$ 424.33"
+ },
+ "data_fato": {
+  "valor": "20/11/2026",
+  "evidencia": "no dia 20/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "vi um perfil no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi um perfil no Instagram @achadinhos.blackfriday com promoção imperdível"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produtos em perfil falso de Instagram e nunca recebeu os itens.",
+  "evidencia": "vi um perfil no Instagram @achadinhos.blackfriday com promoção imperdível e a frase frete grátis só até meia noite. Fiz duas compras."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite."
+  }
+ },
+ "revisar": false
+}

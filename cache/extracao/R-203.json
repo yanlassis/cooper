@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-203",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 92992 3374",
+   "evidencia": "62 92992 3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo C. Martins",
+  "evidencia": "Rodrigo C. Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 814.78",
+  "evidencia": "R$ 814.78"
+ },
+ "data_fato": {
+  "valor": "15 de outubro de 2026",
+  "evidencia": "15 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizia ser meu filho, com número novo, e pediu um favor urgente em dinheiro"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista fingindo ser seu filho com número novo e fez transferência via Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp do número 62 92992 3374... A pessoa dizia ser meu filho, com número novo, e pediu um favor urgente em dinheiro... fiz uma transferência via Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "pediu um favor urgente em dinheiro"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

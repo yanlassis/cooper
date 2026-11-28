@@ -1,0 +1,50 @@
+{
+ "relato_id": "R-240",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 545.52",
+  "evidencia": "R$ 545.52"
+ },
+ "data_fato": {
+  "valor": "24/11/2026",
+  "evidencia": "24/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "pelo Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei roupas numa promoção de Black Friday pelo Instagram"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou roupas em falso perfil de promoção de Black Friday no Instagram, realizou transferência manual e foi bloqueada.",
+  "evidencia": "Comprei roupas numa promoção de Black Friday pelo Instagram... fiz a transferência por dados manuais... fui bloqueada"
+ },
+ "sinais": [
+  {
+   "valor": "Bloqueio",
+   "evidencia": "fui bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

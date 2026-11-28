@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-001",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "usando a chave 30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Ltda",
+  "evidencia": "em nome de AchadinhosBF Ltda."
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "conta do Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 1124.07",
+  "evidencia": "R$ 1124.07"
+ },
+ "data_fato": {
+  "valor": "30/11/2026",
+  "evidencia": "30/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "página no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei uma página no Instagram chamada @achadinhos.blackfriday vendendo umas coisas bem baratas por causa da Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vitima comprou produtos baratos em perfil falso de Instagram e perdeu dinheiro no Pix.",
+  "evidencia": "achei uma página no Instagram chamada @achadinhos.blackfriday vendendo umas coisas bem baratas por causa da Black Friday. Fiz um pix de R$ 1124.07 para a conta do Itaú... Só que depois que o pagamento caiu, eles sumiram"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

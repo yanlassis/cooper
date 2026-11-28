@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-143",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "84944513212",
+   "evidencia": "84944513212"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Diego Eduardo Gomes",
+  "evidencia": "Diego Eduardo Gomes"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 1460.86",
+  "evidencia": "R$ 1460.86"
+ },
+ "data_fato": {
+  "valor": "2026-11-29",
+  "evidencia": "2026-11-29"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Recebi mensagem"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "Recebi mensagem de um número dizendo ser meu filho"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima idosa recebeu mensagem de suposto filho pedindo dinheiro via Pix sob a desculpa de celular quebrado.",
+  "evidencia": "Recebi mensagem de um número dizendo ser meu filho, alegando que \"deixei o celular cair na água\". Falei com um tal de Sandro também. Acabei fazendo um Pix de R$ 1460.86 para a chave 84944513212"
+ },
+ "sinais": [
+  {
+   "valor": "81 anos",
+   "evidencia": "tenho 81 anos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

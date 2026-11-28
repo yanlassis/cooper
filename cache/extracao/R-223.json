@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-223",
+ "chaves_pix": [],
+ "telefones_golpista": [
+  {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Lucas Eduardo Soares",
+  "evidencia": "Lucas Eduardo Soares"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 1005.11",
+  "evidencia": "R$ 1005.11"
+ },
+ "data_fato": {
+  "valor": "10/10/2026",
+  "evidencia": "10/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação urgente"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta do Neon ia sofrer uma contaminação"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central dizendo que a conta seria contaminada e realizou Pix para evitar prejuízos.",
+  "evidencia": "conta do Neon ia sofrer uma contaminação e que a frasase_tipica era conta bloqueada em 30 minutos. Me deram o número 11 90533 0697 para ligar e um protocolo SEG-681218 para anotar. O suposto atendente falou que eu precisava transferir o saldo"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "ligação urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-681218",
+   "evidencia": "SEG-681218"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

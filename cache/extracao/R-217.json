@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-217",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1537.07",
+  "evidencia": "R$ 1537.07"
+ },
+ "data_fato": {
+  "valor": "14/10/2026",
+  "evidencia": "14/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "golpe no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "pessoa fingia ser um familiar que tinha trocado de número"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em golpe no WhatsApp onde golpista fingia ser familiar que trocou de número.",
+  "evidencia": "Cai num golpe no WhatsApp onde a pessoa fingia ser um familiar que tinha trocado de número. Acreditando na história, fiz uma transferência"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

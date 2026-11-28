@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-170",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30908453060921",
+   "evidencia": "para a chave 30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comercio Ltda",
+  "evidencia": "conta do Itaú de AchadinhosBF Comercio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "conta do Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 444.8",
+  "evidencia": "R$ 444.8"
+ },
+ "data_fato": {
+  "valor": "24/11/2026",
+  "evidencia": "24/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "navegando no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei uma loja com a promoção de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em loja falsa no Instagram após atendimento por chat e não recebeu o produto.",
+  "evidencia": "Estava navegando no Instagram e achei uma loja com a promoção de Black Friday. Falei com a atendente Bruna que me convenceu dizendo a frase frete grátis só até meia noite. Paguei pelo Itaú o valor de R$ 444.8 no Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "atendente Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ },
+ "revisar": false
+}

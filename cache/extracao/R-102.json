@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-102",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4845.76",
+  "evidencia": "R$ 4845.76"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta do PagBank estava sendo invadida por criminosos de outro estado e que eu precisava transferir meus fundos para uma conta segura"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por central de atendimento bancário dizendo que a conta estava sendo invadida, induzindo a vítima a transferir os fundos.",
+  "evidencia": "O atendente, que se identificou como Ricardo de Menezes... disse que minha conta do PagBank estava sendo invadida... e que eu precisava transferir meus fundos para uma conta segura"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "imediatamente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-845164",
+   "evidencia": "SEG-845164"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

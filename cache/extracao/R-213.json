@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-213",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Eduardo Santos",
+  "evidencia": "Thiago Eduardo Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 3284.71",
+  "evidencia": "R$ 3284.71"
+ },
+ "data_fato": {
+  "valor": "28/11/2026",
+  "evidencia": "28/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma chamada da falsa central do PagBank"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposta atendente doutora Patrícia Albuquerque me convenceu de que minha conta estava comprometida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do PagBank informando conta comprometida e fez Pix.",
+  "evidencia": "recebi uma chamada da falsa central do PagBank. A suposta atendente doutora Patrícia Albuquerque me convenceu de que minha conta estava comprometida... acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "medo",
+   "evidencia": "Com muito medo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/137964",
+   "evidencia": "2026/137964"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-005",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Marcos C. Vieira",
+  "evidencia": "Marcos C. Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "próprio Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2742.01",
+  "evidencia": "R$ 2742.01"
+ },
+ "data_fato": {
+  "valor": "06/11/2026",
+  "evidencia": "06/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso funcionário do banco alegando risco na conta e fez Pix.",
+  "evidencia": "recebi uma ligação de um tal de Ricardo Menezes do Bradesco... mandou eu ligar no +55 11 90533-0697 porque minha conta estava em risco. Nervoso, acabei fazendo um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-575461",
+   "evidencia": "SEG-575461"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

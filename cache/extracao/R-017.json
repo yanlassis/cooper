@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-017",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "907.61",
+  "evidencia": "R$ 907.61"
+ },
+ "data_fato": {
+  "valor": "02/11/2026",
+  "evidencia": "02/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "ligação absurda de uma falsa central de fraudes"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas fingiram ser central de fraudes de banco, passaram protocolo e telefone de contato para induzir Pix.",
+  "evidencia": "recebi uma ligação absurda de uma falsa central de fraudes. O atendente Ricardo de Menezes me passou o protocolo SEG-461955 e pediu para eu ligar no (11) 9 0533-0697. Disseram que minha conta do C6 Bank estava em risco. Por pânico, fiz um Pix de R$ 907.61 para a conta no Bradesco do titular Marcos Carlos Vieira."
+ },
+ "sinais": [
+  {
+   "valor": "pânico",
+   "evidencia": "pânico"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-461955",
+   "evidencia": "SEG-461955"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

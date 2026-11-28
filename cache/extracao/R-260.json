@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-260",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.martins46@bol.com.br",
+   "evidencia": "Rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 62 92992-3374",
+   "evidencia": "+55 62 92992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "1904.22 reais",
+  "evidencia": "1904.22 reais"
+ },
+ "data_fato": {
+  "valor": "02/10/2026",
+  "evidencia": "02/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "recebi uma mensagem no WhatsApp do número +55 62 92992-3374 com a frase frase_tipica: meu celular caiu na água. A pessoa fingia ser meu parente pedindo ajuda urgente. Acabei fazendo um Pix de 1904.22 reais da minha conta do Banco Pan"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por parente no WhatsApp com desculpa de celular quebrado para pedir dinheiro.",
+  "evidencia": "recebi uma mensagem no WhatsApp do número +55 62 92992-3374 com a frase frase_tipica: meu celular caiu na água. A pessoa fingia ser meu parente pedindo ajuda urgente. Acabei fazendo um Pix de 1904.22 reais da minha conta do Banco Pan"
+ },
+ "sinais": [
+  {
+   "valor": "ajuda urgente",
+   "evidencia": "ajuda urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

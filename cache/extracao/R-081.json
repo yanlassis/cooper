@@ -1,0 +1,46 @@
+{
+ "relato_id": "R-081",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "+55 62 92992-3374",
+   "evidencia": "+55 62 92992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo C. Martins",
+  "evidencia": "Rodrigo C. Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "947,68 reais",
+  "evidencia": "947,68 reais"
+ },
+ "data_fato": {
+  "valor": "11/10/2026",
+  "evidencia": "11/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que era o meu filho, falando que o celular caiu na água e por isso ele tava usando aquele número novo"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser o filho da vítima no WhatsApp e pediu dinheiro sob pretexto de urgência.",
+  "evidencia": "Um rapaz me mandou mensagem do número +55 62 92992-3374 dizendo que era o meu filho, falando que o celular caiu na água e por isso ele tava usando aquele número novo. Eu fiquei desesperada achando que era ele mesmo, ele inventou que precisava pagar uma urgência. Acabei fazendo um Pix de 947,68 reais achando que ia ajudar ele."
+ },
+ "sinais": [
+  {
+   "valor": "Urgência fingida",
+   "evidencia": "ele inventou que precisava pagar uma urgência"
+  }
+ ],
+ "assinatura": null,
+ "revisar": false
+}

@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-031",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "92 93336 7513",
+   "evidencia": "92 93336 7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "863.69",
+  "evidencia": "863.69 reais"
+ },
+ "data_fato": {
+  "valor": "2026-11-06",
+  "evidencia": "2026-11-06"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "anúncio no instagram de uma loja fazendo promoção de Black Friday. Fui lá e comprei umas coisas... o produto nunca chegou na minha casa"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em loja falsa no Instagram e não recebeu o produto.",
+  "evidencia": "vi um anúncio no instagram de uma loja fazendo promoção de Black Friday. Fui lá e comprei umas coisas... o produto nunca chegou na minha casa."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

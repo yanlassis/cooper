@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-117",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "780.630.628-24",
+   "evidencia": "780.630.628-24"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José d. Pereira",
+  "evidencia": "José d. Pereira"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 3594.39",
+  "evidencia": "R$ 3594.39"
+ },
+ "data_fato": {
+  "valor": "10/11/2026",
+  "evidencia": "10/11/2026"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "anúncio por SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_aluguel",
+  "evidencia": "negócio seguro de aluguel após ver um anúncio por SMS"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em golpe de falso aluguel após anúncio por SMS e realizou pagamento via Pix.",
+  "evidencia": "achei que estava fazendo um negócio seguro de aluguel após ver um anúncio por SMS. A atendente Ana me garantiu... Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ana",
+   "evidencia": "Ana"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

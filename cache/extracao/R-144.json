@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-144",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "ce77a826-64b9-1bce-2d7d-77144da227f4",
+   "evidencia": "ce77a826-64b9-1bce-2d7d-77144da227f4"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Fernanda Eduardo Carvalho",
+  "evidencia": "Fernanda Eduardo Carvalho"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "PicPay"
+ },
+ "valor_total": {
+  "valor": "R$ 1394.34",
+  "evidencia": "R$ 1394.34"
+ },
+ "data_fato": {
+  "valor": "2026-10-18",
+  "evidencia": "2026-10-18"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "proposta no Instagram sobre investimento com retorno alto"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em golpe de investimento com alto retorno no Instagram e perdeu dinheiro via Pix.",
+  "evidencia": "vi uma proposta no Instagram sobre investimento com retorno alto que parecia muito real. Moro em Niterói/RJ e tenho conta no Neon. Fiz uma transferência de R$ 1394.34 usando a chave Pix ce77a826-64b9-1bce-2d7d-77144da227f4 para o titular Fernanda Eduardo Carvalho, cuja conta é no PicPay."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

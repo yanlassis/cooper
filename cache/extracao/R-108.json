@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-108",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.martins46@bol.com.br",
+   "evidencia": "Rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 92992 3374",
+   "evidencia": "62 92992 3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 843.93",
+  "evidencia": "R$ 843.93"
+ },
+ "data_fato": {
+  "valor": "07/10/2026",
+  "evidencia": "07/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que era meu filho e que meu celular caiu na água"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima no WhatsApp usando a desculpa de celular quebrado, solicitando ajuda financeira.",
+  "evidencia": "Uma pessoa me mandou mensagem do número 62 92992 3374 dizendo que era meu filho e que meu celular caiu na água... Para socorrer ele, fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

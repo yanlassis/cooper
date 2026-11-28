@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-069",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "34 90617 3625",
+   "evidencia": "34 90617 3625"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 924,08",
+  "evidencia": "R$ 924,08"
+ },
+ "data_fato": {
+  "valor": "11/11/2026",
+  "evidencia": "11/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém fingindo ser meu filho com a frase_tipica o celular caiu na água."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser o filho da vítima via WhatsApp alegando que o celular caiu na água e pediu Pix.",
+  "evidencia": "Recebi mensagem no WhatsApp de alguém fingindo ser meu filho com a frase_tipica o celular caiu na água. Como sou idosa e fiquei afla, acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "vítima idosa",
+   "evidencia": "Como sou idosa e fiquei afla"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "o celular caiu na água",
+   "evidencia": "o celular caiu na água"
+  }
+ },
+ "revisar": false
+}

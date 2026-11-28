@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-053",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.ferreira53@yahoo.com.br",
+   "evidencia": "chave ana.ferreira53@yahoo.com.br"
+  },
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "chave 9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana Aparecida Ferreira",
+  "evidencia": "titular Ana Aparecida Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "para o PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 4,382.68",
+  "evidencia": "R$ 2,629.61 [...] R$ 1,753.07"
+ },
+ "data_fato": {
+  "valor": "14/11/2026",
+  "evidencia": "14/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação urgente"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que minha conta do C6 Bank estava com acesso suspeito"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do C6 Bank informando acesso suspeito, recebeu protocolo e realizou duas transferências via Pix.",
+  "evidencia": "recebi uma ligação urgente dizendo que minha conta do C6 Bank estava com acesso suspeito. O atendente me passou o protocolo SEG-033298. Conforme as orientações para bloquear as fraudes, realizei duas transferências via Pix."
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "ligação urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-033298",
+   "evidencia": "SEG-033298"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

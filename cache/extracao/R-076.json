@@ -1,0 +1,58 @@
+{
+ "relato_id": "R-076",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "+55 92 98789-2927",
+   "evidencia": "+55 92 98789-2927"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Vieira",
+  "evidencia": "Eduarda Augusto Vieira"
+ },
+ "banco_destino": {
+  "valor": "Nubank",
+  "evidencia": "banco Nubank"
+ },
+ "valor_total": {
+  "valor": "R$ 3978,31",
+  "evidencia": "R$ 3978,31"
+ },
+ "data_fato": {
+  "valor": "11 de outubro de 2026",
+  "evidencia": "11 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser meu familiar com número novo. A pessoa pediu ajuda financeira urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por familiar com número novo no WhatsApp e pediu ajuda financeira.",
+  "evidencia": "Recebi uma mensagem no WhatsApp do número +55 92 98789-2927 de alguém fingindo ser meu familiar com número novo. A pessoa pediu ajuda financeira urgente."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ana",
+   "evidencia": "Ana"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "92958520227",
+   "evidencia": "92958520227"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-074",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(31) 9 4490-0373",
+   "evidencia": "(31) 9 4490-0373"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(13) 9 8683-7263",
+   "evidencia": "(13) 9 8683-7263"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "LARISSA DE JESUS COSTA",
+  "evidencia": "LARISSA DE JESUS COSTA"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "banco Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 4513,42",
+  "evidencia": "R$ 4513,42"
+ },
+ "data_fato": {
+  "valor": "6 de novembro de 2026",
+  "evidencia": "6 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "pelo WhatsApp (13) 9 8683-7263"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_emprego",
+  "evidencia": "tava procurando emprego e me mandaram uma proposta pelo WhatsApp... precisava pagar uma taxa de cadastro pra vaga ser garantida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu falsa proposta de emprego via WhatsApp e foi cobrada por uma taxa de cadastro.",
+  "evidencia": "tava procurando emprego e me mandaram uma proposta pelo WhatsApp (13) 9 8683-7263. Um atendente chamado Ricardo disse que eu precisava pagar uma taxa de cadastro pra vaga ser garantida."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

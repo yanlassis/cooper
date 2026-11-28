@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-229",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E",
+   "evidencia": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62949677155",
+   "evidencia": "62949677155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1899.7",
+  "evidencia": "R$ 1899.7"
+ },
+ "data_fato": {
+  "valor": "28/10/2026",
+  "evidencia": "28/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "vítima de um golpista no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser um parente meu que havia trocado de número"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por parente no WhatsApp com número novo pedindo ajuda financeira urgente.",
+  "evidencia": "Mandaram mensagem do número 62949677155 fingindo ser um parente meu que havia trocado de número. Pediram uma ajuda financeira urgente"
+ },
+ "sinais": [
+  {
+   "valor": "urgente",
+   "evidencia": "ajuda financeira urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "62949677155",
+   "evidencia": "62949677155"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

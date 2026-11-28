@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-050",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "572.411.041-31",
+   "evidencia": "572.411.041-31"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 95644 5908",
+   "evidencia": "62 95644 5908"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Maria Cristina Lima",
+  "evidencia": "Maria Cristina Lima"
+ },
+ "banco_destino": {
+  "valor": "Inter",
+  "evidencia": "Inter"
+ },
+ "valor_total": {
+  "valor": "R$ 5812.66",
+  "evidencia": "R$ 5812.66"
+ },
+ "data_fato": {
+  "valor": "23/10/2026",
+  "evidencia": "23/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Entrei in contato via WhatsApp (número 62 95644 5908)"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "uma pessoa que oferecia um investimento com retorno financeiro muito alto e garantido"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima investiu em esquema fraudulento oferecido via WhatsApp com promessa de alto retorno.",
+  "evidencia": "Entrei em contato via WhatsApp (número 62 95644 5908) com uma pessoa que oferecia um investimento com retorno financeiro muito alto e garantido. Acabei me convencendo e fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

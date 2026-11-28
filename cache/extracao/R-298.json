@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-298",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(92) 9 3336-7513",
+   "evidencia": "(92) 9 3336-7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 689.93",
+  "evidencia": "R$ 689.93"
+ },
+ "data_fato": {
+  "valor": "04/11/2026",
+  "evidencia": "04/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Vi um anúncio no instagram.com/achadinhos.blackfriday"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "anúncio no instagram.com/achadinhos.blackfriday de uma loja cheia de promoções"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima fez compra em falsa loja anunciada no Instagram e realizou um pagamento por Pix.",
+  "evidencia": "Vi um anúncio no instagram.com/achadinhos.blackfriday de uma loja cheia de promoções. A vendedora me garantiu o \"frete grátis até meia-noite\". Eu precisava de umas coisas e acabei fazendo um pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "instagram.com/achadinhos.blackfriday",
+   "evidencia": "instagram.com/achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis até meia-noite",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ },
+ "revisar": false
+}
