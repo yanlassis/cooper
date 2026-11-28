@@ -181,6 +181,7 @@ class RespostaRelato(BaseModel):
     motivo: str
     confianca: Optional[Confianca] = None
     tracos: list[str] = Field(default_factory=list)
+    extracao_por_regras: bool = False
 
 
 # ---------- GET /metricas ----------
