@@ -67,7 +67,7 @@ function distSegmento(px, py, ax, ay, bx, by) {
   return Math.hypot(px - (ax + k * dx), py - (ay + k * dy))
 }
 
-export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escuro', regiaoCheia = false, regiao: modoRegiao = '' } = {}) {
+export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escuro', regiaoCheia = false, regiao: modoRegiao = '', limites = null } = {}) {
   const COR = TEMAS[tema] || TEMAS.escuro
   const ctx = canvas.getContext('2d')
   const rnd = aleatorio(1407)
@@ -101,8 +101,16 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escur
   function regiao() {
     if (modoRegiao === 'centro') {
       // hero no estilo do triângulo: o grafo é o objeto central, entre o título e a coluna da direita
-      return largura >= 1024
-        ? { x0: largura * 0.36, x1: largura * 0.68, y0: altura * 0.2, y1: altura * 0.74, alfa: 1 }
+      if (largura >= 1024) {
+        // entre as duas colunas de texto, com folga: o grafo nunca passa por cima do título
+        const l = limites?.()
+        const folga = Math.max(40, largura * 0.03)
+        const x0 = l ? l.esq + folga : largura * 0.36
+        const x1 = l ? l.dir - folga : largura * 0.68
+        return { x0, x1: Math.max(x1, x0 + 200), y0: altura * 0.2, y1: altura * 0.74, alfa: 1 }
+      }
+      return false
+        ? null
         : { x0: largura * 0.06, x1: largura * 0.94, y0: altura * 0.46, y1: altura * 0.66, alfa: 1 }
     }
     if (regiaoCheia) {
