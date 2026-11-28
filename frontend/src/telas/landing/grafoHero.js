@@ -109,10 +109,14 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escur
       : { x0: largura * 0.06, x1: largura * 0.94, y0: altura * 0.64, y1: altura * 0.84, alfa: 0.55 }
   }
 
+  const solto = (n) => !n.hub && !n.grupo_id && !n.grau
+
   function posicionar() {
     if (!nos.length) return
-    const xs = nos.map((n) => n.x)
-    const ys = nos.map((n) => n.y)
+    const ligados = nos.filter((n) => !solto(n))
+    const base = ligados.length ? ligados : nos
+    const xs = base.map((n) => n.x)
+    const ys = base.map((n) => n.y)
     const [minX, maxX, minY, maxY] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)]
     const r = regiao()
     const escala = Math.min((r.x1 - r.x0) / (maxX - minX || 1), (r.y1 - r.y0) / (maxY - minY || 1))
@@ -120,6 +124,7 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escur
     const offY = r.y0 + ((r.y1 - r.y0) - (maxY - minY) * escala) / 2
     const espalhar = Math.min(largura, altura) * 0.16
     nos.forEach((n) => {
+      if (solto(n) && n.fx == null) return
       if (n.fx != null) {
         // posição escolhida pelo usuário, guardada relativa à tela (sobrevive a resize)
         n.tx = n.fx * largura
@@ -130,6 +135,32 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escur
       }
       n.sx = n.tx + (n.jx - 0.5) * espalhar * 2
       n.sy = n.ty + (n.jy - 0.5) * espalhar * 2
+    })
+    espalharSoltos(r)
+  }
+
+  // casos sem quadrilha: posições soltas (determinísticas) nos vãos entre as quadrilhas
+  function espalharSoltos(r) {
+    const fixos = nos.filter((n) => !solto(n) || n.fx != null)
+    const sorteio = aleatorio(2203)
+    const folga = Math.max(28, Math.min(largura, altura) * 0.06)
+    nos.filter((n) => solto(n) && n.fx == null).forEach((n) => {
+      let melhor = null
+      let dMelhor = -1
+      for (let k = 0; k < 40; k++) {
+        const x = r.x0 + sorteio() * (r.x1 - r.x0)
+        const y = r.y0 + sorteio() * (r.y1 - r.y0)
+        const d = Math.min(...fixos.map((f) => Math.hypot(f.tx - x, f.ty - y)))
+        if (d > dMelhor) {
+          dMelhor = d
+          melhor = [x, y]
+        }
+        if (d > folga * 1.6) break
+      }
+      ;[n.tx, n.ty] = melhor
+      n.sx = n.tx + (n.jx - 0.5) * 30
+      n.sy = n.ty + (n.jy - 0.5) * 30
+      fixos.push(n)
     })
   }
 
@@ -378,7 +409,7 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escur
       ctx.fill()
       ctx.font = '500 10px "Geist Mono", ui-monospace, monospace'
       ctx.fillStyle = COR.rotulo
-      ctx.fillText('R-NOVO', x + 8, y - 8)
+      ctx.fillText('relato novo', x + 8, y - 8)
       if (dt > 4) novo = null
     }
     ctx.globalAlpha = 1

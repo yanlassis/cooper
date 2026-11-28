@@ -35,7 +35,7 @@ function animarTela(tela) {
       .to(tela.querySelector('.lp-fio--novo'), { strokeDashoffset: 0, duration: 0.7, ease: 'power2.inOut' }, 1.0)
       .to(tela.querySelector('.lp-fio--traco'), { strokeDashoffset: 0, duration: 0.9, ease: 'power2.inOut' }, 1.3)
       .from(tela.querySelector('.lp-ligar__res'), { y: 12, opacity: 0, duration: 0.5, ease: 'power3.out' }, 1.7)
-      .from(tela.querySelectorAll('.lp-conf i'), { scaleX: 0, transformOrigin: 'left', stagger: 0.12, duration: 0.3 }, 1.9)
+      .from(tela.querySelector('.lp-conf-rot'), { opacity: 0, duration: 0.4 }, 1.9)
   } else {
     tl.from(tela.querySelectorAll('.lp-dossie h4, .lp-dossie__nums > div'), { y: 14, opacity: 0, stagger: 0.08, duration: 0.5, ease: 'power3.out' })
       .from(tela.querySelectorAll('.lp-dossie__passos li'), { x: -12, opacity: 0, stagger: 0.14, duration: 0.45, ease: 'power3.out' }, 0.45)

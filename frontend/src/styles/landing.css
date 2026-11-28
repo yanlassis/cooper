@@ -410,7 +410,7 @@
 
 .lp-info__dados > div {
   display: grid;
-  grid-template-columns: 64px 1fr;
+  grid-template-columns: 104px 1fr;
   gap: 8px;
 }
 
@@ -1580,4 +1580,147 @@
 
 .lp-link:hover {
   color: var(--m-cobalto);
+}
+
+/* legenda do grafo */
+.lp-legenda {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 14px;
+  color: var(--m-grafite);
+}
+
+.lp-legenda li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lp-leg {
+  display: inline-block;
+  flex: none;
+  border-radius: 50%;
+}
+
+.lp-leg--relato {
+  width: 8px;
+  height: 8px;
+  background: var(--m-tinta);
+}
+
+.lp-leg--pista {
+  width: 12px;
+  height: 12px;
+  background: var(--m-cobalto);
+  border: 1.5px solid #2239c4;
+}
+
+.lp-leg--laranja {
+  width: 12px;
+  height: 12px;
+  background: var(--m-cobalto);
+  border: 1.5px solid var(--m-risco);
+}
+
+.lp-leg--reforco {
+  width: 18px;
+  height: 0;
+  border-radius: 0;
+  border-top: 1.5px dashed var(--m-cobalto);
+}
+
+.lp-leg--isolado {
+  width: 6px;
+  height: 6px;
+  background: rgba(74, 85, 104, 0.4);
+}
+
+/* resultados: número + rótulo + base de comparação */
+.lp-result__grade {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  grid-template-rows: repeat(3, auto);
+}
+
+.lp-card-escuro {
+  grid-row: span 3;
+}
+
+.lp-stat {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  padding: 20px 24px;
+}
+
+.lp-stat strong {
+  flex: none;
+  min-width: 4.2ch;
+  font-size: clamp(34px, 3.4vw, 48px);
+}
+
+.lp-stat > div {
+  display: grid;
+  gap: 2px;
+}
+
+.lp-stat__rot {
+  font-size: 16px;
+  color: var(--m-tinta);
+}
+
+.lp-stat__base {
+  font-size: 14px;
+  color: var(--m-grafite);
+}
+
+.lp-conf-rot {
+  margin-left: auto;
+  flex: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--m-cobalto);
+}
+
+.lp-veredito__nota {
+  font-size: 13px;
+}
+
+.lp-veredito.is-ligado .lp-veredito__nota {
+  color: var(--m-sobre-tinta);
+}
+
+@media (max-width: 1023px) {
+  .lp-result__grade {
+    grid-template-columns: 1fr;
+  }
+  .lp-card-escuro {
+    grid-row: auto;
+  }
+}
+
+.lp-result__grade .lp-stat {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr);
+}
+
+.lp-conf-txt {
+  flex: none;
+  font-size: 13px;
+  color: var(--m-sobre-tinta);
+}
+
+.lp-veredito:not(.is-ligado) .lp-conf-txt {
+  color: var(--m-grafite);
+}
+
+@media (max-width: 760px) {
+  .lp-result__grade .lp-stat {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }
