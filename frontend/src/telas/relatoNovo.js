@@ -1,6 +1,5 @@
 import { enviarRelato } from '../api/cooperApi.js'
 import { EXEMPLOS_AO_VIVO } from '../dados/exemplosAoVivo.js'
-import { escapeHtml } from '../escapeHtml.js'
 
 const ROTEIRO_LABEL = {
   falsa_central: 'Falsa central do banco',
@@ -17,6 +16,15 @@ const CANAL_LABEL = {
   sms: 'SMS',
 }
 
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+}
+
 function coletarEvidencias(extracao) {
   if (!extracao) return []
   const trechos = new Set()
@@ -29,15 +37,14 @@ function coletarEvidencias(extracao) {
   ;(extracao.telefones_golpista || []).forEach((t) => add(t?.evidencia))
   ;(extracao.sinais || []).forEach((s) => add(s?.evidencia))
 
-  const campos = [
+  ;[
     extracao.nome_recebedor,
     extracao.banco_destino,
     extracao.valor_total,
     extracao.data_fato,
     extracao.canal,
     extracao.roteiro_tipo,
-  ]
-  campos.forEach((c) => add(c?.evidencia))
+  ].forEach((c) => add(c?.evidencia))
 
   const ass = extracao.assinatura
   if (ass) {
@@ -53,14 +60,12 @@ function coletarEvidencias(extracao) {
   return Array.from(trechos)
 }
 
-function grifarTextoComEvidencias(texto, evidencias) {
+function grifarTextoComEvidencias(texto, evidencias, destacar = true) {
   if (!texto) return ''
-  if (!evidencias || evidencias.length === 0) return escapeHtml(texto)
+  if (!destacar || !evidencias || evidencias.length === 0) return escapeHtml(texto)
 
   const lower = texto.toLowerCase()
   const intervalos = []
-
-  // Prioriza trechos mais longos para evitar recortes fragmentados
   const ordenadas = [...evidencias].sort((a, b) => b.length - a.length)
 
   for (const ev of ordenadas) {
@@ -68,9 +73,7 @@ function grifarTextoComEvidencias(texto, evidencias) {
     if (idx === -1) continue
     const fim = idx + ev.length
     const sobrepoe = intervalos.some(([i, f]) => idx < f && fim > i)
-    if (!sobrepoe) {
-      intervalos.push([idx, fim])
-    }
+    if (!sobrepoe) intervalos.push([idx, fim])
   }
 
   if (intervalos.length === 0) return escapeHtml(texto)
@@ -79,29 +82,25 @@ function grifarTextoComEvidencias(texto, evidencias) {
   let html = ''
   let cursor = 0
   for (const [ini, fim] of intervalos) {
-    if (ini > cursor) {
-      html += escapeHtml(texto.slice(cursor, ini))
-    }
+    if (ini > cursor) html += escapeHtml(texto.slice(cursor, ini))
     html += `<mark class="cooper-evidencia">${escapeHtml(texto.slice(ini, fim))}</mark>`
     cursor = fim
   }
-  if (cursor < texto.length) {
-    html += escapeHtml(texto.slice(cursor))
-  }
+  if (cursor < texto.length) html += escapeHtml(texto.slice(cursor))
   return html
 }
 
-function chipConfianca(confianca, grupoId) {
+function tagConfianca(confianca, grupoId) {
   if (!grupoId) {
-    return `<span class="cooper-chip cooper-chip--confirmado"><span class="cooper-chip__dot"></span>Caso novo (isolado)</span>`
+    return `<span class="cooper-tag cooper-tag--ok">Caso novo</span>`
   }
   if (confianca === 'alta') {
-    return `<span class="cooper-chip cooper-chip--risco"><span class="cooper-chip__dot"></span>Confiança alta</span>`
+    return `<span class="cooper-tag cooper-tag--risco">Confiança alta</span>`
   }
   if (confianca === 'media') {
-    return `<span class="cooper-chip cooper-chip--analise"><span class="cooper-chip__dot"></span>Confiança média</span>`
+    return `<span class="cooper-tag cooper-tag--atencao">Confiança média</span>`
   }
-  return `<span class="cooper-chip cooper-chip--analise"><span class="cooper-chip__dot"></span>Confiança baixa (sugestão)</span>`
+  return `<span class="cooper-tag cooper-tag--atencao">Sugestão (baixa)</span>`
 }
 
 function formatarValor(valor) {
@@ -113,29 +112,23 @@ function formatarValor(valor) {
   return valor
 }
 
-function renderCampoTraco(rotulo, campo, tipoPeso) {
-  if (!campo || !campo.valor) return ''
-  const badge =
-    tipoPeso === 'infra'
-      ? '<span class="cooper-tag cooper-tag--infra">Infraestrutura</span>'
-      : '<span class="cooper-tag cooper-tag--reforco">Reforço</span>'
+function linhaTabela(rotulo, valor, tagHtml = '', evidencia = '') {
+  if (!valor) return ''
   return `
-    <div class="cooper-pista">
-      <div class="cooper-pista__topo">
-        <span class="cooper-pista__rotulo">${escapeHtml(rotulo)}</span>
-        ${badge}
-      </div>
-      <div class="cooper-pista__valor cooper-mono">${escapeHtml(campo.valor)}</div>
-      ${
-        campo.evidencia
-          ? `<div class="cooper-pista__evidencia"><mark class="cooper-evidencia">${escapeHtml(campo.evidencia)}</mark></div>`
-          : ''
-      }
-    </div>
+    <tr>
+      <th>${escapeHtml(rotulo)}</th>
+      <td>
+        <div class="cooper-tabela__val">
+          <span>${escapeHtml(valor)}</span>
+          ${tagHtml}
+        </div>
+        ${evidencia ? `<div class="cooper-tabela__ev"><mark class="cooper-evidencia">${escapeHtml(evidencia)}</mark></div>` : ''}
+      </td>
+    </tr>
   `
 }
 
-function renderResultado(res, textoOriginal, options) {
+function renderResultado(res, textoOriginal, origem, options) {
   const ex = res.extracao || {}
   const ass = ex.assinatura || {}
   const evidencias = coletarEvidencias(ex)
@@ -145,188 +138,153 @@ function renderResultado(res, textoOriginal, options) {
   const telefones = (ex.telefones_golpista || []).filter((t) => t && t.valor)
   const tracos = (res.tracos || []).filter(Boolean)
 
-  const assinaturaHtml = [
-    renderCampoTraco('Telefone de contato', ass.telefone_contato, 'infra'),
-    renderCampoTraco('Link / perfil', ass.link_perfil, 'infra'),
-    renderCampoTraco('Nome do atendente', ass.nome_atendente, 'reforco'),
-    renderCampoTraco('Protocolo', ass.protocolo, 'reforco'),
-    renderCampoTraco('Frase típica', ass.frase_tipica, 'reforco'),
+  const linhasCampos = [
+    ...chaves.map((c) =>
+      linhaTabela(
+        `Chave Pix (${c.tipo || 'indefinida'})`,
+        c.valor,
+        `<span class="cooper-tag cooper-tag--acento">Chave Pix</span>`,
+        c.evidencia
+      )
+    ),
+    ...telefones.map((t) =>
+      linhaTabela(
+        'Telefone do golpista',
+        t.valor,
+        `<span class="cooper-tag">Núcleo</span>`,
+        t.evidencia
+      )
+    ),
+    linhaTabela(
+      'Telefone de contato',
+      ass.telefone_contato?.valor,
+      `<span class="cooper-tag cooper-tag--acento">Infraestrutura</span>`,
+      ass.telefone_contato?.evidencia
+    ),
+    linhaTabela(
+      'Link ou perfil',
+      ass.link_perfil?.valor,
+      `<span class="cooper-tag cooper-tag--acento">Infraestrutura</span>`,
+      ass.link_perfil?.evidencia
+    ),
+    linhaTabela(
+      'Nome do atendente',
+      ass.nome_atendente?.valor,
+      `<span class="cooper-tag">Reforço</span>`,
+      ass.nome_atendente?.evidencia
+    ),
+    linhaTabela(
+      'Protocolo',
+      ass.protocolo?.valor,
+      `<span class="cooper-tag">Reforço</span>`,
+      ass.protocolo?.evidencia
+    ),
+    linhaTabela(
+      'Frase típica',
+      ass.frase_tipica?.valor,
+      `<span class="cooper-tag">Reforço</span>`,
+      ass.frase_tipica?.evidencia
+    ),
+    linhaTabela(
+      'Roteiro',
+      ex.roteiro_tipo?.valor ? ROTEIRO_LABEL[ex.roteiro_tipo.valor] || ex.roteiro_tipo.valor : null
+    ),
+    linhaTabela(
+      'Canal',
+      ex.canal?.valor ? CANAL_LABEL[ex.canal.valor] || ex.canal.valor : null
+    ),
+    linhaTabela('Valor estimado', formatarValor(ex.valor_total?.valor)),
+    linhaTabela('Banco de destino', ex.banco_destino?.valor),
+    linhaTabela('Recebedor', ex.nome_recebedor?.valor),
+    linhaTabela('Data do fato', ex.data_fato?.valor),
   ]
     .filter(Boolean)
     .join('')
 
-  const dadosGerais = [
-    ex.roteiro_tipo?.valor && {
-      k: 'Roteiro',
-      v: ROTEIRO_LABEL[ex.roteiro_tipo.valor] || ex.roteiro_tipo.valor,
-    },
-    ex.canal?.valor && {
-      k: 'Canal',
-      v: CANAL_LABEL[ex.canal.valor] || ex.canal.valor,
-    },
-    ex.valor_total?.valor && {
-      k: 'Valor estimado',
-      v: formatarValor(ex.valor_total.valor),
-    },
-    ex.banco_destino?.valor && { k: 'Banco de destino', v: ex.banco_destino.valor },
-    ex.nome_recebedor?.valor && { k: 'Recebedor', v: ex.nome_recebedor.valor },
-    ex.data_fato?.valor && { k: 'Data do fato', v: ex.data_fato.valor },
-  ].filter(Boolean)
-
   return `
     <section class="cooper-resultado" aria-live="polite">
-      <div class="cooper-card cooper-card--decisao ${temGrupo ? 'cooper-card--ligado' : 'cooper-card--isolado'}">
-        <div class="cooper-decisao__topo">
-          <div>
-            <div class="cooper-decisao__eyebrow">
-              <span>Resultado da análise</span>
-              <span class="cooper-mono cooper-id">${escapeHtml(res.relato_id || 'R-NOVO')}</span>
-              ${res.extracao_por_regras ? '<span class="cooper-tag cooper-tag--mock">Demonstração · extração por regras</span>' : ''}
-            </div>
-            <h2 class="cooper-decisao__titulo">
-              ${
-                temGrupo
-                  ? `Ligado ao grupo <span class="cooper-mono cooper-cobalto">${escapeHtml(res.grupo_id)}</span>`
-                  : 'Nenhum grupo — caso novo'
-              }
-            </h2>
+      <div class="cooper-painel cooper-painel--decisao">
+        <div class="cooper-painel__topo">
+          <div class="cooper-decisao__meta">
+            <span>Resultado</span>
+            <span class="cooper-tag">${escapeHtml(res.relato_id || 'R-NOVO')}</span>
+            ${origem === 'mock' ? '<span class="cooper-tag cooper-tag--atencao">Mock offline</span>' : ''}
           </div>
-          <div class="cooper-decisao__status">
-            ${chipConfianca(res.confianca, res.grupo_id)}
-          </div>
+          ${tagConfianca(res.confianca, res.grupo_id)}
         </div>
 
-        <p class="cooper-decisao__motivo">${escapeHtml(res.motivo || 'Sem motivo detalhado retornado.')}</p>
-        ${res.extracao_por_regras ? '<p class="cooper-meta">O resultado é preliminar. As regras não distinguem o papel de cada telefone; confirme as pistas antes de agir.</p>' : ''}
-
-        ${
-          tracos.length > 0
-            ? `
-          <div class="cooper-tracos-lista">
-            <span class="cooper-tracos-lista__label">Traços que ligaram:</span>
-            ${tracos.map((t) => `<span class="cooper-traco-pill cooper-mono">${escapeHtml(t)}</span>`).join('')}
-          </div>
-        `
-            : ''
-        }
-
-        ${
-          ex.revisar
-            ? `<div class="cooper-alerta-revisar">Extração marcada para revisão humana (falha parcial do modelo).</div>`
-            : ''
-        }
-
-        ${
-          temGrupo && typeof options?.onAbrirGrupo === 'function'
-            ? `
-          <div class="cooper-decisao__acoes">
-            <button type="button" class="cooper-btn cooper-btn--cobalto" data-abrir-grupo="${escapeHtml(res.grupo_id)}">
-              Abrir grupo ${escapeHtml(res.grupo_id)}
-            </button>
-          </div>
-        `
-            : ''
-        }
-      </div>
-
-      <div class="cooper-grid-2">
-        <div class="cooper-card">
-          <div class="cooper-card__header">
-            <h3>Relato com evidências grifadas</h3>
-            <span class="cooper-meta">${evidencias.length} trecho${evidencias.length === 1 ? '' : 's'} destacado${evidencias.length === 1 ? '' : 's'}</span>
-          </div>
-          <p class="cooper-texto-relato">${grifarTextoComEvidencias(textoOriginal, evidencias)}</p>
-          ${
-            ex.roteiro_resumo?.valor
-              ? `<div class="cooper-resumo-box"><strong>Resumo extraído:</strong> ${escapeHtml(ex.roteiro_resumo.valor)}</div>`
-              : ''
-          }
-        </div>
-
-        <div class="cooper-card">
-          <div class="cooper-card__header">
-            <h3>Pistas extraídas</h3>
-            <span class="cooper-meta">Chaves, telefones e assinatura</span>
-          </div>
-
-          <div class="cooper-bloco-pistas">
-            <h4>Chaves Pix e telefones</h4>
+        <div class="cooper-painel__corpo">
+          <h2 class="cooper-decisao__titulo">
             ${
-              chaves.length === 0 && telefones.length === 0
-                ? '<p class="cooper-vazio">Nenhuma chave Pix ou telefone identificado no texto.</p>'
-                : `
-              <div class="cooper-pistas-stack">
-                ${chaves
-                  .map(
-                    (c) => `
-                  <div class="cooper-pista">
-                    <div class="cooper-pista__topo">
-                      <span class="cooper-pista__rotulo">Chave Pix (${escapeHtml(c.tipo || 'indefinida')})</span>
-                      <span class="cooper-tag cooper-tag--chave">Chave Pix</span>
-                    </div>
-                    <div class="cooper-pista__valor cooper-mono cooper-cobalto">${escapeHtml(c.valor)}</div>
-                    ${
-                      c.evidencia
-                        ? `<div class="cooper-pista__evidencia"><mark class="cooper-evidencia">${escapeHtml(c.evidencia)}</mark></div>`
-                        : ''
-                    }
-                  </div>
-                `
-                  )
-                  .join('')}
-                ${telefones
-                  .map(
-                    (t) => `
-                  <div class="cooper-pista">
-                    <div class="cooper-pista__topo">
-                      <span class="cooper-pista__rotulo">${res.extracao_por_regras ? 'Telefone mencionado' : 'Telefone do golpista'}</span>
-                      <span class="cooper-tag cooper-tag--infra">Núcleo</span>
-                    </div>
-                    <div class="cooper-pista__valor cooper-mono">${escapeHtml(t.valor)}</div>
-                    ${
-                      t.evidencia
-                        ? `<div class="cooper-pista__evidencia"><mark class="cooper-evidencia">${escapeHtml(t.evidencia)}</mark></div>`
-                        : ''
-                    }
-                  </div>
-                `
-                  )
-                  .join('')}
-              </div>
-            `
+              temGrupo
+                ? `Ligado ao grupo <span class="cooper-cobalto">${escapeHtml(res.grupo_id)}</span>`
+                : 'Nenhum grupo — caso novo'
             }
-          </div>
-
-          <div class="cooper-bloco-pistas">
-            <h4>Assinatura da quadrilha</h4>
-            ${
-              assinaturaHtml
-                ? `<div class="cooper-pistas-stack">${assinaturaHtml}</div>`
-                : '<p class="cooper-vazio">Nenhum traço de assinatura identificado.</p>'
-            }
-          </div>
+          </h2>
+          <p class="cooper-body cooper-decisao__motivo">${escapeHtml(res.motivo || 'Sem motivo detalhado retornado.')}</p>
 
           ${
-            dadosGerais.length > 0
+            tracos.length > 0
               ? `
-            <div class="cooper-bloco-pistas">
-              <h4>Contexto do golpe</h4>
-              <dl class="cooper-dl">
-                ${dadosGerais
-                  .map(
-                    (item) => `
-                  <div class="cooper-dl__item">
-                    <dt>${escapeHtml(item.k)}</dt>
-                    <dd>${escapeHtml(item.v)}</dd>
-                  </div>
-                `
-                  )
-                  .join('')}
-              </dl>
+            <div class="cooper-tracos-lista">
+              <span class="cooper-label-muted">Traços que ligaram</span>
+              ${tracos.map((t) => `<span class="cooper-tag">${escapeHtml(t)}</span>`).join('')}
             </div>
           `
               : ''
           }
+
+          ${
+            ex.revisar
+              ? `<div class="cooper-alerta-revisar">Extração marcada para revisão humana (falha parcial do modelo).</div>`
+              : ''
+          }
+
+          ${
+            temGrupo && typeof options?.onAbrirGrupo === 'function'
+              ? `
+            <div class="cooper-decisao__acoes">
+              <button type="button" class="cooper-btn" data-abrir-grupo="${escapeHtml(res.grupo_id)}">
+                Abrir grupo ${escapeHtml(res.grupo_id)}
+              </button>
+            </div>
+          `
+              : ''
+          }
+        </div>
+      </div>
+
+      <div class="cooper-grid-2">
+        <div class="cooper-painel">
+          <div class="cooper-painel__topo">
+            <h3>Relato com evidências</h3>
+            <label class="cooper-switch-wrap">
+              <span>Destacar os trechos</span>
+              <input type="checkbox" class="cooper-switch-input" id="cooper-toggle-evidencias" checked />
+              <span class="cooper-switch" aria-hidden="true"></span>
+            </label>
+          </div>
+          <div class="cooper-painel__corpo">
+            <div class="cooper-bloco-texto" id="cooper-texto-grifado">${grifarTextoComEvidencias(textoOriginal, evidencias, true)}</div>
+            <div class="cooper-bloco-rodape">
+              <span class="cooper-label-muted">${evidencias.length} trecho${evidencias.length === 1 ? '' : 's'} de evidência</span>
+              ${ex.roteiro_resumo?.valor ? `<span class="cooper-label-muted">${escapeHtml(ex.roteiro_resumo.valor)}</span>` : ''}
+            </div>
+          </div>
+        </div>
+
+        <div class="cooper-painel">
+          <div class="cooper-painel__topo">
+            <h3>Campos extraídos</h3>
+            <span class="cooper-label-muted">Saída estruturada</span>
+          </div>
+          <div class="cooper-painel__corpo cooper-painel__corpo--tabela">
+            ${
+              linhasCampos
+                ? `<table class="cooper-tabela"><tbody>${linhasCampos}</tbody></table>`
+                : '<p class="cooper-vazio">Nenhum campo estruturado identificado neste relato.</p>'
+            }
+          </div>
         </div>
       </div>
     </section>
@@ -339,42 +297,45 @@ export function renderRelatoNovo(container, options = {}) {
       <header class="cooper-pagina__header">
         <div>
           <span class="cooper-eyebrow">Teste ao vivo · POST /relatos</span>
-          <h1 class="cooper-titulo">Analisar relato novo</h1>
-          <p class="cooper-subtitulo">
-            Cole um relato de contestação do MED 2.0 ou teste com um dos casos prontos. O Cooper extrai as pistas com evidência e verifica se o golpe pertence a uma quadrilha ativa.
+          <h1 class="cooper-headline">Analisar relato novo</h1>
+          <p class="cooper-body cooper-subtitulo">
+            Cole um relato de contestação do MED 2.0 ou selecione um caso pronto. O Cooper extrai as pistas com evidência e verifica se o golpe pertence a uma quadrilha ativa.
           </p>
         </div>
       </header>
 
-      <section class="cooper-card cooper-card--form">
-        <div class="cooper-exemplos">
-          <div class="cooper-exemplos__label">Exemplos prontos para teste ao vivo:</div>
-          <div class="cooper-exemplos__botoes" role="group" aria-label="Exemplos de relato">
+      <section class="cooper-demo-container">
+        <div class="cooper-demo-controles">
+          <span class="cooper-label-muted">Casos prontos para teste ao vivo</span>
+          <div class="cooper-radio-lista" role="radiogroup" aria-label="Exemplos de relato">
             ${EXEMPLOS_AO_VIVO.map(
               (ex) => `
-              <button type="button" class="cooper-exemplo-btn" data-exemplo-id="${escapeHtml(ex.id)}">
-                <span class="cooper-exemplo-btn__titulo">${escapeHtml(ex.titulo)}</span>
-                <span class="cooper-exemplo-btn__sub">${escapeHtml(ex.subtitulo)}</span>
+              <button type="button" class="cooper-radio-linha" data-exemplo-id="${escapeHtml(ex.id)}" role="radio" aria-checked="false">
+                <span class="cooper-radio-ponto" aria-hidden="true"></span>
+                <span class="cooper-radio-texto">
+                  <strong>${escapeHtml(ex.titulo)}</strong>
+                  <span>${escapeHtml(ex.subtitulo)}</span>
+                </span>
               </button>
             `
             ).join('')}
           </div>
         </div>
 
-        <form class="cooper-form" id="cooper-form-relato">
-          <label class="cooper-label" for="cooper-texto-relato">Texto do relato da vítima</label>
+        <form class="cooper-demo-form" id="cooper-form-relato">
+          <label class="cooper-label-muted" for="cooper-texto-relato">Texto do relato da vítima</label>
           <textarea
             id="cooper-texto-relato"
             class="cooper-textarea"
-            rows="6"
+            rows="7"
             placeholder="Descreva ou cole o relato do golpe (chave Pix, telefone de contato, nome do atendente, protocolo, link ou perfil, valor e banco de destino)..."
             required
           ></textarea>
           <div class="cooper-form__rodape">
-            <span class="cooper-meta" id="cooper-contador-chars">0 caracteres</span>
+            <span class="cooper-label-muted" id="cooper-contador-chars">0 caracteres</span>
             <div class="cooper-form__acoes">
-              <button type="button" class="cooper-btn cooper-btn--tinta" id="cooper-btn-limpar">Limpar</button>
-              <button type="submit" class="cooper-btn cooper-btn--cobalto" id="cooper-btn-analisar">Analisar relato</button>
+              <button type="button" class="cooper-link" id="cooper-btn-limpar">Limpar</button>
+              <button type="submit" class="cooper-btn" id="cooper-btn-analisar">Analisar relato</button>
             </div>
           </div>
         </form>
@@ -404,8 +365,11 @@ export function renderRelatoNovo(container, options = {}) {
       const id = btn.getAttribute('data-exemplo-id')
       const exemplo = EXEMPLOS_AO_VIVO.find((e) => e.id === id)
       if (!exemplo) return
-      botoesExemplo.forEach((b) => b.classList.remove('is-active'))
-      btn.classList.add('is-active')
+      botoesExemplo.forEach((b) => {
+        const ativo = b === btn
+        b.classList.toggle('is-active', ativo)
+        b.setAttribute('aria-checked', String(ativo))
+      })
       textarea.value = exemplo.texto
       atualizarContador()
       textarea.focus()
@@ -415,7 +379,10 @@ export function renderRelatoNovo(container, options = {}) {
   btnLimpar.addEventListener('click', () => {
     textarea.value = ''
     atualizarContador()
-    botoesExemplo.forEach((b) => b.classList.remove('is-active'))
+    botoesExemplo.forEach((b) => {
+      b.classList.remove('is-active')
+      b.setAttribute('aria-checked', 'false')
+    })
     saida.innerHTML = ''
     textarea.focus()
   })
@@ -428,18 +395,27 @@ export function renderRelatoNovo(container, options = {}) {
     btnAnalisar.disabled = true
     btnAnalisar.textContent = 'Analisando...'
     saida.innerHTML = `
-      <div class="cooper-card cooper-loading">
+      <div class="cooper-painel cooper-loading">
         <div class="cooper-spinner" aria-hidden="true"></div>
         <div>
           <strong>Extraindo pistas e cruzando com os grupos ativos...</strong>
-          <p class="cooper-meta">Verificando chaves Pix, telefones e infraestrutura repetida.</p>
+          <p class="cooper-label-muted">Verificando chaves Pix, telefones e infraestrutura repetida.</p>
         </div>
       </div>
     `
 
     try {
       const { data, origem } = await enviarRelato(texto)
-      saida.innerHTML = renderResultado(data, texto, options)
+      saida.innerHTML = renderResultado(data, texto, origem, options)
+
+      const evidencias = coletarEvidencias(data.extracao)
+      const toggle = saida.querySelector('#cooper-toggle-evidencias')
+      const textoEl = saida.querySelector('#cooper-texto-grifado')
+      if (toggle && textoEl) {
+        toggle.addEventListener('change', () => {
+          textoEl.innerHTML = grifarTextoComEvidencias(texto, evidencias, toggle.checked)
+        })
+      }
 
       const btnGrupo = saida.querySelector('[data-abrir-grupo]')
       if (btnGrupo && typeof options.onAbrirGrupo === 'function') {
@@ -453,9 +429,9 @@ export function renderRelatoNovo(container, options = {}) {
       }
     } catch (err) {
       saida.innerHTML = `
-        <div class="cooper-card cooper-erro">
+        <div class="cooper-painel cooper-erro">
           <strong>Não foi possível analisar o relato.</strong>
-          <p class="cooper-meta">${escapeHtml(err.message)}</p>
+          <p class="cooper-label-muted">${escapeHtml(err.message)}</p>
         </div>
       `
     } finally {
