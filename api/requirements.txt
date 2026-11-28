@@ -1,0 +1,7 @@
+# só o que a API importa em produção (o requirements.txt da raiz tem LLM, pytest etc.)
+fastapi
+pydantic>=2
+networkx
+scikit-learn
+rapidfuzz
+unidecode
