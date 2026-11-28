@@ -76,7 +76,11 @@ def _gemini(prompt: str, esquema: dict) -> dict:
     from google.genai import errors, types
     cli = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     modelo = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
-    for tentativa in range(6):
+    # no lote offline vale esperar; numa requisição (Vercel) LLM_TENTATIVAS/LLM_ESPERA_MAX baixos
+    # fazem o erro chegar rápido e o POST /relatos cair na regex antes do timeout
+    tentativas = max(1, int(os.environ.get("LLM_TENTATIVAS", "6")))  # 0 faria _gemini devolver None
+    espera_max = float(os.environ.get("LLM_ESPERA_MAX", "30"))
+    for tentativa in range(tentativas):
         try:
             r = cli.models.generate_content(model=modelo, contents=prompt, config=types.GenerateContentConfig(
                 response_mime_type="application/json", response_json_schema=esquema, temperature=0))
@@ -85,10 +89,10 @@ def _gemini(prompt: str, esquema: dict) -> dict:
             msg = str(e)
             if e.code == 429 and "per day" in msg.lower():
                 raise RuntimeError("cota diária do Gemini acabou") from e
-            if e.code in (429, 500, 503) and tentativa < 5:
+            if e.code in (429, 500, 503) and tentativa < tentativas - 1:
                 m = re.search(r"retry in ([\d.]+)s|'retryDelay': '(\d+)s'", msg)
                 espera = float(next(g for g in m.groups() if g)) if m else 2 ** tentativa + random.random()
-                time.sleep(min(espera, 30))
+                time.sleep(min(espera, espera_max))
                 continue
             raise
 
