@@ -182,7 +182,17 @@ export async function renderLanding(container, { onAbrirApp }) {
             <p>${ligado ? escapeHtml(data.motivo || '') : 'Nenhuma chave Pix, telefone ou perfil em comum com as quadrilhas conhecidas. O Cooper não força a ligação: o caso segue para análise individual.'}</p>
             <span class="m-chip">${data.extracao_por_regras ? 'lido por regras (IA indisponível)' : 'lido com IA'}</span>
             <p class="lp-veredito__nota">Sugestão para revisão do analista, não uma decisão automática.</p>
+          </div>
+          ${(data.kits || [])
+            .filter((k) => k && k.nome)
+            .map(
+              (k) => `
+          <div class="lp-veredito__nota">
+            <p>Kit de golpe conhecido: ${escapeHtml(k.nome)}</p>
+            <p>Trecho: “${escapeHtml(k.trecho || '')}” · frase de kit, não liga relatos sozinha</p>
           </div>`
+            )
+            .join('')}`
       } catch (err) {
         estadoEl.textContent = 'sem resposta'
         estadoEl.className = 'm-chip lp-chip-risco'

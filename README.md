@@ -72,6 +72,8 @@ relato ──LLM──> pistas com evidência ──código──> normaliza ─
    - Roteiro, período e banco de destino só aumentam a confiança.
    - **Modo "só chave"** para nos núcleos; **"chave + traços"** faz a união.
 4. **Dossiê:** os números (vítimas, prejuízo, período, chaves por volume, % de vítimas com 60 anos ou mais) são calculados por código. O LLM escreve só o modus operandi e os próximos passos, e toda frase cita os relatos de origem.
+5. **Kits de golpe conhecidos (recuperação, `backend/app/kits.py`):** no relato novo, o Cooper procura (busca aproximada, sem LLM) frases e protocolos de um catálogo de kits em `dados/kits_conhecidos.json`, e mostra o kit e o trecho que bateu.
+   Os kits são fictícios e só informam o analista: frase de kit é copiada entre quadrilhas, por isso nunca liga casos nem muda grupo, motivo ou confiança.
 
 Os parâmetros da ligação são calibrados **só nos 80% de treino** (`backend/app/calibrar.py`) e salvos em `dados/calibracao.json`. A API só lê esse arquivo.
 

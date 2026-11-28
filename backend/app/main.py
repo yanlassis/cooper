@@ -16,6 +16,7 @@ import os
 
 from . import dossie as dossie_mod
 from . import servico
+from .kits import buscar_kits
 from .contrato import (Dossie, DetalheGrupo, Metricas, Modo, NovoRelato, RespostaGrupos, RespostaRelato)
 from .extracao import extrair_um
 from .regex_base import extrair
@@ -67,7 +68,7 @@ def novo_relato(r: NovoRelato):
     if extracao is None or por_regras:
         extracao = extrair(relato_id, r.texto)
     return RespostaRelato(relato_id=relato_id, extracao=extracao, extracao_por_regras=por_regras,
-                         **servico.ligar_novo(extracao))
+                         kits=buscar_kits(r.texto, extracao), **servico.ligar_novo(extracao))
 
 
 @app.get("/metricas", response_model=Metricas)
