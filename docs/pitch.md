@@ -39,7 +39,7 @@ Se perguntarem por que o Cooper empatou com a busca sem IA nos relatos à mão:
 > Em texto curto e limpo, a regex acha chave e link tão bem quanto o LLM. O LLM ganha quando a pista vem escrita de formas diferentes, como o nome do atendente ou o papel do telefone. Nos 30 relatos conferidos, a regex acertou 0% dos nomes de atendente, e o LLM, 100%. Achamos também um defeito de leitura durante o teste, dois links num campo só. Com ele corrigido, o resultado sobe para 5 de 12, mas o número oficial é o de antes da correção.
 
 Se perguntarem se os relatos à mão foram mexidos:
-> Dois dos 12 (K01 e K02) tiveram nome, valor e chave corrigidos pelo assistente de IA de quem escreveu, e isso ficou registrado no PR #18. Tirando esses dois, nos 10 que sobram, o Cooper acerta 3 de 7 ligações, contra 1 de 7 só pela chave, e continua sem nenhuma ligação errada.
+> Dois dos 12 foram corrigidos pelo assistente de IA de quem escreveu: o K01 no nome, no valor e na chave, e o K02 só no nome. Isso ficou registrado no PR #18. Tirando esses dois, nos 10 que sobram, o Cooper acerta 3 de 7 ligações, contra 1 de 7 só pela chave (a busca sem IA com traços também chega a 3 de 7), e continua sem nenhuma ligação errada.
 
 ## 2:30–3:00 · Próximos passos
 
