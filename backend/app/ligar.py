@@ -14,6 +14,7 @@ Modo "chave" para nos núcleos; modo "completo" faz a união.
 from __future__ import annotations
 
 import json
+import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 from itertools import combinations
@@ -63,30 +64,55 @@ def _v(c):
     return c.valor if c is not None else None
 
 
+PARTICULAS = {"de", "da", "do", "dos", "das", "e"}
+# Palavras que aparecem logo depois do nome do atendente e não são sobrenome:
+# instituição, setor ou o começo da frase ("Ricardo da central do Nubank", "Carlos do Bradesco").
+NAO_NOME = {"banco", "central", "seguranca", "setor", "juridico", "fraude", "fraudes", "prevencao",
+            "atendimento", "gerente", "atendente", "suporte", "loja", "bradesco", "itau", "nubank",
+            "santander", "caixa", "inter", "c6", "picpay", "mercado", "pago", "original", "pan",
+            "safra", "sicoob", "sicredi", "bb", "brasil", "me", "que", "disse", "dizendo", "ligou",
+            "falou", "falando", "era", "pediu", "mandou", "passou", "chamou", "se", "pra", "para"}
+
+
 def _nome_completo(c) -> Optional[str]:
     """O LLM às vezes põe só "Ricardo" no valor e "Ricardo Menezes" na evidência: usa o mais completo.
 
-    Só troca quando a evidência normalizada COMEÇA com o valor e tem de 2 a 4 palavras de nome
-    (evita pegar uma frase inteira como nome).
+    A partir do valor na evidência, segue enquanto os tokens parecem sobrenome (até 4 palavras):
+    para em palavra de instituição/setor/verbo (NAO_NOME) e em número; partícula (de/da/do) só
+    passa se o próximo token for sobrenome. Se a evidência tem maiúsculas, o sobrenome também
+    precisa começar com maiúscula. As partículas são checadas antes de nz.nome removê-las.
     """
     if c is None:
         return None
     v = nz.nome(c.valor)
-    ev = nz.nome(c.evidencia)
-    if v and ev and ev != v:
-        partes = ev.split()
-        i = next((k for k in range(len(partes)) if " ".join(partes[k:k + len(v.split())]) == v), None)
-        if i is not None:
-            cand = " ".join(partes[i:i + 4])
-            # para no primeiro token que não parece nome (palavra comum curta ou verbo comum)
-            corte = []
-            for p in cand.split():
-                if p in {"me", "que", "disse", "dizendo", "ligou", "do", "da", "falou", "era", "e"} or p.isdigit():
-                    break
-                corte.append(p)
-            if 2 <= len(corte) <= 4 and len(corte) > len(v.split()):
-                return " ".join(corte)
-    return v
+    if not v or not c.evidencia:
+        return v
+    brutos = re.findall(r"[^\W_]+", c.evidencia)
+    exige_maiuscula = any(t[:1].isupper() for t in brutos)
+
+    def sobrenome(t: str) -> bool:
+        n = nz.texto(t)
+        return bool(n) and not t.isdigit() and n not in NAO_NOME and n not in PARTICULAS \
+            and (t[:1].isupper() or not exige_maiuscula)
+
+    alvo = v.split()
+    for i in range(len(brutos)):
+        if [nz.nome(t) for t in brutos[i:i + len(alvo)]] == alvo:
+            break
+    else:
+        return v
+    nome, j = brutos[i:i + len(alvo)], i + len(alvo)
+    while j < len(brutos) and len(nome) < 4:
+        t = brutos[j]
+        if nz.texto(t) in PARTICULAS and j + 1 < len(brutos) and sobrenome(brutos[j + 1]):
+            j += 1
+            continue
+        if not sobrenome(t):
+            break
+        nome.append(t)
+        j += 1
+    cand = nz.nome(" ".join(nome))
+    return cand if cand and len(alvo) < len(cand.split()) <= 4 else v
 
 
 def pistas(e: Extracao) -> Pistas:

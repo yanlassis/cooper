@@ -117,6 +117,12 @@ def test_nome_completo_vem_da_evidencia():
     assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo de Menezes")) == "ricardo menezes"
     assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo me ligou dizendo")) == "ricardo"
     assert _nome_completo(Campo(valor="Bruna", evidencia="uma moça chamada Bruna")) == "bruna"
+    assert _nome_completo(Campo(valor="Patrícia", evidencia="Dra. Patrícia Albuquerque")) == "patricia albuquerque"
+    # instituição ou setor depois do nome não é sobrenome
+    assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo da central do Nubank")) == "ricardo"
+    assert _nome_completo(Campo(valor="Carlos", evidencia="era o Carlos do Bradesco")) == "carlos"
+    assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo Menezes falando da segurança")) == "ricardo menezes"
+    assert _nome_completo(Campo(valor="Ricardo", evidencia="ricardo menezes do banco")) == "ricardo menezes"
 
 
 def test_dossie_em_cache_de_outro_grupo_e_ignorado(tmp_path, monkeypatch):
