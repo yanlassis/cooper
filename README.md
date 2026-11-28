@@ -2,23 +2,119 @@
 
 O Cooper lê relatos de vítimas de golpe no Pix, extrai as pistas com o trecho de onde saíram e liga os relatos da mesma quadrilha, mesmo quando ela troca de conta laranja.
 
-Track: Segurança. Projeto feito na hackathon de 28/11/2026.
+Track: Segurança. Feito na hackathon de 28/11/2026, do zero, neste repositório.
 
-## Como rodar
+## O problema
+
+Cada contestação de golpe chega ao banco sozinha, e o cruzamento usual é pela chave Pix. Como a quadrilha troca de laranja toda semana, os casos dela se espalham em grupos pequenos, que parecem golpes soltos. O Cooper segue o relato, não só o dinheiro: liga pela infraestrutura que a quadrilha repete (telefone de contato, link, perfil). O que pode vir de um kit vendido pronto (nome do atendente, formato do protocolo, frase) só reforça uma ligação, nunca liga sozinho.
+
+Quem usa: o analista de fraude do banco, que recebe as contestações do MED 2.0 e tem prazo para agir.
+
+## Como rodar (3 comandos, sem chave de API)
+
+Pré-requisitos: Python 3.11+ e Node 20+. O `uv` é opcional (se existir, o `setup` usa).
 
 ```bash
-make setup   # cria .venv, instala Python e front
-make api     # API em http://localhost:8000 (sem chave, usa cache/)
+make setup   # cria .venv, instala as dependências do Python e do front
+make api     # API em http://localhost:8000  (docs em /docs)
 make front   # front em http://localhost:5173
 ```
 
-## Como contribuir
+**Modo sem chave:** os relatos reescritos (`dados/relatos.json` e `cache/reescrita/`), as extrações (`cache/extracao/`) e os dossiês (`cache/dossie/`) estão commitados. Sem `.env`, tudo sai do cache.
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md): branch por tarefa, PR para a `main`, revisão do Yan.
+Para chamar os modelos de novo, copie `.env.example` para `.env` e preencha `GEMINI_API_KEY` (ou `ANTHROPIC_API_KEY` com `S1_LLM=anthropic`).
 
-## Ferramentas de IA usadas
+Outros comandos:
 
-- Claude Code (assistente de código)
-- Gemini 3.5 Flash-Lite (extração e dossiê), Claude Haiku 5.5 (reserva)
+```bash
+make test        # testes (normalização, ligação, métricas)
+make metricas    # os dois modos nos 20% de teste
+.venv/bin/python -m backend.app.metricas --fonte cache   # com a extração real do LLM
+```
 
-*Em construção.*
+## Como funciona
+
+```
+relato ──LLM──> pistas com evidência ──código──> normaliza ──código──> núcleos + união por traços ──LLM──> dossiê com citações
+```
+
+1. **Extração (LLM):** chaves Pix, telefones, banco de destino, roteiro e a assinatura da quadrilha (nome do falso atendente, protocolo, link/perfil, telefone de contato, frase típica). Cada campo traz o trecho do relato de onde saiu. Saída validada por esquema pydantic.
+2. **Normalização (código):** telefone só com dígitos e sem o 55; CPF com 11 dígitos, CNPJ com 14; e-mail e chave aleatória em minúsculas; nomes sem acento e sem título.
+3. **Ligação (código, `backend/app/ligar.py`):**
+   - **Núcleo:** relatos com a mesma chave Pix ou o mesmo telefone do golpista (confiança alta).
+   - **União de núcleos:** telefone de contato e link/perfil (peso 1,0) unem sozinhos. Nome completo do atendente e formato do protocolo (0,5 cada) só unem juntos. Primeiro nome, começo do protocolo e frase típica (0,2) nunca unem.
+   - O número que aparece no visor da ligação não liga relatos, porque pode ser falsificado.
+   - Um relato solto entra só no grupo com que tem mais traços, para não virar ponte entre dois grupos.
+   - Roteiro, período e banco de destino só aumentam a confiança.
+   - **Modo "só chave"** para nos núcleos; **"chave + traços"** faz a união.
+4. **Dossiê:** os números (vítimas, prejuízo, período, chaves por volume, % de vítimas com 60 anos ou mais) são calculados por código. O LLM escreve só o modus operandi e os próximos passos, e toda frase cita os relatos de origem.
+
+Os parâmetros da ligação são calibrados **só nos 80% de treino** (`backend/app/calibrar.py`) e salvos em `dados/calibracao.json`. A API só lê esse arquivo.
+
+## Dados (sintéticos) e gabarito
+
+Os dados são fictícios. **Primeiro o gabarito, depois o texto:**
+
+- `dados/gerar_gabarito.py` sorteia por código (seed fixa 2811) os fatos de 300 relatos: 4 quadrilhas com 60 relatos cada, e 60 isolados.
+
+  | Quadrilha | Roteiro | Laranjas | Traços plantados |
+  |---|---|---|---|
+  | A | Falsa central do banco | 5 | nome do atendente, protocolo SEG-NNNNNN, telefone de retorno fixo, frase |
+  | B | Falso parente no WhatsApp | 4 | só traços fracos (primeiro nome, frase), de propósito |
+  | C | Loja falsa no Instagram | 3 + 1 CNPJ | primeiro nome, perfil e site da loja, frase |
+  | D | Falsa central quase igual à A | 4 | nome completo, protocolo 2026/NNNNNN, link do token, WhatsApp; usa a mesma frase da A em 25% dos relatos |
+
+- `dados/reescrever.py` manda os fatos ao LLM, que **só os reescreve** como relato em primeira pessoa. O código confere se cada pista sorteada aparece literalmente no texto; se faltar, pede de novo e, na última tentativa, completa com uma frase-modelo (1 dos 300).
+- Quem decide de qual quadrilha é cada relato é o código, antes de o texto existir. Por isso a avaliação não é "IA corrigindo IA".
+
+Ruído planejado:
+- Telefone em 4 grafias, CPF e CNPJ com e sem pontuação, e o nome do recebedor variando.
+- Cada traço falta em 30% a 50% dos relatos da quadrilha.
+- Uma quadrilha faz vítimas em vários estados, e o banco de destino é sorteado por laranja.
+- **10% dos relatos sem chave Pix** (só o telefone).
+- **3% com duas transferências** (pontes entre laranjas da mesma quadrilha). Com 5%, o modo "só chave" já chega a ARI 0,90 e o contraste entre os dois modos some; por isso usamos 3% e declaramos o valor aqui.
+- Um terço dos isolados tem uma isca, um nome comum ou a frase de um kit, que não pode ser agrupada.
+- A e D têm períodos sobrepostos, então o desempate depende dos traços, não da data.
+
+O split 80/20 é estratificado por quadrilha (`dados/split.json`). As métricas mostradas são as dos 20% de teste.
+
+## Métricas
+
+As métricas são calculadas por pares de relatos (precisão, revocação e F1), além do ARI.
+- **Quadrilha recuperada:** existe um grupo com pureza de 90% ou mais e cobertura de 80% ou mais.
+- **Ligações falsas:** pares de relatos sem relação no mesmo grupo. É o pior erro.
+- **Isolados sozinhos:** isolados que ficaram fora de qualquer grupo.
+
+Os números são de dados sintéticos com traços plantados pelo próprio time, então são otimistas. O relato real é mais bagunçado, e é isso que o piloto precisa medir. Ponto fraco conhecido: o falso parente (B) quase não deixa infraestrutura e fica partido.
+
+## Estrutura
+
+```
+backend/app/contrato.py   formato de cada rota (fonte da verdade; exemplos em mock/)
+backend/app/main.py       API FastAPI
+backend/app/servico.py    agrupamento → respostas no formato do contrato
+backend/app/ligar.py      núcleos + união por traços
+backend/app/normalizar.py normalização por código
+backend/app/metricas.py   métricas contra o gabarito
+backend/app/calibrar.py   calibração nos 80% de treino
+dados/                    gerador, gabarito, relatos, split, calibração
+cache/                    reescrita, extração e dossiê (commitados)
+frontend/                 Vite + cytoscape
+docs/contrato.md          resumo das rotas
+```
+
+## Modelos, APIs e ferramentas
+
+- **Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`, Google AI Studio): reescrita dos relatos, extração e dossiê.
+- **Claude Haiku 5.5** (`claude-haiku-5-5`, API da Anthropic): reserva, com a mesma interface (`S1_LLM=anthropic`).
+- **Claude Code**: assistente de código, usado durante o desenvolvimento.
+- Bibliotecas: FastAPI, pydantic, networkx, scikit-learn (ARI), rapidfuzz, unidecode, Vite, cytoscape.js.
+
+## Time
+
+- Yan: P1, repositório, dados, ligação e métricas; apresenta o pitch.
+- Pietro: P2, backend.
+- Gregol: P3, front-end.
+- Gabre: P4, front, testes e QA.
+
+Como contribuir: veja [CONTRIBUTING.md](CONTRIBUTING.md).
