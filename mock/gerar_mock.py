@@ -8,7 +8,7 @@ from pathlib import Path
 
 from backend.app.contrato import (
     Aresta, Assinatura, Campo, ChavePix, DetalheGrupo, Dossie, Entidade, Extracao, FraseDossie,
-    GrupoResumo, Ligacao, Metricas, MetricasModo, No, NumerosChave, Relato, RelatoNoGrupo,
+    GrupoResumo, Ligacao, PontoTempo, ChaveAtiva, Metricas, MetricasModo, No, NumerosChave, Relato, RelatoNoGrupo,
     RespostaGrupos, RespostaRelato, SecaoDossie,
 )
 
@@ -35,7 +35,8 @@ def grafo(modo: str) -> RespostaGrupos:
             nos.append(No(id=rid, tipo="relato", rotulo=rid, grupo_id=g.id if modo == "completo" or j < 2 else None,
                           x=cx + 80 * math.cos(ang), y=cy + 80 * math.sin(ang)))
         chave = f"chave:{g.id}"
-        nos.append(No(id=chave, tipo="chave", rotulo="11999998888", grupo_id=g.id, x=cx, y=cy))
+        nos.append(No(id=chave, tipo="chave", rotulo="11999998888", grupo_id=g.id, x=cx, y=cy,
+                      status="laranja_provavel" if gi == 0 else None))
         for no in nos[-k - 1:-1]:
             arestas.append(Aresta(origem=no.id, destino=chave, tipo="chave", confianca="alta"))
         if modo == "completo":
@@ -47,7 +48,7 @@ def grafo(modo: str) -> RespostaGrupos:
         modo=modo,
         numeros=NumerosChave(relatos=60, grupos=4 if modo == "completo" else 23,
                              prejuizo_agrupado=72200.0 if modo == "completo" else 18300.0,
-                             pct_ligados=73.3 if modo == "completo" else 31.7,
+                             pct_ligados=73.3 if modo == "completo" else 31.7, laranjas_provaveis=1,
                              fonte="60 relatos de teste, dados sintéticos"),
         grupos=GRUPOS if modo == "completo" else GRUPOS[:2],
         nos=nos, arestas=arestas,
@@ -84,10 +85,19 @@ DETALHE = DetalheGrupo(
     grupo=GRUPOS[0],
     relatos=[RelatoNoGrupo(relato=REL, extracao=EXTR),
              RelatoNoGrupo(relato=REL.model_copy(update={"id": "R-002"}), extracao=EXTR.model_copy(update={"relato_id": "R-002"}))],
-    entidades=[Entidade(tipo="telefone", valor="11999998888", relatos=["R-001", "R-002"]),
+    entidades=[Entidade(tipo="chave_pix", valor="jose.silva@gmail.com", relatos=["R-001", "R-002"], status="laranja_provavel",
+                        motivo="Recebeu de 3 vítimas em 4 dias (12/11 a 15/11). Possível laranja: revisar antes de qualquer bloqueio."),
+               Entidade(tipo="telefone", valor="11999998888", relatos=["R-001", "R-002"]),
                Entidade(tipo="nome_atendente", valor="ricardo menezes", relatos=["R-001", "R-002"])],
     ligacoes=[Ligacao(relato_a="R-001", relato_b="R-002", tracos=["telefone_contato: 11999998888", "nome_atendente: ricardo menezes"],
                       motivo="Mesmo telefone de retorno e mesmo nome de atendente, com contas laranja diferentes.", confianca="alta")],
+    linha_do_tempo=[
+        PontoTempo(inicio="2026-10-05", fim="2026-10-11", relatos=["R-001"], prejuizo=2300.0,
+                   chaves=[ChaveAtiva(valor="jose.silva@gmail.com", relatos=["R-001"])], chaves_novas=["jose.silva@gmail.com"]),
+        PontoTempo(inicio="2026-10-12", fim="2026-10-18", relatos=[], prejuizo=0.0, chaves=[], chaves_novas=[]),
+        PontoTempo(inicio="2026-10-19", fim="2026-10-25", relatos=["R-002"], prejuizo=2300.0,
+                   chaves=[ChaveAtiva(valor="47105486586", relatos=["R-002"])], chaves_novas=["47105486586"]),
+    ],
 )
 
 DOSSIE = Dossie(grupo_id="G-01", do_cache=True, gerado_em="2026-11-28T10:00:00", secoes=[

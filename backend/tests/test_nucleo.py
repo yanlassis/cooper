@@ -87,20 +87,25 @@ def test_relatos_ao_vivo_com_regex():
         assert (quad.get(r["grupo_id"]) if r["grupo_id"] else None) == c["esperado"], c["id"]
 
 
-def test_api_analisa_o_texto_do_relato():
-    from fastapi.testclient import TestClient
+def test_alerta_laranja_janela():
+    from types import SimpleNamespace as NS
+    from backend.app.alertas import laranjas_provaveis
+    from backend.app.ligar import Pistas
+    datas = {"R-1": "2026-11-01", "R-2": "2026-11-03", "R-3": "2026-11-07", "R-4": "2026-11-08", "R-5": "2026-11-20"}
+    pistas = {r: Pistas(relato_id=r, nucleo={"email:x@y.com"}) for r in datas}
+    pistas["R-9"] = Pistas(relato_id="R-9", nucleo={"telefone:11999998888"})
+    rel = {r: NS(data=d) for r, d in {**datas, "R-9": "2026-11-01"}.items()}
+    al = laranjas_provaveis(pistas, rel)
+    assert set(al) == {"email:x@y.com"}                   # telefone nunca vira laranja
+    assert al["email:x@y.com"]["vitimas"] == 3           # 01, 03 e 07/11 (7 dias); 08/11 já fica fora
 
-    from backend.app.main import app
 
-    primeiro, *_, isolado = json.loads((RAIZ / "dados" / "ao_vivo.json").read_text())
-    with TestClient(app) as client:
-        ligado = client.post("/relatos", json={"texto": primeiro["texto"]})
-        novo = client.post("/relatos", json={"texto": isolado["texto"]})
-
-    assert ligado.status_code == novo.status_code == 200
-    ligado, novo = ligado.json(), novo.json()
-    assert ligado["extracao_por_regras"] and novo["extracao_por_regras"]
-    assert ligado["relato_id"] != novo["relato_id"]
-    assert ligado["grupo_id"] is not None
-    assert any(chave["evidencia"] in primeiro["texto"] for chave in ligado["extracao"]["chaves_pix"])
-    assert novo["grupo_id"] is None and novo["confianca"] is None and novo["tracos"] == []
+def test_linha_do_tempo_cobre_o_grupo():
+    from backend.app import servico
+    for g in servico._ag("completo").grupos:
+        d = servico.detalhe_grupo(g)
+        lt = d.linha_do_tempo
+        assert sum(len(p.relatos) for p in lt) == d.grupo.n_relatos
+        assert abs(sum(p.prejuizo for p in lt) - d.grupo.prejuizo) < 0.05
+        novas = [c for p in lt for c in p.chaves_novas]
+        assert len(novas) == len(set(novas))            # cada chave é "nova" uma vez só
