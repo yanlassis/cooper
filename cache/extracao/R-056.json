@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-056",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.ferreira53@yahoo.com.br",
+   "evidencia": "chave ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "11905330697",
+   "evidencia": "Ele ligou do número 11905330697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Ana Aparecida Ferreira",
+  "evidencia": "titular Ana Aparecida Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "para o PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 3,041.18",
+  "evidencia": "R$ 3,041.18"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "me ligou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo ser do Nubank [...] que minha conta tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso funcionário do Nubank informando invasão de conta e realizou transferência Pix.",
+  "evidencia": "um homem que se apresentou como Ricardo Menezes me ligou dizendo ser do Nubank. Ele ligou do número 11905330697 e falou que minha conta tinha sido invadida."
+ },
+ "sinais": [
+  {
+   "valor": "panico",
+   "evidencia": "Entre em pânico"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "apresentou como Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

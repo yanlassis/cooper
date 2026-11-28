@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-014",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 62 92992-3374",
+   "evidencia": "+55 62 92992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "RODRIGO CRISTINA MARTINS",
+  "evidencia": "RODRIGO CRISTINA MARTINS"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "1590.25",
+  "evidencia": "R$ 1590.25"
+ },
+ "data_fato": {
+  "valor": "10/10/2026",
+  "evidencia": "10/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "ZAP"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "falando que meu celular caiu na água e trocou de número. Pediu dinheiro emprestado."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou por familiar via WhatsApp alegando troca de número e solicitou transferência via Pix.",
+  "evidencia": "Um indivíduo me mandou ZAP pelo +55 62 92992-3374 falando que meu celular caiu na água e trocou de número. Pediu dinheiro emprestado. Fiz o Pix de R$ 1590.25 para a chave rodrigo.martins46@bol.com.br, titular RODRIGO CRISTINA MARTINS no Banco Pan."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

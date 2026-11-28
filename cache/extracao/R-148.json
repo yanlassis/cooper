@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-148",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Aline.costa49@yahoo.com.br",
+   "evidencia": "Aline.costa49@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Cristina Costa",
+  "evidencia": "Aline Cristina Costa"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2318.04",
+  "evidencia": "R$ 2318.04"
+ },
+ "data_fato": {
+  "valor": "2026-11-04",
+  "evidencia": "2026-11-04"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "compras numa loja falsa no Instagram achando que era promoção de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima idosa fez compras em loja falsa de Instagram simulando Black Friday e realizou pagamento via Pix.",
+  "evidencia": "fiz compras numa loja falsa no Instagram achando que era promoção de Black Friday. Falei com o atendente Ricardo Souza. Sou de Belo Horizonte/MG, tenho 75 anos e minha conta é no Inter. Fiz um Pix de R$ 2318.04 para a chave Aline.costa49@yahoo.com.br"
+ },
+ "sinais": [
+  {
+   "valor": "75 anos",
+   "evidencia": "tenho 75 anos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Souza",
+   "evidencia": "Ricardo Souza"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

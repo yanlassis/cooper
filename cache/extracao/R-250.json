@@ -1,0 +1,57 @@
+{
+ "relato_id": "R-250",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Jose.santos91@hotmail.com",
+   "evidencia": "Jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Jose Aparecida Santos",
+  "evidencia": "Jose Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4285.37",
+  "evidencia": "R$ 4285.37"
+ },
+ "data_fato": {
+  "valor": "24/10/2026",
+  "evidencia": "24/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu celular tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Era uma suposta central de segurança do Inter dizendo que meu acesso foi comprometido."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança do Inter, acessou link e realizou Pix para conta de terceiros.",
+  "evidencia": "Era uma suposta central de segurança do Inter dizendo que meu acesso foi comprometido. Me deram o telefone_contato (21) 9 1986-2635 e o link www.token-seguranca.net, gerando o protocolo 2026/811748. Acreditando estar falando com o banco, fiz um Pix de R$ 4285.37 para o Bradesco"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/811748",
+   "evidencia": "2026/811748"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

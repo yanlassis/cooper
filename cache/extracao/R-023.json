@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-023",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "1030.57 reais",
+  "evidencia": "1030.57 reais"
+ },
+ "data_fato": {
+  "valor": "2026-11-18",
+  "evidencia": "2026-11-18"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi uma propaganda... promoção"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou item em loja falsa no Instagram e não recebeu.",
+  "evidencia": "vi uma propaganda no instagram... realizei um Pix... O produto nunca foi entregue."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis só até meia noite",
+   "evidencia": "frete grátis só até meia noite"
+  }
+ },
+ "revisar": false
+}

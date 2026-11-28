@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-235",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.ferreira53@yahoo.com.br",
+   "evidencia": "chave ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Ana Ferreira",
+  "evidencia": "Ana Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 2005.25",
+  "evidencia": "R$ 2005.25"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "central de segurança do Inter, disse que minha conta ia ser bloqueada por fraude"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança bancária, ligou para número de contato fornecido e realizou Pix.",
+  "evidencia": "homem que se identificou como Ricardo Menezes... disse que minha conta ia ser bloqueada... realizei um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Medo de bloqueio",
+   "evidencia": "Com medo, fiz o que ele pediu"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-106",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "113a98d2-fb97-336b-b336-59eb2327a199",
+   "evidencia": "113a98d2-fb97-336b-b336-59eb2327a199"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Antônio E. Pereira",
+  "evidencia": "Antônio E. Pereira"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "PicPay"
+ },
+ "valor_total": {
+  "valor": "R$ 3798.54",
+  "evidencia": "R$ 3798.54"
+ },
+ "data_fato": {
+  "valor": "23/11/2026",
+  "evidencia": "23/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Vi um anúncio tentador no Instagram de eletrodomésticos com super desconto de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou eletrodomésticos em perfil falso no Instagram sob pressão de falso bloqueio de carrinho.",
+  "evidencia": "Vi um anúncio tentador no Instagram... A vendedora insistia muito dizendo que a conta bloqueada em 30 minutos se eu não fechasse o carrinho."
+ },
+ "sinais": [
+  {
+   "valor": "pressão",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-169",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(43) 9 7172-2612",
+   "evidencia": "para a chave (43) 9 7172-2612"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "67 94384 2044",
+   "evidencia": "WhatsApp 67 94384 2044"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Juliana Aparecida Pereira",
+  "evidencia": "em nome de Juliana Aparecida Pereira"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "no Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 587.0",
+  "evidencia": "R$ 587.0"
+ },
+ "data_fato": {
+  "valor": "04/11/2026",
+  "evidencia": "04/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mandei mensagem para o WhatsApp 67 94384 2044"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "site de leilão"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima acessou site de leilão falso, contatou golpista via WhatsApp e fez Pix para chave de terceiro.",
+  "evidencia": "Vi um site de leilão e mandei mensagem para o WhatsApp 67 94384 2044. O golpista me passou o telefone de contato 67900394062. Sou cliente do Nubank e fiz um Pix de R$ 587.0 para a chave (43) 9 7172-2612 no Banco do Brasil"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "67900394062",
+   "evidencia": "67900394062"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

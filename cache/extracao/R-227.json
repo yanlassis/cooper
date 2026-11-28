@@ -1,0 +1,45 @@
+{
+ "relato_id": "R-227",
+ "chaves_pix": [],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Eduardo Santos",
+  "evidencia": "Thiago Eduardo Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4884.89",
+  "evidencia": "R$ 4884.89"
+ },
+ "data_fato": {
+  "valor": "27/11/2026",
+  "evidencia": "27/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu celular tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram que eram da Caixa, onde tenho conta, e que minha segurança estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central da Caixa alertando sobre risco de segurança e realizou Pix.",
+  "evidencia": "Disseram que eram da Caixa, onde tenho conta, e que minha segurança estava em risco. Me orientaram a ligar para o número 21919862635 para resolver o problema"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21919862635",
+   "evidencia": "21919862635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

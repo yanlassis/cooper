@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-255",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Jose.santos91@hotmail.com",
+   "evidencia": "Jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Aparecida Santos",
+  "evidencia": "José Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "1854.61 reais",
+  "evidencia": "1854.61 reais"
+ },
+ "data_fato": {
+  "valor": "27/10/2026",
+  "evidencia": "27/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação desesperadora dizendo a frase frase_tipica: conta bloqueada em 30 minutos. A mulher que falou comigo se identificou como Patrícia Albuquerque e mandou eu entrar no site www.token-seguranca.net porque minha conta do Bradesco corria risco."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária alegando bloqueio de conta e fez Pix.",
+  "evidencia": "recebi uma ligação desesperadora dizendo a frase frase_tipica: conta bloqueada em 30 minutos. A mulher que falou comigo se identificou como Patrícia Albuquerque e mandou eu entrar no site www.token-seguranca.net porque minha conta do Bradesco corria risco."
+ },
+ "sinais": [
+  {
+   "valor": "Fiquei nervosa",
+   "evidencia": "Fiquei nervosa"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

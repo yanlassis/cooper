@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-210",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "471.054.865-86"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 3530.51",
+  "evidencia": "R$ 3530.51"
+ },
+ "data_fato": {
+  "valor": "14 de outubro de 2026",
+  "evidencia": "14 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "alguém que se dizia do Sicredi... para evitar uma fraude na minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso funcionário do Sicredi alegando fraude e fez transferência via Pix.",
+  "evidencia": "recebi uma ligação de alguém que se dizia do Sicredi. O atendente Ricardo Menezes me orientou... acabei fazendo uma transferência via Pix de R$ 3530.51"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

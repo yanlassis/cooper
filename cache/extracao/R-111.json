@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-111",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Jose Aparecida Santos",
+  "evidencia": "Jose Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4799.74",
+  "evidencia": "R$ 4799.74"
+ },
+ "data_fato": {
+  "valor": "27/10/2026",
+  "evidencia": "27/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que era do Itaú. A pessoa que se identificou como Dra. Patrícia Albuquerque falou que minha conta tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão de conta e realizou transferência Pix.",
+  "evidencia": "recebi uma ligação no meu celular que mostrava o número 85 96291 4969 dizendo que era do Itaú. A pessoa que se identificou como Dra. Patrícia Albuquerque falou que minha conta tinha sido invadida... e acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Ficou muito assustada",
+   "evidencia": "Fiquei muito assustada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Dra. Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/407409",
+   "evidencia": "2026/407409"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,42 @@
+{
+ "relato_id": "R-128",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "47272520772",
+   "evidencia": "47272520772"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline C. Soares",
+  "evidencia": "Aline C. Soares"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "PicPay"
+ },
+ "valor_total": {
+  "valor": "R$ 384.2",
+  "evidencia": "R$ 384.2"
+ },
+ "data_fato": {
+  "valor": "2026-11-09",
+  "evidencia": "2026-11-09"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Me ligaram"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Me ligaram da falsa central do banco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de banco e fez um Pix.",
+  "evidencia": "Me ligaram da falsa central do banco e acabei fazendo um Pix de R$ 384.2 da minha conta Nubank para o PicPay."
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-054",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "84944513212",
+   "evidencia": "84944513212"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Diego Eduardo Gomes",
+  "evidencia": "Diego Eduardo Gomes"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "para o Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 373.07",
+  "evidencia": "R$ 373.07"
+ },
+ "data_fato": {
+  "valor": "29/11/2026",
+  "evidencia": "29/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser meu filho, dizendo que precisava pagar uma conta com urgência"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho com urgência financeira e realizou Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp de um número desconhecido de alguém fingindo ser meu filho, dizendo que precisava pagar uma conta com urgência."
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "pagar uma conta com urgência"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

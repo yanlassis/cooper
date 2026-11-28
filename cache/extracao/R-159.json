@@ -1,0 +1,50 @@
+{
+ "relato_id": "R-159",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "21961834728",
+   "evidencia": "número 21961834728"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Pedro Cristina Barbosa",
+  "evidencia": "Pedro Cristina Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "banco Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 4648.91",
+  "evidencia": "R$ 4648.91"
+ },
+ "data_fato": {
+  "valor": "16/11/2026",
+  "evidencia": "16/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que minha conta do Inter tinha sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária alertando sobre invasão de conta e fez Pix por dados da conta após orientação.",
+  "evidencia": "recebi uma ligação do número 21961834728 dizendo que minha conta do Inter tinha sido invadida. O atendente me passou o telefone 21 91986 2635. Fiz um Pix sem chave, por dados da conta, no valor de R$ 4648.91"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "telefone 21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

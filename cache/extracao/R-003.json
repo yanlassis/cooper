@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-003",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "camila.alves66@outlook.com",
+   "evidencia": "camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Aparecida Alves",
+  "evidencia": "Camila Aparecida Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 646.15",
+  "evidencia": "R$ 646.15"
+ },
+ "data_fato": {
+  "valor": "17 de novembro de 2026",
+  "evidencia": "17 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "golpe pelo Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "promoções imperdíveis"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu em golpe de compras pelo Instagram com suposto frete grátis.",
+  "evidencia": "caí em um golpe pelo Instagram. Uma atendente chamada Bruna me garantiu que havia frete grátis até meia-noite em umas promoções imperdíveis. Fiz uma transferência... para o Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

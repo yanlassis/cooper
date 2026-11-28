@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-080",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José A. Santos",
+  "evidencia": "José A. Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "banco Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 3730,53",
+  "evidencia": "R$ 3730,53"
+ },
+ "data_fato": {
+  "valor": "24 de outubro de 2026",
+  "evidencia": "24 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação muito estranha"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "porque minha conta estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central alertando sobre conta em risco e foi instruída a ligar para outro número.",
+  "evidencia": "recebi uma ligação muito estranha de uma mulher que se identificou como doutora Patrícia Albuquerque. Ela me deu o protocolo 2026/507439 e mandou eu ligar no (21) 9 1986-2635 porque minha conta estava em risco."
+ },
+ "sinais": [
+  {
+   "valor": "medo",
+   "evidencia": "Com muito medo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/507439",
+   "evidencia": "2026/507439"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-135",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "471.054.865-86"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Ribeiro",
+  "evidencia": "Juliana Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4698.47",
+  "evidencia": "R$ 4698.47"
+ },
+ "data_fato": {
+  "valor": "2026-10-13",
+  "evidencia": "2026-10-13"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "de um homem que se identificou como Ricardo Menezes da central de segurança... falou que minha conta ia ficar conta bloqueada em 30 minutos por causa de uma invasão."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central afirmando que a conta seria bloqueada em 30 minutos e realizou um Pix.",
+  "evidencia": "Recebi uma ligação no meu celular... de um homem que se identificou como Ricardo Menezes da central de segurança. Ele me deu o protocolo SEG-272433 e falou que minha conta ia ficar conta bloqueada em 30 minutos por causa de uma invasão. Ele me mandou ligar pro número 11 90533 0697 para resolver. Fiquei desesperada com o Banco do Brasil em risco e acabei fazendo uma transferência Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência / prazo de bloqueio",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-272433",
+   "evidencia": "SEG-272433"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

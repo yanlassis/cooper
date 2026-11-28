@@ -1,0 +1,50 @@
+{
+ "relato_id": "R-057",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "+55 41 94018-6516",
+   "evidencia": "+55 41 94018-6516"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rafael Cristina Soares",
+  "evidencia": "titular Rafael Cristina Soares"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "para o Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4,752.18",
+  "evidencia": "R$ 4,752.18"
+ },
+ "data_fato": {
+  "valor": "17/11/2026",
+  "evidencia": "17/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém se passando por um familiar próximo, dizendo estar em apuros"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de falso familiar em apuros e realizou Pix orientado por golpista.",
+  "evidencia": "Recebi uma mensagem no WhatsApp do número +55 41 94018-6516 de alguém se passando por um familiar próximo, dizendo estar em apuros. Um tal de Ricardo me orientou. Fiz um Pix de R$ 4,752.18"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Um tal de Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

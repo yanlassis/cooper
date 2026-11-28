@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-287",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "camila.alves66@outlook.com",
+   "evidencia": "camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Aparecida Alves",
+  "evidencia": "Camila Aparecida Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "264.13",
+  "evidencia": "264.13"
+ },
+ "data_fato": {
+  "valor": "23/11/2026",
+  "evidencia": "23/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Vi uma loja no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Vi uma loja no Instagram com anúncio de frete grátis até meia-noite. Falei com a atendente Bruna, comprei um produto"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em loja falsa no Instagram após ver anúncio e conversou com suposta atendente.",
+  "evidencia": "Vi uma loja no Instagram com anúncio de frete grátis até meia-noite. Falei com a atendente Bruna, comprei um produto e paguei 264.13 da minha conta do Banco do Brasil via Pix para o Itaú"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

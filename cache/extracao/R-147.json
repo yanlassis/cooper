@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-147",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago E. Santos",
+  "evidencia": "Thiago E. Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 1402.36",
+  "evidencia": "R$ 1402.36"
+ },
+ "data_fato": {
+  "valor": "2026-11-23",
+  "evidencia": "2026-11-23"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação da falsa central de atendimento"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "ligação da falsa central de atendimento do meu banco Itaú"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima idosa recebeu ligação de falsa central bancária informando invasão de conta e fez Pix para 'proteger' os valores.",
+  "evidencia": "recebi uma ligação da falsa central de atendimento do meu banco Itaú. A pessoa que se identificou como Dra. Patrícia Albuquerque disse que minha conta havia sido invadida. Me deram o protocolo 2026/071359 e o telefone de contato (21) 9 1986-2635. Fiz um Pix de R$ 1402.36 para a chave 850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+ },
+ "sinais": [
+  {
+   "valor": "75 anos",
+   "evidencia": "tenho 75 anos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Dra. Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/071359",
+   "evidencia": "2026/071359"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

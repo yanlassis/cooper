@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-197",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "60bb7214-889e-67bc-fd64-9df2a6348c48",
+   "evidencia": "60bb7214-889e-67bc-fd64-9df2a6348c48"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "31911811269",
+   "evidencia": "número 31911811269"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "DANIEL DA SILVA RIBEIRO",
+  "evidencia": "em nome de DANIEL DA SILVA RIBEIRO."
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "para o Banco do Brasil,"
+ },
+ "valor_total": {
+  "valor": "R$ 5688.87",
+  "evidencia": "Pix de R$ 5688.87"
+ },
+ "data_fato": {
+  "valor": "17/10/2026",
+  "evidencia": "No dia 17/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém fingindo ser meu familiar que trocou de celular. Pediram ajuda financeira"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser familiar no WhatsApp pedindo dinheiro após suposta troca de celular.",
+  "evidencia": "recebi uma mensagem no WhatsApp do número 31911811269 de alguém fingindo ser meu familiar que trocou de celular. Pediram ajuda financeira"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Tatiane",
+   "evidencia": "falei com uma pessoa chamada Tatiane."
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(31) 9 8672-2512",
+   "evidencia": "(31) 9 8672-2512"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

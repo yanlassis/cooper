@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-276",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "198.826.467-79",
+   "evidencia": "198.826.467-79"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "34996961713",
+   "evidencia": "34996961713"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rafael Augusto Vieira",
+  "evidencia": "Rafael Augusto Vieira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "banco PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 3420.21",
+  "evidencia": "R$ 3420.21"
+ },
+ "data_fato": {
+  "valor": "2026-11-14",
+  "evidencia": "2026-11-14"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "conversei pelo WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_aluguel",
+  "evidencia": "anúncio de aluguel"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou anúncio falso de aluguel e pagou sinal via Pix.",
+  "evidencia": "achei um anúncio de aluguel e conversei pelo WhatsApp 34996961713. Pediam um sinal adiantado. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

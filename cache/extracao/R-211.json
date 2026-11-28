@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-211",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Ana.ferreira53@yahoo.com.br",
+   "evidencia": "Ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana Aparecida Ferreira",
+  "evidencia": "Ana Aparecida Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 1685.96",
+  "evidencia": "R$ 1685.96"
+ },
+ "data_fato": {
+  "valor": "14/11/2026",
+  "evidencia": "14/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "disse que meu aplicativo do Nubank estava com acesso suspeito e que eu precisava fazer uma operação de segurança urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária alertando sobre acesso suspeito e realizou Pix após pressão.",
+  "evidencia": "disse que meu aplicativo do Nubank estava com acesso suspeito e que eu precisava fazer uma operação de segurança urgente... Acabei fazendo um Pix no valor de R$ 1685.96"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "operação de segurança urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-256401",
+   "evidencia": "SEG-256401"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-238",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "47105486586",
+   "evidencia": "chave 47105486586"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "ligar no (11) 9 0533-0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Juliana H. Ribeiro",
+  "evidencia": "Juliana H. Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "banco Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4599.89",
+  "evidencia": "R$ 4599.89"
+ },
+ "data_fato": {
+  "valor": "13/10/2026",
+  "evidencia": "13/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebeu uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "falsa central de segurança"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança, foi orientada a ligar para número específico e realizou transferência via Pix.",
+  "evidencia": "recebeu uma ligação de uma falsa central de segurança. Pediram para eu ligar no (11) 9 0533-0697... transferindo R$ 4599.89 via Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Pânico",
+   "evidencia": "Entrei em pânico achando que iam roubar tudo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

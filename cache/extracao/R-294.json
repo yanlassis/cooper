@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-294",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.ferreira53@yahoo.com.br",
+   "evidencia": "ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana Ferreira",
+  "evidencia": "Ana Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 4271.96",
+  "evidencia": "R$ 4271.96"
+ },
+ "data_fato": {
+  "valor": "12 de novembro de 2026",
+  "evidencia": "12 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação de um homem"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que trabalhava no Bradesco. Ele repetiu várias vezes que \"sua conta será bloqueada em 30 minutos\" por movimentação suspeita."
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima recebeu ligação de falso funcionário de banco alegando fraude e fez um Pix para cancelar.",
+  "evidencia": "Recebi uma ligação de um homem que se identificou como Ricardo Menezes, dizendo que trabalhava no Bradesco. Ele repetiu várias vezes que \"sua conta será bloqueada em 30 minutos\" por movimentação suspeita. Fiquei nervosa e segui todas as orientações dele para cancelar a suposta fraude."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-034",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E",
+   "evidencia": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "931.74",
+  "evidencia": "931.74 reais"
+ },
+ "data_fato": {
+  "valor": "2026-10-22",
+  "evidencia": "2026-10-22"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "mensagem no whatsapp de um número desconhecido dizendo a frase_tipica deixei o celular cair na água. Achava que era meu filho. Pediu um dinheiro urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser filho da vítima pelo WhatsApp e pediu dinheiro urgente.",
+  "evidencia": "recebi uma mensagem no whatsapp de um número desconhecido dizendo a frase_tipica deixei o celular cair na água. Achei que era meu filho. Pediu um dinheiro urgente"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Pediu um dinheiro urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

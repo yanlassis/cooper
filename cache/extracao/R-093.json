@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-093",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E",
+   "evidencia": "95ACB359-9CA1-FB7F-2563-6F1B38AAB99E"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "307.01",
+  "evidencia": "307.01"
+ },
+ "data_fato": {
+  "valor": "24 de outubro de 2026",
+  "evidencia": "24 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser um familiar muito querido"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas fingiram ser familiar no WhatsApp usando a frase 'meu celular caiu na água' e vítima fez Pix.",
+  "evidencia": "Me mandaram mensagem no WhatsApp dizendo meu celular caiu na água, fingindo ser um familiar muito querido. Acabei me confundindo toda e fiz um Pix de 307.01 reais da minha conta do Nubank usando a chave 95ACB359-9CA1-FB7F-2563-6F1B38AAB99E para o titular Gabriel Carlos Rocha no Banco do Brasil."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

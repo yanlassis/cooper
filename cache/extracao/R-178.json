@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-178",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.martins46@bol.com.br",
+   "evidencia": "Rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 309,54",
+  "evidencia": "R$ 309,54"
+ },
+ "data_fato": {
+  "valor": "13 de outubro de 2026",
+  "evidencia": "13 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "pediu dinheiro emprestado urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de perfil clonado fingindo ser o filho com problema no celular e pediu dinheiro emprestado.",
+  "evidencia": "Recebi uma mensagem no WhatsApp de um número desconhecido dizendo a frase meu celular caiu na água. Achei que era meu filho. Ele pediu dinheiro emprestado urgente. Fiz um Pix de R$ 309,54 para a chave Rodrigo.martins46@bol.com.br, titular Rodrigo Cristina Martins, no Banco Pan."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

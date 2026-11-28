@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-291",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850A4771-9E68-1132-0C2D-B9C2E57C30E0",
+   "evidencia": "850A4771-9E68-1132-0C2D-B9C2E57C30E0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Santos",
+  "evidencia": "Thiago Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4216.27",
+  "evidencia": "R$ 4216.27"
+ },
+ "data_fato": {
+  "valor": "25 de novembro de 2026",
+  "evidencia": "25 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação desesperadora no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta do Neon tinha sido invadida por criminosos e que eu precisava fazer uma transferência urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima recebeu uma ligação sobre conta invadida e transferiu dinheiro via Pix após ser instruída por um atendente.",
+  "evidencia": "Disseram que minha conta do Neon tinha sido invadida por criminosos e que eu precisava fazer uma transferência urgente para proteger minhas economias."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "precisava fazer uma transferência urgente para proteger minhas economias"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/662789",
+   "evidencia": "2026/662789"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

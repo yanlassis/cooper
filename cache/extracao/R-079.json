@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-079",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "99cdb64d-a7fe-2734-a09e-e03750785841",
+   "evidencia": "99cdb64d-a7fe-2734-a09e-e03750785841"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Carlos da Silva Santos",
+  "evidencia": "Carlos da Silva Santos"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "banco Caixa"
+ },
+ "valor_total": {
+  "valor": "R$ 103,06",
+  "evidencia": "R$ 103,06"
+ },
+ "data_fato": {
+  "valor": "11/10/2026",
+  "evidencia": "11/10/2026"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "Recebi um SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_emprego",
+  "evidencia": "oferecendo uma vaga de emprego excelente. Mandei mensagem e me cobraram uma taxa para liberação do cadastro"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu SMS com oferta de emprego, entrou em contato e foi cobrada por uma taxa de cadastro.",
+  "evidencia": "Recebi um SMS oferecendo uma vaga de emprego excelente. Mandei mensagem e me cobraram uma taxa para liberação do cadastro."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,66 @@
+{
+ "relato_id": "R-009",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago Santos",
+  "evidencia": "Thiago Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 3870.44",
+  "evidencia": "R$ 3870.44"
+ },
+ "data_fato": {
+  "valor": "28/11/2026",
+  "evidencia": "28/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "meu PagBank tava sendo invadido por hacker e que eu ia ficar com a conta bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central dizendo que conta seria invadida e transferiu dinheiro para cofre falso.",
+  "evidencia": "Recebi uma ligação... a mulher que se chamou de Patrícia disse que meu PagBank tava sendo invadido por hacker... Mandou eu transferir um valor de R$ 3870.44 achando que ia pro cofre do banco"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência de 30 minutos",
+   "evidencia": "ficar com a conta bloqueada em 30 minutos"
+  },
+  {
+   "valor": "Desespero da vítima",
+   "evidencia": "Eu fiquei desesperada, meu Deus!"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia"
+  },
+  "protocolo": {
+   "valor": "2026/937651",
+   "evidencia": "2026/937651"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-289",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "84daf75a-9052-e113-5bea-9711a8297721",
+   "evidencia": "84daf75a-9052-e113-5bea-9711a8297721"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "92 91521 1286",
+   "evidencia": "92 91521 1286"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Fernanda de Jesus Carvalho",
+  "evidencia": "Fernanda de Jesus Carvalho"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "517.98",
+  "evidencia": "517.98"
+ },
+ "data_fato": {
+  "valor": "06/10/2026",
+  "evidencia": "06/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Entraram em contato comigo pelo WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "prometendo investimentos com retornos altos e seguros"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima foi contactada via WhatsApp por golpistas prometendo falsos investimentos com altos retornos.",
+  "evidencia": "Entraram em contato comigo pelo WhatsApp no número 92 91521 1286 prometendo investimentos com retornos altos e seguros. Mandei um Pix de 517.98"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

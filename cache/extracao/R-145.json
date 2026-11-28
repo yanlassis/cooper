@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-145",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(27) 9 2321-9153",
+   "evidencia": "(27) 9 2321-9153"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "65963170044",
+   "evidencia": "65963170044"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Fernanda Cristina Lima",
+  "evidencia": "Fernanda Cristina Lima"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 2427.98",
+  "evidencia": "R$ 2427.98"
+ },
+ "data_fato": {
+  "valor": "2026-11-08",
+  "evidencia": "2026-11-08"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "sobre um investimento com retorno alto"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima conversou pelo WhatsApp sobre falso investimento e realizou Pix para chave de telefone.",
+  "evidencia": "Estava conversando pelo WhatsApp no número 65963170044 no dia 2026-11-08 aqui em Cuiabá/MT sobre um investimento com retorno alto. A atendente Vanessa me passou orientações e liguei para o número de contato 65921616437. Fiz um pix de R$ 2427.98 para a chave (27) 9 2321-9153"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Vanessa",
+   "evidencia": "Vanessa"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "65921616437",
+   "evidencia": "65921616437"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

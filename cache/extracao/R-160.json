@@ -1,0 +1,60 @@
+{
+ "relato_id": "R-160",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 48 97226-6247",
+   "evidencia": "+55 48 97226-6247"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "MARIA HENRIQUE MARTINS",
+  "evidencia": "MARIA HENRIQUE MARTINS"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 493.62",
+  "evidencia": "R$ 493.62"
+ },
+ "data_fato": {
+  "valor": "15/11/2026",
+  "evidencia": "15/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "lojinha do Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei numa lojinha do Instagram atraída por um anúncio"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima realizou compra em loja falsa no Instagram atraída por anúncio e foi bloqueada após pagar por Pix.",
+  "evidencia": "Comprei numa lojinha do Instagram atraída por um anúncio. Falei com a atendente Bruna que me mandou pagar rápido. Fiz um Pix de R$ 493.62 da minha conta do Neon para a chave +55 48 97226-6247... O produto não chegou e fui bloqueada."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "me mandou pagar rápido"
+  },
+  {
+   "valor": "bloqueio",
+   "evidencia": "fui bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "atendente Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

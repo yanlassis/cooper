@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-216",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "84497690758",
+   "evidencia": "84497690758"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Wellington Henrique Pereira",
+  "evidencia": "Wellington Henrique Pereira"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "Caixa"
+ },
+ "valor_total": {
+  "valor": "R$ 3035.32",
+  "evidencia": "R$ 3035.32"
+ },
+ "data_fato": {
+  "valor": "15/11/2026",
+  "evidencia": "15/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação urgente no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "pessoa se passando por funcionário do Inter... Disseram que minha conta estava sob risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação urgente de falso funcionário do Inter alegando risco na conta e fez Pix.",
+  "evidencia": "Recebi uma ligação urgente... de uma pessoa se passando por funcionário do Inter... realizei um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "pânico",
+   "evidencia": "Fiquei em pânico"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Paulo",
+   "evidencia": "Paulo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

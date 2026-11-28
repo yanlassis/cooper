@@ -1,0 +1,57 @@
+{
+ "relato_id": "R-219",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Thiago E. Santos",
+  "evidencia": "Thiago E. Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2688.37",
+  "evidencia": "R$ 2688.37"
+ },
+ "data_fato": {
+  "valor": "27/11/2026",
+  "evidencia": "27/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação da suposta segurança do Nubank"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "informou... invasão na minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação sobre invasão de conta do Nubank, seguiu orientações e fez Pix.",
+  "evidencia": "era uma ligação da suposta segurança do Nubank... resolver uma invasão na minha conta... fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/667895",
+   "evidencia": "2026/667895"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

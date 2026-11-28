@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-055",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Fernanda C. Lima",
+  "evidencia": "Fernanda C. Lima"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "para o Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 401.46",
+  "evidencia": "R$ 401.46"
+ },
+ "data_fato": {
+  "valor": "11/11/2026",
+  "evidencia": "11/11/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "num site"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_emprego",
+  "evidencia": "achei uma vaga de emprego pela internet [...] Ela me exigiu uma taxa de cadastro para garantir a vaga"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou vaga de emprego falsa pela internet e pagou taxa de cadastro solicitada por suposta atendente.",
+  "evidencia": "achei uma vaga de emprego pela internet. Falei com uma atendente chamada Bruna pelo telefone +55 11 99813-8001 num site. Ela me exigiu uma taxa de cadastro para garantir a vaga."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "atendente chamada Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 99813-8001",
+   "evidencia": "+55 11 99813-8001"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

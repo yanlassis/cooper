@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-103",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Vanessa.costa19@gmail.com",
+   "evidencia": "Vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4626.67",
+  "evidencia": "R$ 4626.67"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu celular tocou. Disseram ser da segurança do meu banco Inter"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "segurança do meu banco Inter, avisando que minha conta sofreu acessos suspeitos"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas ligaram fingindo ser do Banco Inter e convenceram a vítima a realizar uma operação de segurança.",
+  "evidencia": "Disseram ser da segurança do meu banco Inter, avisando que minha conta sofreu acessos suspeitos. Me deram o protocolo 2026/762036 e me convenceram a fazer uma operação de segurança"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/762036",
+   "evidencia": "2026/762036"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-134",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "lucas.soares14@outlook.com",
+   "evidencia": "lucas.soares14@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas Eduardo Soares",
+  "evidencia": "Lucas Eduardo Soares"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 3461.24",
+  "evidencia": "R$ 3461.24"
+ },
+ "data_fato": {
+  "valor": "2026-10-08",
+  "evidencia": "2026-10-08"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "pessoas se passando pela segurança do Sicredi, meu banco. Disseram que minha conta estava sendo invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança do banco dizendo que a conta estava sendo invadida e fez um Pix.",
+  "evidencia": "recebi uma ligação aqui em Belém/PA de pessoas se passando pela segurança do Sicredi, meu banco. Disseram que minha conta estava sendo invadida e me deram o protocolo SEG-044126. Mandaram eu ligar para o telefone_contato +55 11 90533-0697 para resolver. Fiquei muito nervosa com medo de perder tudo e acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "medo de perder tudo",
+   "evidencia": "Fiquei muito nervosa com medo de perder tudo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-044126",
+   "evidencia": "SEG-044126"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

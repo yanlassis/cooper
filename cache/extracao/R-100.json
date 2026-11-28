@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-100",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "34 90617 3625",
+   "evidencia": "34 90617 3625"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "banco Banco Pan"
+ },
+ "valor_total": {
+  "valor": "404.37",
+  "evidencia": "404.37"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem de um número novo no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser da família"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser da família no WhatsApp com suporte de Sandro e induziu vítima a fazer Pix.",
+  "evidencia": "Recebi mensagem de um número novo no WhatsApp de alguém fingindo ser da família, e um tal de Sandro me orientou a fazer uma transferência. Enviei um Pix de 404.37 reais da minha conta do Banco Pan para a chave 34 90617 3625, que está registrada para Eduarda Augusto Rocha no banco Banco Pan."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

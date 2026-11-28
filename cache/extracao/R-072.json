@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-072",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Ana.ferreira53@yahoo.com.br",
+   "evidencia": "Ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana A. Ferreira",
+  "evidencia": "Ana A. Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "banco PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 3685,92",
+  "evidencia": "R$ 3685,92"
+ },
+ "data_fato": {
+  "valor": "12 de novembro de 2026",
+  "evidencia": "12 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "disse que minha conta do Inter tava com invasão e que em 30 minutos a conta seria bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária alertando sobre invasão e fez Pix para chave de segurança.",
+  "evidencia": "disse que minha conta do Inter tava com invasão e que em 30 minutos a conta seria bloqueada"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-268922",
+   "evidencia": "SEG-268922"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "em 30 minutos a conta seria bloqueada",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ },
+ "revisar": false
+}

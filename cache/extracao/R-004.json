@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-004",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "chave 30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "para o Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 282.94",
+  "evidencia": "R$ 282.94"
+ },
+ "data_fato": {
+  "valor": "30 de novembro de 2026",
+  "evidencia": "30 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "site www.achadinhosbf.com.br"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "promoção no site www.achadinhosbf.com.br e acabei comprando um eletrodoméstico"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou eletrodoméstico em site falso e não recebeu o produto.",
+  "evidencia": "promoção no site www.achadinhosbf.com.br e acabei comprando um eletrodoméstico por R$ 282.94... O produto não chegou e o site saiu do ar."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

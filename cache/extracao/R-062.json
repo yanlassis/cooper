@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-062",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "48 97226 6247",
+   "evidencia": "48 97226 6247"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Maria Henrique Martins",
+  "evidencia": "Maria Henrique Martins"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 733,5",
+  "evidencia": "R$ 733,5"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei o perfil @achadinhos.blackfriday com uns preços ótimos de Black Friday. Fiz um Pix"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em perfil de Instagram falso e a loja sumiu.",
+  "evidencia": "achei o perfil @achadinhos.blackfriday com uns preços ótimos de Black Friday. Fiz um Pix (...) a loja sumiu e não mandaram o código de rastreio."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

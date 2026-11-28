@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-028",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "34 90617 3625",
+   "evidencia": "34 90617 3625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 62 90671-8476",
+   "evidencia": "+55 62 90671-8476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 568.26",
+  "evidencia": "R$ 568.26"
+ },
+ "data_fato": {
+  "valor": "2026-11-10",
+  "evidencia": "2026-11-10"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser parente"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser parente pelo WhatsApp usando desculpa de celular quebrado.",
+  "evidencia": "recebi mensagem no whatsapp... de alguém... fingindo ser parente. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

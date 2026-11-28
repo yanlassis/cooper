@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-256",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "1709.43 reais",
+  "evidencia": "1709.43 reais"
+ },
+ "data_fato": {
+  "valor": "06/11/2026",
+  "evidencia": "06/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação no meu telefone_visor 84976799718 de uma pessoa dizendo ser do banco Inter. Disseram que minha conta estava invadida. Falei com a atendente Patrícia Albuquerque e liguei para (21) 9 1986-2635. Como era sem chave, fiz a operação para a conta indicada e transferi 1709.43 reais"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso banco alegando invasão de conta e fez transferência sem chave.",
+  "evidencia": "recebi uma ligação no meu telefone_visor 84976799718 de uma pessoa dizendo ser do banco Inter. Disseram que minha conta estava invadida. Falei com a atendente Patrícia Albuquerque e liguei para (21) 9 1986-2635. Como era sem chave, fiz a operação para a conta indicada e transferi 1709.43 reais"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

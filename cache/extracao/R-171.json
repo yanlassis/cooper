@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-171",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Vanessa.costa19@gmail.com",
+   "evidencia": "Vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4890,1",
+  "evidencia": "R$ 4890,1"
+ },
+ "data_fato": {
+  "valor": "06/11/2026",
+  "evidencia": "06/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "falou que minha conta tava sofrendo invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão de conta, forneceu dados para link falso e realizou Pix para conta fraudulenta.",
+  "evidencia": "recebi uma ligação no meu celular que mostrava o número (16) 9 9068-1825, dizendo que era do Itaú, meu banco. A pessoa que se identificou como Dra. Patrícia Albuquerque falou que minha conta tava sofrendo invasão e que eu precisava regularizar rápido. Me passaram o protocolo 2026/828622 e mandaram eu acessar o link token-seguranca.net/validar para cancelar umas transações suspeitas. Fiquei desesperada e fiz um Pix de R$ 4890,1 para a chave Vanessa.costa19@gmail.com, em conta do Sicredi, no nome de Vanessa Aparecida Costa."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "precisava regularizar rápido"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Dra. Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/828622",
+   "evidencia": "2026/828622"
+  },
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

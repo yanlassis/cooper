@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-248",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "471.054.865-86"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "banco Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4976.74",
+  "evidencia": "R$ 4976.74"
+ },
+ "data_fato": {
+  "valor": "16/10/2026",
+  "evidencia": "16/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "um homem que se identificou como Ricardo Menezes. Ele usou a desculpa de que em 30 minutos a conta seria bloqueada se eu não fizesse uma verificação de segurança."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso atendente bancário ameaçando bloquear a conta e fez transferência de segurança via Pix.",
+  "evidencia": "recebi uma ligação no meu Banco do Brasil de um homem que se identificou como Ricardo Menezes. Ele usou a desculpa de que em 30 minutos a conta seria bloqueada se eu não fizesse uma verificação de segurança. Fiquei muito assustado com a ameaça de perder o acesso ao dinheiro da minha aposentadoria. Acabei transferindo R$ 4976.74 via Pix para o banco Neon"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Fiquei muito assustado com a ameaça"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "em 30 minutos a conta seria bloqueada se eu não fizesse uma verificação de segurança",
+   "evidencia": "em 30 minutos a conta seria bloqueada se eu não fizesse uma verificação de segurança"
+  }
+ },
+ "revisar": false
+}

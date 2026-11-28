@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-038",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "6da199b8-4391-742d-ff42-ee24d1acedeb",
+   "evidencia": "6da199b8-4391-742d-ff42-ee24d1acedeb"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas Cristina Pereira",
+  "evidencia": "Lucas Cristina Pereira"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "Caixa"
+ },
+ "valor_total": {
+  "valor": "1852.44",
+  "evidencia": "1852.44 reais"
+ },
+ "data_fato": {
+  "valor": "2026-10-06",
+  "evidencia": "2026-10-06"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "acessei um site de leilões"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "acessei um site de leilões e achei que era real. Conversei com o suporte... e fechei a compra de um carro... o site saiu do ar"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou veículo em site de leilão falso e sofreu prejuízo.",
+  "evidencia": "acessei um site de leilões e achei que era real. Conversei com o suporte... e fechei a compra de um carro... o site saiu do ar"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "85942717012",
+   "evidencia": "85942717012"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-099",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "camila.alves66@outlook.com",
+   "evidencia": "camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Aparecida Alves",
+  "evidencia": "Camila Aparecida Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "banco Itaú"
+ },
+ "valor_total": {
+  "valor": "184.25",
+  "evidencia": "184.25"
+ },
+ "data_fato": {
+  "valor": "16/11/2026",
+  "evidencia": "16/11/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "site achadinhosbf.com.br"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "golpe de loja falsa"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em site falso de loja, atendente Bruna convenceu com história de frete grátis e foi feito Pix para o Itaú.",
+  "evidencia": "acabei caindo em um golpe de loja falsa no site achadinhosbf.com.br. A atendente Bruna me convenceu com a história de frete grátis até meia-noite. Fiz um Pix de 184.25 reais da minha conta do PagBank para a chave camila.alves66@outlook.com, que é da titular Camila Aparecida Alves no banco Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "achadinhosbf.com.br",
+   "evidencia": "achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

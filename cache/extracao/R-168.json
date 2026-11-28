@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-168",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "maria.carvalho15@hotmail.com",
+   "evidencia": "para a chave maria.carvalho15@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Maria C. Carvalho",
+  "evidencia": "em nome de Maria C. Carvalho"
+ },
+ "banco_destino": {
+  "valor": "Nubank",
+  "evidencia": "cadastrada no Nubank"
+ },
+ "valor_total": {
+  "valor": "R$ 3693.75",
+  "evidencia": "R$ 3693.75"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Ligaram para o meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que meu aplicativo do Inter tava comprometido"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima idosa recebeu ligação alegando que seu aplicativo bancário estava comprometido e realizou Pix.",
+  "evidencia": "Ligaram para o meu celular dizendo que meu aplicativo do Inter tava comprometido. Fiquei muito nervosa, tenho 62 anos e não entendo bem dessas coisas digitais. Acabei fazendo um Pix de R$ 3693.75"
+ },
+ "sinais": [
+  {
+   "valor": "vulnerabilidade da vítima",
+   "evidencia": "tenho 62 anos e não entendo bem dessas coisas digitais"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

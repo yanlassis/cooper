@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-269",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "chave 95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel C. Rocha",
+  "evidencia": "Gabriel C. Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1.397,43",
+  "evidencia": "R$ 1.397,43"
+ },
+ "data_fato": {
+  "valor": "30/10/2026",
+  "evidencia": "30/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem de WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "diziam meu celular caiu na água. Acreditando ser meu filho"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho com celular quebrado e realizou Pix.",
+  "evidencia": "recebi uma mensagem de WhatsApp onde diziam meu celular caiu na água. Acreditando ser meu filho"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "suposto atendente Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "meu celular caiu na água",
+   "evidencia": "meu celular caiu na água"
+  }
+ },
+ "revisar": false
+}

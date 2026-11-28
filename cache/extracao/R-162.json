@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-162",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.ferreira53@yahoo.com.br",
+   "evidencia": "utilizando a chave ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana A. Ferreira",
+  "evidencia": "titular Ana A. Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "para o PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 1143.48",
+  "evidencia": "R$ 1143.48"
+ },
+ "data_fato": {
+  "valor": "11/11/2026",
+  "evidencia": "no dia 11/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "o meu celular tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram que eram do PicPay e que minha conta tinha sofrido uma invasão grave"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do PicPay relatando invasão e exigindo transferência para conta segura.",
+  "evidencia": "Disseram que eram do PicPay e que minha conta tinha sofrido uma invasão grave. O atendente me deu o protocolo SEG-943578 e disse que eu teria a conta bloqueada em 30 minutos se não transferisse o saldo para uma conta segura."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-943578",
+   "evidencia": "SEG-943578"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

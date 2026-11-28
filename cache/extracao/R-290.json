@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-290",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Jose Aparecida Santos",
+  "evidencia": "Jose Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "2021.05",
+  "evidencia": "2021.05"
+ },
+ "data_fato": {
+  "valor": "26 de outubro de 2026",
+  "evidencia": "26 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "ligação da falsa central do PagBank. Me disseram que minha conta bloqueada em 30 minutos por motivos de segurança"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária alertando sobre bloqueio de conta e fez Pix para regularizar.",
+  "evidencia": "recebi uma ligação da falsa central do PagBank. Me disseram que minha conta bloqueada em 30 minutos por motivos de segurança. Anotei o protocolo 2026/903492. Para regularizar, fiz um Pix de 2021.05 para o Bradesco"
+ },
+ "sinais": [
+  {
+   "valor": "bloqueio iminente",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/903492",
+   "evidencia": "2026/903492"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

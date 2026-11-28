@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-122",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "banco Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4766.2",
+  "evidencia": "R$ 4766.2"
+ },
+ "data_fato": {
+  "valor": "2026-10-18",
+  "evidencia": "2026-10-18"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Me ligaram"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Me ligaram dizendo que minha conta Neon estava sendo invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central dizendo que sua conta estava sendo invadida e fez um Pix.",
+  "evidencia": "Me ligaram dizendo que minha conta Neon estava sendo invadida e me deram o protocolo SEG-787926."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-787926",
+   "evidencia": "SEG-787926"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

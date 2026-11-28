@@ -1,0 +1,36 @@
+{
+ "relato_id": "R-083",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 240.79",
+  "evidencia": "R$ 240.79"
+ },
+ "data_fato": {
+  "valor": "08/11/2026",
+  "evidencia": "08/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei uma loja no instagram com umas ofertas de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em falsa loja no Instagram durante a Black Friday e não recebeu.",
+  "evidencia": "achei uma loja no instagram com umas ofertas de Black Friday que pareciam imperdíveis. Comprei um produto e fiz o pagamento via Pix... o perfil sumiu e nada do produto chegar na minha casa."
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

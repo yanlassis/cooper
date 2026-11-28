@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-119",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "65985163760",
+   "evidencia": "65985163760"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4681.94",
+  "evidencia": "R$ 4681.94"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram ser do Inter, falando que sua conta será bloqueada em 30 minutos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do Inter informando bloqueio de conta e fez transferência Pix.",
+  "evidencia": "meu telefone tocou mostrando o número 65985163760. Disseram ser do Inter... Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-083279",
+   "evidencia": "SEG-083279"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11905330697",
+   "evidencia": "11905330697"
+  },
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

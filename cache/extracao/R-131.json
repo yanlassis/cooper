@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-131",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 2992-3374",
+   "evidencia": "(62) 9 2992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1356.06",
+  "evidencia": "R$ 1356.06"
+ },
+ "data_fato": {
+  "valor": "2026-10-14",
+  "evidencia": "2026-10-14"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "uma pessoa dizendo que era meu filho, mas com número novo. Ele me mandou a frase o celular caiu na água"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho com número novo, alegando que o celular caiu na água, e fez um Pix.",
+  "evidencia": "Recebi uma mensagem no whatsapp do número (62) 9 2992-3374 de uma pessoa dizendo que era meu filho, mas com número novo. Ele me mandou a frase o celular caiu na água para explicar porque não estava atendendo ligação. Fiquei desesperada achando que era ele mesmo precisando de ajuda urgente. Acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "precisando de ajuda urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "o celular caiu na água",
+   "evidencia": "o celular caiu na água"
+  }
+ },
+ "revisar": false
+}

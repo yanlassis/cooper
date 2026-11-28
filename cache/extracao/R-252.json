@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-252",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF C. Ltda",
+  "evidencia": "AchadinhosBF C. Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "995.79 reais",
+  "evidencia": "995.79 reais"
+ },
+ "data_fato": {
+  "valor": "30/11/2026",
+  "evidencia": "30/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei numa loja pelo Instagram achando que era promoção de Black Friday através do link www.achadinhosbf.com.br. Paguei o valor de 995.79 reais via Pix pelo Mercado Pago para a chave 30908453060921, cujo titular é AchadinhosBF C. Ltda no banco Itaú. Depois que o pagamento caiu, sumiram e não me deram o produto."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em falsa loja no Instagram através de link e não recebeu o produto.",
+  "evidencia": "Comprei numa loja pelo Instagram achando que era promoção de Black Friday através do link www.achadinhosbf.com.br. Paguei o valor de 995.79 reais via Pix pelo Mercado Pago para a chave 30908453060921, cujo titular é AchadinhosBF C. Ltda no banco Itaú. Depois que o pagamento caiu, sumiram e não me deram o produto."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-070",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "92 93336 7513",
+   "evidencia": "92 93336 7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Carvalho",
+  "evidencia": "Aline Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 745,76",
+  "evidencia": "R$ 745,76"
+ },
+ "data_fato": {
+  "valor": "06/11/2026",
+  "evidencia": "06/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei num perfil do instagram chamado instagram.com/achadinhos.blackfriday. A atendente Bruna me vendeu um produto"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto de falsa loja de Black Friday no Instagram e não recebeu.",
+  "evidencia": "Comprei num perfil do instagram chamado instagram.com/achadinhos.blackfriday. A atendente Bruna me vendeu um produto na Black Friday por R$ 745,76 (...) e nada chegou até agora."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "instagram.com/achadinhos.blackfriday",
+   "evidencia": "instagram.com/achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

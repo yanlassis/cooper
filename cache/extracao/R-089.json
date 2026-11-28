@@ -1,0 +1,45 @@
+{
+ "relato_id": "R-089",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Ltda",
+  "evidencia": "AchadinhosBF Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 1066.24",
+  "evidencia": "R$ 1066.24"
+ },
+ "data_fato": {
+  "valor": "26/11/2026",
+  "evidencia": "26/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "página de instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "comprei numa página de instagram que prometia frete grátis"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em página falsa no Instagram com promessa de frete grátis.",
+  "evidencia": "comprei numa página de instagram que prometia frete grátis até meia-noite. Falei com a atendente Bruna que me garantiu a veracidade. Fiz um Pix de R$ 1066.24"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

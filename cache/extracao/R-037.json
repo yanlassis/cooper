@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-037",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 4967-7155",
+   "evidencia": "(62) 9 4967-7155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Rocha",
+  "evidencia": "Gabriel Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "1283.14",
+  "evidencia": "1283.14 reais"
+ },
+ "data_fato": {
+  "valor": "2026-10-17",
+  "evidencia": "2026-10-17"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "mensagem no meu WhatsApp... A pessoa usou a frase_tipica deixei o celular cair na água e fingiu ser meu filho. Pediu um Pix urgente."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou pelo filho da vítima no WhatsApp solicitando Pix urgente.",
+  "evidencia": "recebi uma mensagem no meu WhatsApp... A pessoa usou a frase_tipica deixei o celular cair na água e fingiu ser meu filho. Pediu um Pix urgente."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Eu, preocupado, entrei no aplicativo... Pediu um Pix urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

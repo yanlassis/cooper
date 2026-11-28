@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-209",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.martins46@bol.com.br",
+   "evidencia": "Rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62929923374",
+   "evidencia": "62929923374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Martins",
+  "evidencia": "Rodrigo Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 632.36",
+  "evidencia": "R$ 632.36"
+ },
+ "data_fato": {
+  "valor": "02/10/2026",
+  "evidencia": "02/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem pelo WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "A pessoa fingia ser meu filho dizendo que havia perdido o acesso ao celular antigo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho que perdeu o celular e realizou Pix.",
+  "evidencia": "recebi uma mensagem pelo WhatsApp no número 62929923374. A pessoa fingia ser meu filho... fiz um Pix de R$ 632.36"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

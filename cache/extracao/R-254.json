@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-254",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Cristina Barbosa",
+  "evidencia": "Pedro Cristina Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "3763.05 reais",
+  "evidencia": "3763.05 reais"
+ },
+ "data_fato": {
+  "valor": "14/11/2026",
+  "evidencia": "14/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram que minha conta do Santander tinha sido invadida. A atendente Patrícia Albuquerque me deu o protocolo 2026/331468 e mandou eu acessar token-seguranca.net/validar. Liguei antes para o telefone_contato +55 21 91986-2635. Sob pressão, fiz um Pix de 3763.05 reais do meu Santander para a chave pedro.barbosa29@outlook.com de Pedro Cristina Barbosa"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas fingiram ser do banco alegando invasão de conta e induziram a vítima a fazer Pix.",
+  "evidencia": "Disseram que minha conta do Santander tinha sido invadida. A atendente Patrícia Albuquerque me deu o protocolo 2026/331468 e mandou eu acessar token-seguranca.net/validar. Liguei antes para o telefone_contato +55 21 91986-2635. Sob pressão, fiz um Pix de 3763.05 reais do meu Santander para a chave pedro.barbosa29@outlook.com de Pedro Cristina Barbosa"
+ },
+ "sinais": [
+  {
+   "valor": "Sob pressão",
+   "evidencia": "Sob pressão"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/331468",
+   "evidencia": "2026/331468"
+  },
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,63 @@
+{
+ "relato_id": "R-125",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Pedro.barbosa29@outlook.com",
+   "evidencia": "Pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "PEDRO CRISTINA BARBOSA",
+  "evidencia": "PEDRO CRISTINA BARBOSA"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 3836.33",
+  "evidencia": "R$ 3836.33"
+ },
+ "data_fato": {
+  "valor": "2026-11-17",
+  "evidencia": "2026-11-17"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que minha conta do PagBank estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central sobre conta em risco e fez Pix após acessar link.",
+  "evidencia": "Recebi uma ligação da doutora Patrícia Albuquerque dizendo que minha conta do PagBank estava em risco e que havia a frase_tipica conta bloqueada em 30 minutos."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/074247",
+   "evidencia": "2026/074247"
+  },
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

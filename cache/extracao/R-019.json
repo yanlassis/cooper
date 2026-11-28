@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-019",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Ltda",
+  "evidencia": "AchadinhosBF Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "397.42",
+  "evidencia": "R$ 397.42"
+ },
+ "data_fato": {
+  "valor": "15-11-2026",
+  "evidencia": "15-11-2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "acessei o site www.achadinhosbf.com.br pelo Instagram e fiz uma compra de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima acessou site falso de compras pelo Instagram, realizou pagamento via Pix (CNPJ) para empresa fictícia e sofreu golpe.",
+  "evidencia": "No dia 15-11-2026, em Goiânia/GO, acessei o site www.achadinhosbf.com.br pelo Instagram e fiz uma compra de Black Friday. A atendente Bruna foi super prestativa até eu pagar. Fiz um Pix de R$ 397.42 usando a chave 30908453060921 para a empresa AchadinhosBF Ltda no banco Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

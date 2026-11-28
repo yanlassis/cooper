@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-299",
+ "chaves_pix": null,
+ "telefones_golpista": [
+  {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Larissa Santos",
+  "evidencia": "Larissa Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 3921.98",
+  "evidencia": "R$ 3921.98"
+ },
+ "data_fato": {
+  "valor": "21 de outubro de 2026",
+  "evidencia": "21 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Um homem chamado Ricardo Menezes me ligou dizendo ser do Santander"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo ser do Santander, afirmando que minha conta estava invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso banco alegando conta invadida e realizou transferência via Pix.",
+  "evidencia": "Um homem chamado Ricardo Menezes me ligou dizendo ser do Santander, afirmando que minha conta estava invadida. Me deu o número (11) 9 0533-0697 para eu ligar de volta caso caísse a linha. Fiquei muito nervosa e acabei fazendo uma transferência via Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

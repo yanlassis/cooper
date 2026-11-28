@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-273",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "camila.alves66@outlook.com",
+   "evidencia": "camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila A. Alves",
+  "evidencia": "Camila A. Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "banco Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 1030.97",
+  "evidencia": "R$ 1030.97"
+ },
+ "data_fato": {
+  "valor": "2026-11-20",
+  "evidencia": "2026-11-20"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "promoção ótima de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou um produto em perfil falso de promoção no Instagram e perdeu dinheiro no Pix.",
+  "evidencia": "achei uma promoção ótima de Black Friday no perfil @achadinhos.blackfriday. Sou de Uberlândia/MG e comprei um produto pagando o valor de R$ 1030.97 via Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

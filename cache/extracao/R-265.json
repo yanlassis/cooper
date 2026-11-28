@@ -1,0 +1,68 @@
+{
+ "relato_id": "R-265",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  },
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira e Larissa Aparecida Santos",
+  "evidencia": "Marcos Carlos Vieira ... Larissa Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco e C6 Bank",
+  "evidencia": "no Bradesco ... no C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 4.269,60",
+  "evidencia": "a primeira de R$ 2.561,76 ... a segunda de R$ 1.707,84"
+ },
+ "data_fato": {
+  "valor": "03/11/2026",
+  "evidencia": "03/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebeu uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que minha conta do Inter estava sob ataque"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do Banco Inter alegando ataque à conta e realizou duas transferências.",
+  "evidencia": "dizendo que minha conta do Inter estava sob ataque."
+ },
+ "sinais": [
+  {
+   "valor": "medo",
+   "evidencia": "Com medo"
+  },
+  {
+   "valor": "ameaça de bloqueio em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "homem chamado Ricardo de Menezes"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

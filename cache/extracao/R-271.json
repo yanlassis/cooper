@@ -1,0 +1,42 @@
+{
+ "relato_id": "R-271",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "camila.lopes11@gmail.com",
+   "evidencia": "camila.lopes11@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Aparecida Lopes",
+  "evidencia": "Camila Aparecida Lopes"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "banco Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 5636.99",
+  "evidencia": "R$ 5636.99"
+ },
+ "data_fato": {
+  "valor": "2026-10-09",
+  "evidencia": "2026-10-09"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "pelo site"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "boleto falso"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima pagou um boleto falso acreditando ser uma conta de consumo e perdeu dinheiro via Pix.",
+  "evidencia": "fui pagar o que achava ser uma conta de consumo pelo site, mas era um boleto falso. Acabei fazendo um Pix no valor de R$ 5636.99 para a chave camila.lopes11@gmail.com"
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

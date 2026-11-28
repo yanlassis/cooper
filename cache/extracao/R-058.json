@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-058",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "chave 850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "21 91986 2635",
+   "evidencia": "pelo telefone 21 91986 2635"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Thiago Eduardo Santos",
+  "evidencia": "em nome de Thiago Eduardo Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "para o Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 1,145.01",
+  "evidencia": "R$ 1,145.01"
+ },
+ "data_fato": {
+  "valor": "23/11/2026",
+  "evidencia": "23/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo ser do Bradesco e que minha conta estava comprometida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa funcionária do Bradesco dizendo que a conta estava comprometida e realizou Pix.",
+  "evidencia": "recebi uma ligação da doutora Patrícia Albuquerque pelo telefone 21 91986 2635, dizendo ser do Bradesco e que minha conta estava comprometida. Muito nervosa, fiz um Pix de R$ 1,145.01"
+ },
+ "sinais": [
+  {
+   "valor": "nervosismo",
+   "evidencia": "Muito nervosa"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "doutora Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

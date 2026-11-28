@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-244",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Jose.santos91@hotmail.com",
+   "evidencia": "Jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Santos",
+  "evidencia": "José Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 1976.36",
+  "evidencia": "R$ 1976.36"
+ },
+ "data_fato": {
+  "valor": "21 de outubro de 2026",
+  "evidencia": "21 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "uma mulher que se apresentou como doutora Patrícia Albuquerque me alarmou dizendo que haviam feito empréstimos na minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central alertando sobre empréstimos indevidos e realizou transferência via Pix.",
+  "evidencia": "uma mulher que se apresentou como doutora Patrícia Albuquerque me alarmou dizendo que haviam feito empréstimos na minha conta. Ela me orientou a ligar de volta no número 21919862635. Com muito medo, acabei fazendo uma transferência via Pix no valor de R$ 1976.36 para o Bradesco"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Com muito medo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21919862635",
+   "evidencia": "21919862635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

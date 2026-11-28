@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-061",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(48) 9 7226-6247",
+   "evidencia": "(48) 9 7226-6247"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Maria Martins",
+  "evidencia": "Maria Martins"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 644,61",
+  "evidencia": "R$ 644,61"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Vi uma propaganda no site www.achadinhosbf.com.br e acabei comprando um produto na promoção."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produto em promoção em site falso da Black Friday e não recebeu.",
+  "evidencia": "Vi uma propaganda no site www.achadinhosbf.com.br e acabei comprando um produto na promoção. (...) O produto era pra Black Friday e até agora nada"
+ },
+ "sinais": [
+  {
+   "valor": "promoção Black Friday",
+   "evidencia": "produto na promoção"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "www.achadinhosbf.com.br",
+   "evidencia": "www.achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

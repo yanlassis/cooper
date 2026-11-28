@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-075",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "lucas.soares14@outlook.com",
+   "evidencia": "lucas.soares14@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Lucas E. Soares",
+  "evidencia": "Lucas E. Soares"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 2005,08",
+  "evidencia": "R$ 2005,08"
+ },
+ "data_fato": {
+  "valor": "08/10/2026",
+  "evidencia": "08/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação absurda"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que minha conta da Caixa tava sendo hackeada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária alegando invasão e foi orientada a ligar para outro número.",
+  "evidencia": "Recebi uma ligação absurda dizendo que minha conta da Caixa tava sendo hackeada. O atendente Ricardo me passou o protocolo SEG-676324 e pediu para eu ligar no (11) 9 0533-0697."
+ },
+ "sinais": [
+  {
+   "valor": "medo e urgência",
+   "evidencia": "Fiquei apavorado"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo"
+  },
+  "protocolo": {
+   "valor": "SEG-676324",
+   "evidencia": "SEG-676324"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-006",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62 94967 7155",
+   "evidencia": "62 94967 7155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1337.97",
+  "evidencia": "R$ 1337.97"
+ },
+ "data_fato": {
+  "valor": "18/10/2026",
+  "evidencia": "18/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém dizendo que o celular caiu na água, por isso estava com número novo. Acreditando ser um familiar"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima acreditou que conversava com familiar com número novo e suposto atendente, realizando Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp do número 62 94967 7155 de alguém dizendo que o celular caiu na água... conversando com um suposto atendente Sandro, fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-152",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "banco Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 1001,93",
+  "evidencia": "R$ 1001,93"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "tocaram o meu telefone"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo ser do Mercado Pago. Me assustou muito falando que minha conta tinha sido acessada por hackers"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de suposta atendente do Mercado Pago afirmando que a conta foi acessada por hackers, realizando Pix após orientação.",
+  "evidencia": "era uma mulher chamada Patrícia Albuquerque dizendo ser do Mercado Pago. Me assustou muito falando que minha conta tinha sido acessada por hackers."
+ },
+ "sinais": [
+  {
+   "valor": "medo e urgência",
+   "evidencia": "Me assustou muito"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "número 21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

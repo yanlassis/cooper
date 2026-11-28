@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-124",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 2992-3374",
+   "evidencia": "(62) 9 2992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1809.32",
+  "evidencia": "R$ 1809.32"
+ },
+ "data_fato": {
+  "valor": "2026-10-12",
+  "evidencia": "2026-10-12"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém se passando por familiar"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando por familiar e fez um Pix.",
+  "evidencia": "recebi uma mensagem no whatsapp pelo telefone_whatsapp (62) 9 2992-3374 de alguém se passando por familiar."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

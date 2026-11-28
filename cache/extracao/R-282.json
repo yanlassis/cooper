@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-282",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "ana.ferreira53@yahoo.com.br",
+   "evidencia": "ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana Aparecida Ferreira",
+  "evidencia": "Ana Aparecida Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "2917.18",
+  "evidencia": "2917.18"
+ },
+ "data_fato": {
+  "valor": "11/10/2026",
+  "evidencia": "11/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu celular tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "disse que minha conta do Banco do Brasil estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central dizendo que a conta estava em risco e fez um Pix.",
+  "evidencia": "O rapaz que se identificou como Ricardo Menezes disse que minha conta do Banco do Brasil estava em risco e soltou a frase sua conta será bloqueada em 30 minutos. Gerou um pânico enorme em mim. Me deram o protocolo SEG-943044 e fiz um Pix de 2917.18 para o PagBank"
+ },
+ "sinais": [
+  {
+   "valor": "pânico e ameaça de bloqueio",
+   "evidencia": "Gerou um pânico enorme em mim"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-943044",
+   "evidencia": "SEG-943044"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "sua conta será bloqueada em 30 minutos",
+   "evidencia": "sua conta será bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

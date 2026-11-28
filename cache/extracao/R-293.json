@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-293",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comercio Ltda",
+  "evidencia": "AchadinhosBF Comercio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 935.23",
+  "evidencia": "R$ 935.23"
+ },
+ "data_fato": {
+  "valor": "30 de novembro de 2026",
+  "evidencia": "30 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "navegando no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achadinhosbf.com.br anunciando uma queima de estoque"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima comprou produtos em perfil falso no Instagram e fez um Pix, mas não recebeu os itens.",
+  "evidencia": "achei o perfil achadinhosbf.com.br anunciando uma queima de estoque. A atendente Bruna me garantiu que tinha \"frete grátis até meia-noite\". Comprei umas coisas e fiz o pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "achadinhosbf.com.br",
+   "evidencia": "achadinhosbf.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis até meia-noite",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ },
+ "revisar": false
+}

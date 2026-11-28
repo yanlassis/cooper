@@ -1,0 +1,47 @@
+{
+ "relato_id": "R-278",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9c3d42af-24bf-5d51-cfa4-8af90619e51b",
+   "evidencia": "9c3d42af-24bf-5d51-cfa4-8af90619e51b"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Fernanda A. Souza",
+  "evidencia": "Fernanda A. Souza"
+ },
+ "banco_destino": {
+  "valor": "Caixa",
+  "evidencia": "banco Caixa"
+ },
+ "valor_total": {
+  "valor": "R$ 4423.64",
+  "evidencia": "R$ 4423.64"
+ },
+ "data_fato": {
+  "valor": "2026-11-17",
+  "evidencia": "2026-11-17"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta havia sido invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista simulou ligação de falsa central afirmando que a conta foi invadida.",
+  "evidencia": "Recebi uma ligação no dia 2026-11-17 dizendo que minha conta havia sido invadida. Moro em São Paulo/SP e, sob muita pressão da falsa central, acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "pressão psicológica",
+   "evidencia": "sob muita pressão da falsa central"
+  }
+ ],
+ "assinatura": null,
+ "revisar": false
+}

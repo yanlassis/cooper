@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-101",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "051.292.746-45",
+   "evidencia": "051.292.746-45"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro A. Ferreira",
+  "evidencia": "Pedro A. Ferreira"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 5847.14",
+  "evidencia": "R$ 5847.14"
+ },
+ "data_fato": {
+  "valor": "05/11/2026",
+  "evidencia": "05/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei uma página de eletrônicos fazendo uma super promoção de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou uma televisão em uma loja falsa no Instagram e após o pagamento o golpista sumiu.",
+  "evidencia": "achei uma página de eletrônicos fazendo uma super promoção de Black Friday. Fiquei interessado e decidi comprar uma televisão por lá... Fiz um Pix... sumiram do mapa"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Luiz",
+   "evidencia": "Luiz"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-187",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro C. Barbosa",
+  "evidencia": "Pedro C. Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 2372.24",
+  "evidencia": "R$ 2372.24"
+ },
+ "data_fato": {
+  "valor": "20/11/2026",
+  "evidencia": "20/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "atendente Patrícia Albuquerque informando que minha conta estava comprometida"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária, acessou link e transferiu valores.",
+  "evidencia": "Recebi uma ligação... da atendente Patrícia Albuquerque informando que minha conta estava comprometida... acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "nervosismo",
+   "evidencia": "Com o nervosismo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": {
+   "valor": "2026/576297",
+   "evidencia": "2026/576297"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-225",
+ "chaves_pix": [],
+ "telefones_golpista": [
+  {
+   "valor": "21919862635",
+   "evidencia": "21919862635"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Vanessa A. Costa",
+  "evidencia": "Vanessa A. Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4516.57",
+  "evidencia": "R$ 4516.57"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação desesperadora"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta seria a conta bloqueada em 30 minutos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central sobre bloqueio iminente da conta e fez transferência Pix.",
+  "evidencia": "A atendente Patrícia Albuquerque me ligou do número 21919862635 dizendo que minha conta seria a conta bloqueada em 30 minutos se eu não fizesse a verificação de segurança"
+ },
+ "sinais": [
+  {
+   "valor": "desesperadora",
+   "evidencia": "ligação desesperadora"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21919862635",
+   "evidencia": "21919862635"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

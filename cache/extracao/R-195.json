@@ -1,0 +1,52 @@
+{
+ "relato_id": "R-195",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  },
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José A. Santos",
+  "evidencia": "em nome de José A. Santos."
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "para o Bradesco."
+ },
+ "valor_total": {
+  "valor": "R$ 1115.03",
+  "evidencia": "A primeira de R$ 669.02 (...) e a segunda de R$ 446.01"
+ },
+ "data_fato": {
+  "valor": "25/11/2026",
+  "evidencia": "No dia 25/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação desesperadora"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação desesperadora dizendo que minha conta do PagBank estava em risco e que eu teria a conta bloqueada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central informando risco na conta e fez transferências via Pix.",
+  "evidencia": "recebi uma ligação desesperadora dizendo que minha conta do PagBank estava em risco e que eu teria a conta bloqueada em 30 minutos se não regularizasse. Na correria, fiz duas transferências via Pix para o Bradesco."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": null,
+ "revisar": false
+}

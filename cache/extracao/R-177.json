@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-177",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648c09a-909a-87f9-f0dd-7ab034d78238",
+   "evidencia": "9648c09a-909a-87f9-f0dd-7ab034d78238"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 846,35",
+  "evidencia": "R$ 846,35"
+ },
+ "data_fato": {
+  "valor": "29/10/2026",
+  "evidencia": "29/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "me ligou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta tava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso atendente alegando risco na conta e realizou transferência via Pix para chave aleatória.",
+  "evidencia": "Um atendente que se disse chamar Ricardo de Menezes me ligou do número +55 11 90533-0697, gerando o protocolo SEG-226470. Falou que minha conta tava em risco. Acabei fazendo um Pix de R$ 846,35 para a chave 9648c09a-909a-87f9-f0dd-7ab034d78238, em nome de Marcos Carlos Vieira, no próprio Bradesco."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-226470",
+   "evidencia": "SEG-226470"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

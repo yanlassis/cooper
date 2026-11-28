@@ -1,0 +1,47 @@
+{
+ "relato_id": "R-232",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Rocha",
+  "evidencia": "Pedro Rocha"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 812.92",
+  "evidencia": "R$ 812.92"
+ },
+ "data_fato": {
+  "valor": "17/11/2026",
+  "evidencia": "17/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "navegando no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "perfil de leilão de carros"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima deu lance em falso leilão de carros no Instagram, fez Pix por dados manuais e foi bloqueada.",
+  "evidencia": "achei um perfil de leilão de carros... Fiz um Pix... o perfil me bloqueou e sumiu"
+ },
+ "sinais": [
+  {
+   "valor": "Bloqueio imediato",
+   "evidencia": "o perfil me bloqueou e sumiu"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

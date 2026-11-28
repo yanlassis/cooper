@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-246",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Vanessa.costa19@gmail.com",
+   "evidencia": "Vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Banco Sicredi",
+  "evidencia": "Banco Sicredi"
+ },
+ "valor_total": {
+  "valor": "3588.9",
+  "evidencia": "3588.9"
+ },
+ "data_fato": {
+  "valor": "2026-10-31",
+  "evidencia": "2026-10-31"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Me ligaram"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Me ligaram dizendo que minha conta do Santander corria risco e que eu ia ter a conta bloqueada em 30 minutos."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central alertando sobre bloqueio da conta e realizou pix de segurança.",
+  "evidencia": "Me ligaram dizendo que minha conta do Santander corria risco e que eu ia ter a conta bloqueada em 30 minutos. Uma mulher que se identificou como doutora Patrícia Albuquerque me convenceu a fazer um pix de segurança pra resolver a pendência. Eu fiz de 3588.9 para o Banco Sicredi"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "minha conta do Santander corria risco e que eu ia ter a conta bloqueada em 30 minutos",
+   "evidencia": "minha conta do Santander corria risco e que eu ia ter a conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

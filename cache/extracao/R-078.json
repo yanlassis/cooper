@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-078",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30908453060921",
+   "evidencia": "30908453060921"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF C. Ltda",
+  "evidencia": "AchadinhosBF C. Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "banco Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 863,94",
+  "evidencia": "R$ 863,94"
+ },
+ "data_fato": {
+  "valor": "25 de novembro de 2026",
+  "evidencia": "25 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "navegando no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "achei o perfil @achadinhos.blackfriday com promoções imperdíveis. O anúncio dizia frete grátis até meia-noite. Fiz uma compra e paguei via Pix"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima fez compra em perfil falso no Instagram com anúncio promocional e a página sumiu após o pagamento.",
+  "evidencia": "Estava navegando no Instagram e achei o perfil @achadinhos.blackfriday com promoções imperdíveis... Depois do pagamento, a página sumiu e não me deram nenhuma satisfação."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@achadinhos.blackfriday",
+   "evidencia": "@achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

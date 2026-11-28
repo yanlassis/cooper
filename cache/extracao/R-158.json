@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-158",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "(92) 9 3336-7513",
+   "evidencia": "(92) 9 3336-7513"
+  },
+  {
+   "tipo": "email",
+   "valor": "camila.alves66@outlook.com",
+   "evidencia": "camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Alves",
+  "evidencia": "Camila Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 347.95",
+  "evidencia": "A primeira de R$ 208.77 [...] A segunda de R$ 139.18"
+ },
+ "data_fato": {
+  "valor": "02/11/2026",
+  "evidencia": "02/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "anúncio no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Vi um anúncio no Instagram com a frase frete grátis até meia-noite. Fiz duas compras e paguei por Pix."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima visualizou anúncio falso no Instagram com promessa de frete grátis, realizou duas compras e pagou via Pix.",
+  "evidencia": "Vi um anúncio no Instagram com a frase frete grátis até meia-noite. Fiz duas compras e paguei por Pix. A primeira de R$ 208.77 para a chave (92) 9 3336-7513, titular Aline Henrique Carvalho no C6 Bank. A segunda de R$ 139.18 para a chave camila.alves66@outlook.com, titular Camila Alves no Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "frete grátis até meia-noite",
+   "evidencia": "frete grátis até meia-noite"
+  }
+ },
+ "revisar": false
+}

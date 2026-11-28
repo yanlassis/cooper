@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-007",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "84710364556",
+   "evidencia": "84710364556"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel E. Oliveira",
+  "evidencia": "Gabriel E. Oliveira"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 5146.05",
+  "evidencia": "R$ 5146.05"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "sms",
+  "evidencia": "SMS"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "Recebi um SMS com cobrança em aberto e paguei achando que era conta de consumo atrasada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima pagou cobrança falsa recebida por SMS achando ser conta atrasada.",
+  "evidencia": "Recebi um SMS com cobrança em aberto e paguei achando que era conta de consumo atrasada. Usei o Banco Pan e fiz um Pix de R$ 5146.05 para o Itaú."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

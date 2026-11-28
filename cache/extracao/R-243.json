@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-243",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 34 90617-3625",
+   "evidencia": "+55 34 90617-3625"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Eduarda A. Rocha",
+  "evidencia": "Eduarda A. Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "1952.82",
+  "evidencia": "1952.82"
+ },
+ "data_fato": {
+  "valor": "2026-11-01",
+  "evidencia": "2026-11-01"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Meu filho me chamou no zap"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "Meu filho me chamou no zap dizendo que trocou de chip porque deixei o celular cair na água."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima foi abordada por golpista no WhatsApp fingindo ser seu filho com número novo e fez transferência via Pix.",
+  "evidencia": "Meu filho me chamou no zap dizendo que trocou de chip porque deixei o celular cair na água. Eu fiquei aflita e acabei fazendo a transferencia de 1952.82 para a conta da pessoa que ele mandou, que era no Banco Pan."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Eu fiquei aflita"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

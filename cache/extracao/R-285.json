@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-285",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "471.054.865-86"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana H. Ribeiro",
+  "evidencia": "Juliana H. Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "4675.0",
+  "evidencia": "4675.0"
+ },
+ "data_fato": {
+  "valor": "13/10/2026",
+  "evidencia": "13/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Meu telefone marcou a chamada no visor"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "falando em nome do Mercado Pago. Disseram que minha conta foi invadida"
+ },
+ "roteiro_resumo": {
+  "valor": "Idosa de 72 anos recebeu ligação de falsa central do Mercado Pago e realizou Pix após alegação de invasão.",
+  "evidencia": "falando em nome do Mercado Pago. Disseram que minha conta foi invadida e me deram o protocolo SEG-906217. Fiz um pix de 4675.0 para o Neon"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-906217",
+   "evidencia": "SEG-906217"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

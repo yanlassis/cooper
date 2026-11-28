@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-196",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José A. Santos",
+  "evidencia": "em nome de José A. Santos."
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "para o banco Bradesco,"
+ },
+ "valor_total": {
+  "valor": "R$ 4970.9",
+  "evidencia": "R$ 4970.9"
+ },
+ "data_fato": {
+  "valor": "24/10/2026",
+  "evidencia": "24/10/2026."
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação de uma falsa central"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação de uma falsa central afirmando que minha conta sofreria invasão"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária, acessou link e realizou Pix.",
+  "evidencia": "recebi uma ligação de uma falsa central afirmando que minha conta sofreria invasão e que eu teria a conta bloqueada em 30 minutos. Pediram para eu abrir o link https://token-seguranca.net/validar e ligar para o telefone (21) 9 1986-2635."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "(21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

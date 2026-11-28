@@ -1,0 +1,58 @@
+{
+ "relato_id": "R-239",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "chave 95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 4967-7155",
+   "evidencia": "(62) 9 4967-7155"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "GABRIEL CARLOS ROCHA",
+  "evidencia": "GABRIEL CARLOS ROCHA"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1989.94",
+  "evidencia": "R$ 1989.94"
+ },
+ "data_fato": {
+  "valor": "17/10/2026",
+  "evidencia": "17/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizia ser meu familiar precisando de dinheiro urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu no golpe do WhatsApp com falso familiar pedindo dinheiro e fez Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp... de um número desconhecido que dizia ser meu familiar precisando de dinheiro urgente... fiz um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência",
+   "evidencia": "precisando de dinheiro urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

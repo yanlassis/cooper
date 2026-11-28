@@ -1,0 +1,47 @@
+{
+ "relato_id": "R-020",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "1394612e-a314-2758-ff7c-72c897a40b29",
+   "evidencia": "1394612e-a314-2758-ff7c-72c897a40b29"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(11) 9 1040-1569",
+   "evidencia": "(11) 9 1040-1569"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Thiago de Jesus Silva",
+  "evidencia": "Thiago de Jesus Silva"
+ },
+ "banco_destino": {
+  "valor": "Mercado Pago",
+  "evidencia": "Mercado Pago"
+ },
+ "valor_total": {
+  "valor": "3085.25",
+  "evidencia": "R$ 3085.25"
+ },
+ "data_fato": {
+  "valor": "01/10/2026",
+  "evidencia": "01/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "tentei comprar um carro num site de leilão que achei no whatsapp"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima tentou comprar um veículo em um falso leilão encontrado no WhatsApp, transferiu via Pix para chave aleatória e teve contato bloqueado.",
+  "evidencia": "tentei comprar um carro num site de leilão que achei no whatsapp. O contato me mandou a chave pix 1394612e-a314-2758-ff7c-72c897a40b29 em nome de Thiago de Jesus Silva para eu fazer o pagamento. Fiz a transferência pelo meu aplicativo do PicPay no valor de R$ 3085.25 para a conta do Mercado Pago deles. Logo depois que o dinheiro caiu, o golpista bloqueou meu contato no telefone_whatsapp (11) 9 1040-1569."
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

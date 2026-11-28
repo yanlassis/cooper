@@ -1,0 +1,42 @@
+{
+ "relato_id": "R-192",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9776ffe5-0734-b9db-ab5b-e9831d43bb0d",
+   "evidencia": "9776ffe5-0734-b9db-ab5b-e9831d43bb0d"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Aparecida Souza",
+  "evidencia": "em titularidade de Marcos Aparecida Souza."
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "para o banco Itaú."
+ },
+ "valor_total": {
+  "valor": "R$ 370.46",
+  "evidencia": "Pix de R$ 370.46"
+ },
+ "data_fato": {
+  "valor": "28/10/2026",
+  "evidencia": "no dia 28/10/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "achei um site de leilão de veículos"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "achei um site de leilão de veículos que parecia muito oficial. Me interessei por um carro e acabei fazendo um Pix"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima encontrou site falso de leilão de veículos, comprou um carro e realizou Pix para o golpista.",
+  "evidencia": "achei um site de leilão de veículos que parecia muito oficial. Me interessei por um carro e acabei fazendo um Pix de R$ 370.46 para o banco Itaú."
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

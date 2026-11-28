@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-026",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 2992-3374",
+   "evidencia": "(62) 9 2992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "RODRIGO CRISTINA MARTINS",
+  "evidencia": "RODRIGO CRISTINA MARTINS"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1425.13",
+  "evidencia": "R$ 1425.13"
+ },
+ "data_fato": {
+  "valor": "2026-10-09",
+  "evidencia": "2026-10-09"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém fingindo ser meu familiar"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser familiar via WhatsApp e convenceu a vítima a fazer Pix.",
+  "evidencia": "recebi uma mensagem no whatsapp... de alguém fingindo ser meu familiar. Acabei fazendo um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

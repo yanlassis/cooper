@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-012",
+ "chaves_pix": [
+  {
+   "tipo": "cnpj",
+   "valor": "30.908.453/0609-21",
+   "evidencia": "30.908.453/0609-21"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "605,19",
+  "evidencia": "R$ 605,19"
+ },
+ "data_fato": {
+  "valor": "28/11/2026",
+  "evidencia": "28/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "propaganda no Instagram de uma loja com preços ótimos de Black Friday"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em uma loja falsa de Black Friday no Instagram, fez o Pix para uma conta jurídica e não recebeu os produtos.",
+  "evidencia": "vi uma propaganda no Instagram de uma loja com preços ótimos de Black Friday. Entrei em contato e a atendente Bruna me passou muita confiança. Comprei umas coisas e fiz um Pix no valor de R$ 605,19 para a chave 30.908.453/0609-21, em nome de AchadinhosBF Comércio Ltda, conta no banco Itaú. Depois que o pagamento caiu lá, sumiram e não me mandaram código de rastreio nenhum."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

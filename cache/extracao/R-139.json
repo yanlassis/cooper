@@ -1,0 +1,45 @@
+{
+ "relato_id": "R-139",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Wellington de Jesus Rocha",
+  "evidencia": "Wellington de Jesus Rocha"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 1637.45",
+  "evidencia": "R$ 1637.45"
+ },
+ "data_fato": {
+  "valor": "2026-10-13",
+  "evidencia": "2026-10-13"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "acessei um site"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_leilao",
+  "evidencia": "acessei um site que parecia ser de leilões confiáveis e dei meu lance."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima acessou site de leilão falso, deu lance e fez transferência tradicional para os dados fornecidos.",
+  "evidencia": "acessei um site que parecia ser de leilões confiáveis e dei meu lance. Falei com uma atendente chamada Patrícia que me orientou no pagamento. Fiz um Pix sem chave, por meio de dados bancários tradicionais, no valor de R$ 1637.45"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

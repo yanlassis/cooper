@@ -4,8 +4,8 @@
   "frase_similaridade": 80,
   "min_suporte": 1
  },
- "fonte": "oraculo",
+ "fonte": "cache",
  "conjunto": "treino",
  "f1_treino": 0.873,
- "calibrado_em": "2026-11-28T09:41:10"
+ "calibrado_em": "2026-11-28T11:54:27"
 }

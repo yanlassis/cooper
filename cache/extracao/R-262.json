@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-262",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "chave Pix 471.054.865-86"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "correntista do Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 1.363,89",
+  "evidencia": "R$ 1.363,89"
+ },
+ "data_fato": {
+  "valor": "16/10/2026",
+  "evidencia": "16/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone visor (71) 9 5416-2229 tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Disseram que eram do banco Neon e que minha conta corria risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso banco Neon informando risco na conta e realizou transferência via Pix.",
+  "evidencia": "Disseram que eram do banco Neon e que minha conta corria risco."
+ },
+ "sinais": [
+  {
+   "valor": "nervosismo",
+   "evidencia": "Na confusão e nervosismo"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "telefone de contato +55 11 90533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

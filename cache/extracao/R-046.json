@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-046",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "81980456211",
+   "evidencia": "81980456211"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Adriana Eduardo Barbosa",
+  "evidencia": "Adriana Eduardo Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 2248.82",
+  "evidencia": "R$ 2248.82"
+ },
+ "data_fato": {
+  "valor": "28/10/2026",
+  "evidencia": "28/10/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "Entrei num site que parecia ser da minha conta de consumo para emitir a segunda via."
+ },
+ "roteiro_tipo": {
+  "valor": "falso_boleto",
+  "evidencia": "Entrei num site que parecia ser da minha conta de consumo para emitir a segunda via."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima acessou site falso de conta de consumo e fez Pix para emitir segunda via orientada por falsa atendente.",
+  "evidencia": "Entrei num site que parecia ser da minha conta de consumo para emitir a segunda via. Fui atendida por uma atendente chamada Larissa que me orientou no pagamento. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Larissa",
+   "evidencia": "Larissa"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

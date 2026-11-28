@@ -1,0 +1,70 @@
+{
+ "relato_id": "R-292",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "850a4771-9e68-1132-0c2d-b9c2e57c30e0",
+   "evidencia": "850a4771-9e68-1132-0c2d-b9c2e57c30e0"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "THIAGO EDUARDO SANTOS",
+  "evidencia": "THIAGO EDUARDO SANTOS"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4017.41",
+  "evidencia": "R$ 4017.41"
+ },
+ "data_fato": {
+  "valor": "25/11/2026",
+  "evidencia": "25/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu celular tocou e era uma suposta central de segurança da Caixa"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposta central de segurança da Caixa"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima recebeu ligação de falsa central de segurança, acessou um link e fez transferência Pix.",
+  "evidencia": "era uma suposta central de segurança da Caixa. A pessoa me avisou que eu tinha uma \"conta bloqueada em 30 minutos\""
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/534896",
+   "evidencia": "2026/534896"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": {
+   "valor": "conta bloqueada em 30 minutos",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ },
+ "revisar": false
+}

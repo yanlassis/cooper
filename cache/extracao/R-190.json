@@ -1,0 +1,58 @@
+{
+ "relato_id": "R-190",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "34 90617 3625",
+   "evidencia": "34 90617 3625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "(62) 9 0671-8476",
+   "evidencia": "(62) 9 0671-8476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda A. Rocha",
+  "evidencia": "Eduarda A. Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 576.52",
+  "evidencia": "R$ 576.52"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "alguém se passando por um familiar precisando de ajuda urgente com dinheiro"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima sofreu golpe do falso familiar no WhatsApp alegando necessidade de dinheiro.",
+  "evidencia": "recebi uma mensagem no WhatsApp... de alguém se passando por um familiar precisando de ajuda urgente com dinheiro. Acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "ajuda urgente com dinheiro"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

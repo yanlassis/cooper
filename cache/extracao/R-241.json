@@ -1,0 +1,60 @@
+{
+ "relato_id": "R-241",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Aparecida Santos",
+  "evidencia": "José Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4482.36",
+  "evidencia": "R$ 4482.36"
+ },
+ "data_fato": {
+  "valor": "27/10/2026",
+  "evidencia": "27/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação desesperadora"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "fingindo ser do meu banco Inter, dizendo que minha conta estava sendo invadida por terceiros"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central bancária informando invasão da conta e realizou Pix após acessar link malicioso.",
+  "evidencia": "recebi uma ligação desesperadora de alguém fingindo ser do meu banco Inter, dizendo que minha conta estava sendo invadida por terceiros. Eles me passaram um procedimento de segurança urgente e mandaram acessar o link token-seguranca.net/validar para regularizar a situação. No pavor de perder minhas economias, acabei fazendo um Pix no valor de R$ 4482.36 para a conta do Bradesco"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "procedimento de segurança urgente"
+  },
+  {
+   "valor": "urgência",
+   "evidencia": "No pavor de perder minhas economias"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

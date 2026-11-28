@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-086",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro C. Barbosa",
+  "evidencia": "Pedro C. Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 3981.23",
+  "evidencia": "R$ 3981.23"
+ },
+ "data_fato": {
+  "valor": "18/11/2026",
+  "evidencia": "18/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "dizendo que meu Itaú havia sido invadido"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista simulou invasão de conta bancária por ligação telefônica.",
+  "evidencia": "Recebi uma ligação no visor do meu celular com o número 85940430782 dizendo que meu Itaú havia sido invadido. Me deram o telefone de contato +55 21 91986-2635 e abriram o protocolo 2026/616533."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/616533",
+   "evidencia": "2026/616533"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

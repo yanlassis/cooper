@@ -1,0 +1,57 @@
+{
+ "relato_id": "R-149",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "pedro.barbosa29@outlook.com",
+   "evidencia": "pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro C. Barbosa",
+  "evidencia": "Pedro C. Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 2727.55",
+  "evidencia": "R$ 2727.55"
+ },
+ "data_fato": {
+  "valor": "2026-11-20",
+  "evidencia": "2026-11-20"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "ligação de uma suposta central de segurança"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "ligação de uma suposta central de segurança do PagBank"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança, acessou link malicioso e fez Pix.",
+  "evidencia": "recebi uma ligação de uma suposta central de segurança do PagBank. A atendente Patrícia disse que minha conta foi invadida e mandou acessar o link https://token-seguranca.net/validar. Também me deram o telefone de contato +55 21 91986-2635. Fiz um Pix de R$ 2727.55"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia",
+   "evidencia": "Patrícia"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "https://token-seguranca.net/validar",
+   "evidencia": "https://token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "+55 21 91986-2635",
+   "evidencia": "+55 21 91986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

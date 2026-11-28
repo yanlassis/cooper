@@ -1,0 +1,48 @@
+{
+ "relato_id": "R-025",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "tatiane.lopes32@bol.com.br",
+   "evidencia": "tatiane.lopes32@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Tatiane Carlos Lopes",
+  "evidencia": "Tatiane Carlos Lopes"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 5807.16",
+  "evidencia": "R$ 5807.16"
+ },
+ "data_fato": {
+  "valor": "2026-10-07",
+  "evidencia": "2026-10-07"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "site"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_aluguel",
+  "evidencia": "golpe de aluguel de temporada"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima pagou sinal de aluguel de temporada em site falso.",
+  "evidencia": "golpe de aluguel de temporada... Achei um anúncio em um site e paguei um sinal via Pix... Chegando no local vi que era falso."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

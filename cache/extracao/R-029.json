@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-029",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "84 94451 3212",
+   "evidencia": "84 94451 3212"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "DIEGO EDUARDO GOMES",
+  "evidencia": "DIEGO EDUARDO GOMES"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "1768.05 reais",
+  "evidencia": "1768.05 reais"
+ },
+ "data_fato": {
+  "valor": "2026-11-29",
+  "evidencia": "2026-11-29"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "whatsapp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que o celular caiu na água. Acreditando ser meu filho"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista mandou mensagem no WhatsApp fingindo ser o filho da vítima.",
+  "evidencia": "mandaram mensagem no meu whatsapp dizendo que o celular caiu na água. Acreditando ser meu filho, fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "o celular caiu na água",
+   "evidencia": "o celular caiu na água"
+  }
+ },
+ "revisar": false
+}

@@ -1,0 +1,61 @@
+{
+ "relato_id": "R-224",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "34906173625",
+   "evidencia": "34906173625"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62906718476",
+   "evidencia": "62906718476"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "Eduarda Augusto Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1636.03",
+  "evidencia": "R$ 1636.03"
+ },
+ "data_fato": {
+  "valor": "09/11/2026",
+  "evidencia": "09/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "recebi uma mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser meu filho, pedindo dinheiro emprestado com urgência"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser o filho da vítima no WhatsApp pedindo dinheiro emprestado com urgência.",
+  "evidencia": "recebi uma mensagem no WhatsApp de um número novo, o 62906718476, de uma pessoa fingindo ser meu filho, pedindo dinheiro emprestado com urgência pois estava com problemas no aplicativo do banco dele"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "com urgência"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "62906718476",
+   "evidencia": "62906718476"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,45 @@
+{
+ "relato_id": "R-036",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "AchadinhosBF Comércio Ltda",
+  "evidencia": "AchadinhosBF Comércio Ltda"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "Itaú"
+ },
+ "valor_total": {
+  "valor": "664.14",
+  "evidencia": "664.14 reais"
+ },
+ "data_fato": {
+  "valor": "2026-11-28",
+  "evidencia": "2026-11-28"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "tava mexendo no instagram quando achei uma página de promoções de Black Friday. Falei com uma atendente chamada Bruna e comprei umas coisas... o produto nunca chegou"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou produtos em página falsa de promoções no Instagram e não recebeu.",
+  "evidencia": "tava mexendo no instagram quando achei uma página de promoções de Black Friday. Falei com uma atendente chamada Bruna e comprei umas coisas... o produto nunca chegou"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-230",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 81 92076-9445",
+   "evidencia": "+55 81 92076-9445"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana d. Ribeiro",
+  "evidencia": "Ana d. Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4856.65",
+  "evidencia": "R$ 4856.65"
+ },
+ "data_fato": {
+  "valor": "21/10/2026",
+  "evidencia": "21/10/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "uma loja no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "anúncio de promoção de Black Friday em uma loja no Instagram"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima viu anúncio falso de Black Friday no Instagram, negociou por telefone e pagou por um produto que não recebeu.",
+  "evidencia": "vi um anúncio de promoção de Black Friday em uma loja no Instagram e achei confiável. Conversei pelo telefone de contato +55 92 91584-2217 e realizei o pagamento de um produto que nunca chegou"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 92 91584-2217",
+   "evidencia": "+55 92 91584-2217"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

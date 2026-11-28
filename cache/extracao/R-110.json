@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-110",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José A. Santos",
+  "evidencia": "José A. Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 1195.27",
+  "evidencia": "R$ 1195.27"
+ },
+ "data_fato": {
+  "valor": "24/10/2026",
+  "evidencia": "24/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "suposta central do Santander dizendo que havia um acesso indevido na minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas fingiram ser do Santander informando acesso indevido e ameaçando bloqueio de conta para induzir a transferência.",
+  "evidencia": "Recebi uma ligação da suposta central do Santander dizendo que havia um acesso indevido na minha conta e que eu teria a conta bloqueada em 30 minutos se não seguisse os passos do link www.token-seguranca.net."
+ },
+ "sinais": [
+  {
+   "valor": "urgência e ameaça",
+   "evidencia": "conta bloqueada em 30 minutos"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/071191",
+   "evidencia": "2026/071191"
+  },
+  "link_perfil": {
+   "valor": "www.token-seguranca.net",
+   "evidencia": "www.token-seguranca.net"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

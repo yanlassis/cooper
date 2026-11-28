@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-280",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "VANESSA APARECIDA COSTA",
+  "evidencia": "VANESSA APARECIDA COSTA"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "banco Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4142.02",
+  "evidencia": "R$ 4142.02"
+ },
+ "data_fato": {
+  "valor": "2026-11-04",
+  "evidencia": "2026-11-04"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação suspeita"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "invasão na minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpistas ligaram informando invasão de conta e induziram a vítima a realizar Pix.",
+  "evidencia": "recebi uma ligação suspeita sobre invasão na minha conta. O golpista passou o telefone de contato 21 91986 2635. Nervosa, fiz um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "nervosismo",
+   "evidencia": "Nervosa"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

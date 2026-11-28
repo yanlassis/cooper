@@ -1,0 +1,58 @@
+{
+ "relato_id": "R-205",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "carlos.rocha56@outlook.com",
+   "evidencia": "carlos.rocha56@outlook.com"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "34910029060",
+   "evidencia": "34910029060"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Carlos Henrique Rocha",
+  "evidencia": "Carlos Henrique Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 3974.24",
+  "evidencia": "R$ 3974.24"
+ },
+ "data_fato": {
+  "valor": "26 de outubro de 2026",
+  "evidencia": "26 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "me chamou no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "meu filho me chamou no WhatsApp... pedindo ajuda financeira urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista se passando pelo filho e realizou Pix para conta de terceiros.",
+  "evidencia": "meu filho me chamou no WhatsApp pelo número 34910029060 pedindo ajuda financeira urgente... fiz um Pix de R$ 3974.24"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "ajuda financeira urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

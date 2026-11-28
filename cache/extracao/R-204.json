@@ -1,0 +1,50 @@
+{
+ "relato_id": "R-204",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Ana Aparecida Ferreira",
+  "evidencia": "Ana Aparecida Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 2347.06",
+  "evidencia": "R$ 2347.06"
+ },
+ "data_fato": {
+  "valor": "12/11/2026",
+  "evidencia": "12/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "meu telefone tocou"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta do PicPay estava em perigo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central afirmando que a conta estava em perigo e realizou transferência Pix.",
+  "evidencia": "meu telefone tocou... Atendi e me disseram que minha conta do PicPay estava em perigo... acabei fazendo um Pix de R$ 2347.06"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(11) 9 0533-0697",
+   "evidencia": "(11) 9 0533-0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

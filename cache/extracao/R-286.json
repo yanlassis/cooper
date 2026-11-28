@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-286",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "1745.82",
+  "evidencia": "1745.82"
+ },
+ "data_fato": {
+  "valor": "15 de outubro de 2026",
+  "evidencia": "15 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Mandaram mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser meu filho com número novo"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista se passou pelo filho da vítima no WhatsApp usando número novo e pediu dinheiro com urgência.",
+  "evidencia": "Mandaram mensagem no WhatsApp fingindo ser meu filho com número novo. Pediam urgência. Acabei transferindo 1745.82"
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "Pediam urgência"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

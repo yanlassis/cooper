@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-049",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "95acb359-9ca1-fb7f-2563-6f1b38aab99e",
+   "evidencia": "95acb359-9ca1-fb7f-2563-6f1b38aab99e"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Gabriel Carlos Rocha",
+  "evidencia": "Gabriel Carlos Rocha"
+ },
+ "banco_destino": {
+  "valor": "Banco do Brasil",
+  "evidencia": "Banco do Brasil"
+ },
+ "valor_total": {
+  "valor": "R$ 1522.07",
+  "evidencia": "R$ 1522.07"
+ },
+ "data_fato": {
+  "valor": "31/10/2026",
+  "evidencia": "31/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "golpe comigo pelo WhatsApp. Uma pessoa me mandou mensagem"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que o celular caiu na água e por isso estava com número novo, pedindo uma ajuda financeira urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima sofreu golpe do WhatsApp com golpista se passando por parente com número novo e fez Pix.",
+  "evidencia": "Uma pessoa me mandou mensagem dizendo que o celular caiu na água e por isso estava com número novo, pedindo uma ajuda financeira urgente. Sou cliente do banco Inter e, sem desconfiar na hora, fiz um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgencia",
+   "evidencia": "pedindo uma ajuda financeira urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "celular caiu na água",
+   "evidencia": "celular caiu na água"
+  }
+ },
+ "revisar": false
+}

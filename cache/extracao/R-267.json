@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-267",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "47105486586",
+   "evidencia": "chave 47105486586"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Ribeiro",
+  "evidencia": "Juliana Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "banco Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4.731,69",
+  "evidencia": "R$ 4.731,69"
+ },
+ "data_fato": {
+  "valor": "16/10/2026",
+  "evidencia": "16/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebeu uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "atendente Ricardo de Menezes, do banco Itaú. Passou o protocolo SEG-737045 dizendo que minha segurança estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central do Banco Itaú sobre risco de segurança e fez Pix.",
+  "evidencia": "atendente Ricardo de Menezes, do banco Itaú. Passou o protocolo SEG-737045 dizendo que minha segurança estava em risco."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo de Menezes",
+   "evidencia": "atendente Ricardo de Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-737045",
+   "evidencia": "SEG-737045"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

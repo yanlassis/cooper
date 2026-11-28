@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-220",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Aparecida Costa",
+  "evidencia": "Vanessa Aparecida Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 4611.76",
+  "evidencia": "R$ 4611.76"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "instruções de uma falsa central de atendimento"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "falsa central de atendimento do Banco do Brasil... desbloquear minha conta"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima ligou para número instruído por falsa central e realizou transferência Pix para desbloqueio.",
+  "evidencia": "Liguei para o número... após receber instruções de uma falsa central... acabei fazendo uma transferência Pix"
+ },
+ "sinais": [
+  {
+   "valor": "confusão",
+   "evidencia": "Na confusão"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/319286",
+   "evidencia": "2026/319286"
+  },
+  "link_perfil": {
+   "valor": "token-seguranca.net/validar",
+   "evidencia": "token-seguranca.net/validar"
+  },
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

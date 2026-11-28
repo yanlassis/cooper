@@ -1,0 +1,62 @@
+{
+ "relato_id": "R-175",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Ana.ferreira53@yahoo.com.br",
+   "evidencia": "Ana.ferreira53@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "98953281299",
+   "evidencia": "98953281299"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Ana Aparecida Ferreira",
+  "evidencia": "Ana Aparecida Ferreira"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "PagBank"
+ },
+ "valor_total": {
+  "valor": "R$ 981,55",
+  "evidencia": "R$ 981,55"
+ },
+ "data_fato": {
+  "valor": "15/11/2026",
+  "evidencia": "15/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "conta do C6 Bank tava com acesso indevido"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central informando acesso indevido, seguiu instruções de atendente e realizou Pix para chave de e-mail.",
+  "evidencia": "Recebi uma ligação do número 98953281299 dizendo que minha conta do C6 Bank tava com acesso indevido. O atendente Ricardo Menezes me deu o protocolo SEG-455224 e pediu para eu ligar no 11 90533 0697 para resolver. Fiz um Pix de R$ 981,55 para a chave Ana.ferreira53@yahoo.com.br, titular Ana Aparecida Ferreira, no banco PagBank."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Menezes",
+   "evidencia": "Ricardo Menezes"
+  },
+  "protocolo": {
+   "valor": "SEG-455224",
+   "evidencia": "SEG-455224"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "11 90533 0697",
+   "evidencia": "11 90533 0697"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

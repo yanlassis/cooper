@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-221",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Pedro.barbosa29@outlook.com",
+   "evidencia": "Pedro.barbosa29@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Pedro Cristina Barbosa",
+  "evidencia": "Pedro Cristina Barbosa"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 4724.59",
+  "evidencia": "R$ 4724.59"
+ },
+ "data_fato": {
+  "valor": "10/11/2026",
+  "evidencia": "10/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "minha conta estava sofrendo uma invasão grave"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central de segurança do PagBank alegando invasão na conta e foi induzida a fazer Pix.",
+  "evidencia": "trabalhava na segurança do PagBank e que minha conta estava sofrendo uma invasão grave. Fiquei muito apavorado com a situação. Ela me instruiu a fazer uma transferência via Pix para regularizar a situação"
+ },
+ "sinais": [
+  {
+   "valor": "apavorado com a situação",
+   "evidencia": "Fiquei muito apavorado com a situação."
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Patrícia Albuquerque",
+   "evidencia": "Dra. Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-155",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Camila.alves66@outlook.com",
+   "evidencia": "Camila.alves66@outlook.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Camila Aparecida Alves",
+  "evidencia": "Camila Aparecida Alves"
+ },
+ "banco_destino": {
+  "valor": "Itaú",
+  "evidencia": "banco Itaú"
+ },
+ "valor_total": {
+  "valor": "R$ 1170.18",
+  "evidencia": "R$ 1170.18"
+ },
+ "data_fato": {
+  "valor": "20 de novembro de 2026",
+  "evidencia": "20 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "anúncio no Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "anúncio no Instagram de uma loja com a promessa de frete grátis até meia-noite"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima realizou compra em loja falsa no Instagram após ver anúncio de frete grátis, transferindo Pix para suposta atendente.",
+  "evidencia": "vi um anúncio no Instagram de uma loja com a promessa de frete grátis até meia-noite em Fortaleza/CE. Fui atendida por uma moça chamada Bruna que me garantiu a entrega rápida. Comprei os produtos e paguei o valor de R$ 1170.18 via Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "uma moça chamada Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

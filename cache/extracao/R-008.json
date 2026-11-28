@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-008",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "+55 92 93336-7513",
+   "evidencia": "+55 92 93336-7513"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Aline Henrique Carvalho",
+  "evidencia": "Aline Henrique Carvalho"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 310.83",
+  "evidencia": "R$ 310.83"
+ },
+ "data_fato": {
+  "valor": "04/11/2026",
+  "evidencia": "04/11/2026"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "página do Instagram"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei numa página do Instagram... Nada foi entregue."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima comprou em página falsa do Instagram após falar com atendente e não recebeu.",
+  "evidencia": "Comprei numa página do Instagram instagram.com/achadinhos.blackfriday após falar com a atendente Bruna. O valor foi R$ 310.83... Nada foi entregue."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Bruna",
+   "evidencia": "Bruna"
+  },
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "instagram.com/achadinhos.blackfriday",
+   "evidencia": "instagram.com/achadinhos.blackfriday"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

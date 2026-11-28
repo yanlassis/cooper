@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-156",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.santos36@yahoo.com.br",
+   "evidencia": "Rodrigo.santos36@yahoo.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "16969255277",
+   "evidencia": "número 16969255277"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "RODRIGO DE JESUS SANTOS",
+  "evidencia": "RODRIGO DE JESUS SANTOS"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 4801.55",
+  "evidencia": "R$ 4801.55"
+ },
+ "data_fato": {
+  "valor": "21 de novembro de 2026",
+  "evidencia": "21 de novembro de 2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "de alguém que se passando por parente pediu dinheiro urgente"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de falso parente pedindo dinheiro, sendo auxiliada por um suposto atendente a fazer transferência Pix.",
+  "evidencia": "recebi uma mensagem no WhatsApp pelo número 16969255277 de alguém que se passando por parente pediu dinheiro urgente. Um atendente que se chamou de Ricardo Souza me orientou nos procedimentos. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo Souza",
+   "evidencia": "Ricardo Souza"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

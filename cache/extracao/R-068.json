@@ -1,0 +1,54 @@
+{
+ "relato_id": "R-068",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "jose.santos91@hotmail.com",
+   "evidencia": "jose.santos91@hotmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "José Aparecida Santos",
+  "evidencia": "José Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 4468,48",
+  "evidencia": "R$ 4468,48"
+ },
+ "data_fato": {
+  "valor": "21/10/2026",
+  "evidencia": "21/10/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "O falso atendente mandou ligar"
+ },
+ "roteiro_resumo": {
+  "valor": "Falso atendente de banco aplicou golpe solicitando transferência Pix.",
+  "evidencia": "recebi ligação na minha conta do Banco Pan. O falso atendente mandou ligar no 21 91986 2635, gerando o protocolo 2026/567961. Fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "2026/567961",
+   "evidencia": "2026/567961"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "21 91986 2635",
+   "evidencia": "21 91986 2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

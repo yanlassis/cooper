@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-130",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745",
+   "evidencia": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Larissa Aparecida Santos",
+  "evidencia": "Larissa Aparecida Santos"
+ },
+ "banco_destino": {
+  "valor": "C6 Bank",
+  "evidencia": "C6 Bank"
+ },
+ "valor_total": {
+  "valor": "R$ 2693.36",
+  "evidencia": "R$ 2693.36"
+ },
+ "data_fato": {
+  "valor": "2026-10-21",
+  "evidencia": "2026-10-21"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação de uma suposta central de segurança"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "recebi uma ligação de uma suposta central de segurança me informando sobre uma fraude"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de suposta central de segurança sobre fraude e realizou Pix.",
+  "evidencia": "recebi uma ligação de uma suposta central de segurança me informando sobre uma fraude e gerando o protocolo SEG-036329. Acabei realizando um Pix de R$ 2693.36 do Santander para o C6 Bank."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": {
+   "valor": "SEG-036329",
+   "evidencia": "SEG-036329"
+  },
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

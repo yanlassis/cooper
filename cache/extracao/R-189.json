@@ -1,0 +1,53 @@
+{
+ "relato_id": "R-189",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "Rodrigo.martins46@bol.com.br",
+   "evidencia": "Rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62929923374",
+   "evidencia": "62929923374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rodrigo Cristina Martins",
+  "evidencia": "Rodrigo Cristina Martins"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 627.43",
+  "evidencia": "R$ 627.43"
+ },
+ "data_fato": {
+  "valor": "15/10/2026",
+  "evidencia": "15/10/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "me chamou no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "Uma pessoa me chamou no WhatsApp... fingindo ser meu filho com número novo"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima sofreu golpe do falso filho no WhatsApp e realizou Pix.",
+  "evidencia": "Uma pessoa me chamou no WhatsApp... fingindo ser meu filho com número novo... fiz um Pix"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

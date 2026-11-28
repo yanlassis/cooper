@@ -1,0 +1,56 @@
+{
+ "relato_id": "R-275",
+ "chaves_pix": [
+  {
+   "tipo": "telefone",
+   "valor": "84944513212",
+   "evidencia": "84944513212"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Diego Eduardo Gomes",
+  "evidencia": "Diego Eduardo Gomes"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "banco Santander"
+ },
+ "valor_total": {
+  "valor": "R$ 1986.39",
+  "evidencia": "R$ 1986.39"
+ },
+ "data_fato": {
+  "valor": "2026-11-30",
+  "evidencia": "2026-11-30"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mandaram mensagem"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo o celular caiu na água e pedindo dinheiro"
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista fingiu ser parente por mensagem e solicitou Pix urgente.",
+  "evidencia": "mandaram mensagem dizendo o celular caiu na água e pedindo dinheiro urgentemente. Acreditando que era parente, fiz um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "pedindo dinheiro urgentemente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "o celular caiu na água",
+   "evidencia": "o celular caiu na água"
+  }
+ },
+ "revisar": false
+}

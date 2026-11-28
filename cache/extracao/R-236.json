@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-236",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "345afcf2-ad45-5be4-5e9e-ac5ce36f65d9",
+   "evidencia": "chave 345afcf2-ad45-5be4-5e9e-ac5ce36f65d9"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "48 94986 9255",
+   "evidencia": "número 48 94986 9255"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Francisco Henrique Vieira",
+  "evidencia": "Francisco Henrique Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 2944.48",
+  "evidencia": "R$ 2944.48"
+ },
+ "data_fato": {
+  "valor": "07/11/2026",
+  "evidencia": "07/11/2026"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "mensagem no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "fingindo ser meu filho com número novo. Dizia estar com uma emergência grave"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima caiu no golpe do falso filho no WhatsApp, orientado por golpista, e realizou Pix para conta de terceiro.",
+  "evidencia": "mensagem no WhatsApp... fingindo ser meu filho com número novo... Acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "Urgência/Emergência",
+   "evidencia": "emergência grave"
+  },
+  {
+   "valor": "Idoso",
+   "evidencia": "Tenho 71 anos e estou desesperado"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Um tal de Ricardo"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

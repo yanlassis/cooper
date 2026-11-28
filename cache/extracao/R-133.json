@@ -1,0 +1,64 @@
+{
+ "relato_id": "R-133",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "rodrigo.martins46@bol.com.br",
+   "evidencia": "rodrigo.martins46@bol.com.br"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "+55 62 92992-3374",
+   "evidencia": "+55 62 92992-3374"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "RODRIGO CRISTINA MARTINS",
+  "evidencia": "RODRIGO CRISTINA MARTINS"
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "Banco Pan"
+ },
+ "valor_total": {
+  "valor": "R$ 1679.18",
+  "evidencia": "R$ 1679.18"
+ },
+ "data_fato": {
+  "valor": "2026-10-05",
+  "evidencia": "2026-10-05"
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "Um número que eu achei que era do meu filho me mandou mensagem pelo WhatsApp... dizendo aquela famosa frase: deixei o celular cair na água."
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu mensagem no WhatsApp de golpista fingindo ser o filho, com desculpa de que o celular caiu na água, e fez um Pix.",
+  "evidencia": "Um número que eu achei que era do meu filho me mandou mensagem pelo WhatsApp, pelo número +55 62 92992-3374, dizendo aquela famosa frase: deixei o celular cair na água. Como ele tava sem WhatsApp, pediu ajuda urgente. Eu, toda preocupada, acabei fazendo um Pix de R$ 1679.18"
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "pediu ajuda urgente"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "Sandro"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": {
+   "valor": "deixei o celular cair na água",
+   "evidencia": "deixei o celular cair na água"
+  }
+ },
+ "revisar": false
+}

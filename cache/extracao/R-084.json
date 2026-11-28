@@ -1,0 +1,36 @@
+{
+ "relato_id": "R-084",
+ "chaves_pix": null,
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Maria Cristina Almeida",
+  "evidencia": "Maria Cristina Almeida"
+ },
+ "banco_destino": {
+  "valor": "Santander",
+  "evidencia": "santander"
+ },
+ "valor_total": {
+  "valor": "R$ 2881.66",
+  "evidencia": "R$ 2881.66"
+ },
+ "data_fato": {
+  "valor": "24/11/2026",
+  "evidencia": "24/11/2026"
+ },
+ "canal": {
+  "valor": "site",
+  "evidencia": "site"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "site que prometia investimentos com retornos absurdos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima acessou site de investimentos falsos e fez transferência Pix.",
+  "evidencia": "acabei caindo em um site que prometia investimentos com retornos absurdos. Como sou idosa, confiei e fiz uma transferência Pix de R$ 2881.66"
+ },
+ "sinais": null,
+ "assinatura": null,
+ "revisar": false
+}

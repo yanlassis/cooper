@@ -1,0 +1,65 @@
+{
+ "relato_id": "R-242",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "471.054.865-86",
+   "evidencia": "471.054.865-86"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Juliana Henrique Ribeiro",
+  "evidencia": "Juliana Henrique Ribeiro"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "banco Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 4590.9",
+  "evidencia": "R$ 4590.9"
+ },
+ "data_fato": {
+  "valor": "12 de outubro de 2026",
+  "evidencia": "12 de outubro de 2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma chamada muito estranha no meu celular"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "Um homem que se identificou como Ricardo me ligou dizendo que minha conta do Sicredi tinha acessos suspeitos"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falso atendente bancário alertando sobre acessos suspeitos e fez transferência de teste sob pressão de bloqueio.",
+  "evidencia": "Um homem que se identificou como Ricardo me ligou dizendo que minha conta do Sicredi tinha acessos suspeitos. Ele abriu o protocolo SEG-701581 e me deu o telefone_contato +55 11 90533-0697, repetindo várias vezes a frase tipica de que em 30 minutos a conta seria bloqueada se eu não fizesse a transferência de teste."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "Muito nervosa com a pressão que ele fez"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Ricardo",
+   "evidencia": "Ricardo"
+  },
+  "protocolo": {
+   "valor": "SEG-701581",
+   "evidencia": "SEG-701581"
+  },
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": {
+   "valor": "em 30 minutos a conta seria bloqueada se eu não fizesse a transferência de teste",
+   "evidencia": "em 30 minutos a conta seria bloqueada se eu não fizesse a transferência de teste"
+  }
+ },
+ "revisar": false
+}

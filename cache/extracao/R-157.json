@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-157",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "vanessa.costa19@gmail.com",
+   "evidencia": "vanessa.costa19@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Vanessa Costa",
+  "evidencia": "Vanessa Costa"
+ },
+ "banco_destino": {
+  "valor": "Sicredi",
+  "evidencia": "banco Sicredi"
+ },
+ "valor_total": {
+  "valor": "R$ 1557.84",
+  "evidencia": "R$ 1557.84"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "Recebi ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "falsa central do PicPay. A mulher que se apresentou como doutora Patrícia Albuquerque disse que minha conta estava em risco"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima recebeu ligação de falsa central informando risco na conta e realizou transferência via Pix após orientação.",
+  "evidencia": "Recebi ligação da falsa central do PicPay. A mulher que se apresentou como doutora Patrícia Albuquerque disse que minha conta estava em risco. Me passou o contato (21) 9 1986-2635. Com medo de perder minhas economias, acabei fazendo um Pix"
+ },
+ "sinais": [
+  {
+   "valor": "medo",
+   "evidencia": "Com medo de perder minhas economias"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "doutora Patrícia Albuquerque",
+   "evidencia": "doutora Patrícia Albuquerque"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "(21) 9 1986-2635",
+   "evidencia": "contato (21) 9 1986-2635"
+  },
+  "frase_tipica": null
+ },
+ "revisar": false
+}

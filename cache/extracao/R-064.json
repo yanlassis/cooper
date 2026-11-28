@@ -1,0 +1,59 @@
+{
+ "relato_id": "R-064",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "9648C09A-909A-87F9-F0DD-7AB034D78238",
+   "evidencia": "9648C09A-909A-87F9-F0DD-7AB034D78238"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Marcos Carlos Vieira",
+  "evidencia": "Marcos Carlos Vieira"
+ },
+ "banco_destino": {
+  "valor": "Bradesco",
+  "evidencia": "Bradesco"
+ },
+ "valor_total": {
+  "valor": "R$ 3423,99",
+  "evidencia": "R$ 3423,99"
+ },
+ "data_fato": {
+  "valor": "01/11/2026",
+  "evidencia": "01/11/2026"
+ },
+ "canal": {
+  "valor": "ligacao",
+  "evidencia": "recebi uma ligação"
+ },
+ "roteiro_tipo": {
+  "valor": "falsa_central",
+  "evidencia": "alguém dizendo que era da segurança do meu banco Neon."
+ },
+ "roteiro_resumo": {
+  "valor": "Falsa central de segurança informou que a conta seria bloqueada, induzindo a vítima a fazer Pix.",
+  "evidencia": "alguém dizendo que era da segurança do meu banco Neon. O golpista usou o telefone_contato +55 11 90533-0697 e falou aquela frase_tipica em 30 minutos a conta seria bloqueada."
+ },
+ "sinais": [
+  {
+   "valor": "urgência de 30 minutos",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": {
+   "valor": "+55 11 90533-0697",
+   "evidencia": "+55 11 90533-0697"
+  },
+  "frase_tipica": {
+   "valor": "em 30 minutos a conta seria bloqueada",
+   "evidencia": "em 30 minutos a conta seria bloqueada"
+  }
+ },
+ "revisar": false
+}

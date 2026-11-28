@@ -1,0 +1,51 @@
+{
+ "relato_id": "R-198",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "34906173625",
+   "evidencia": "chave 34906173625"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Eduarda Augusto Rocha",
+  "evidencia": "em nome de Eduarda Augusto Rocha."
+ },
+ "banco_destino": {
+  "valor": "Banco Pan",
+  "evidencia": "para o Banco Pan,"
+ },
+ "valor_total": {
+  "valor": "R$ 488.67",
+  "evidencia": "Pix de R$ 488.67"
+ },
+ "data_fato": {
+  "valor": "12/11/2026",
+  "evidencia": "12/11/2026."
+ },
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "Um contato me chamou no WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "falso_parente",
+  "evidencia": "dizendo que meu celular caiu na água e por isso estava usando número novo."
+ },
+ "roteiro_resumo": {
+  "valor": "Golpista entrou em contato pelo WhatsApp afirmando ser conhecido com celular danificado e pediu transferência.",
+  "evidencia": "Um contato me chamou no WhatsApp dizendo que meu celular caiu na água e por isso estava usando número novo."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Sandro",
+   "evidencia": "um tal de Sandro."
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}
