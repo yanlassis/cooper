@@ -1,0 +1,11 @@
+{
+ "params": {
+  "limiar": 1.0,
+  "frase_similaridade": 80,
+  "min_suporte": 1
+ },
+ "fonte": "oraculo",
+ "conjunto": "treino",
+ "f1_treino": 0.873,
+ "calibrado_em": "2026-11-28T09:41:10"
+}

@@ -1,0 +1,76 @@
+import json
+from collections import Counter
+from pathlib import Path
+
+from backend.app import normalizar as nz
+from backend.app.contrato import Assinatura, Campo, ChavePix, Extracao
+from backend.app.ligar import agrupar, ligar_relato_novo
+from backend.app.metricas import avaliar
+
+RAIZ = Path(__file__).resolve().parents[2]
+
+
+def test_quatro_grafias_do_telefone_viram_uma():
+    grafias = ["11999998888", "(11) 9 9999-8888", "+55 11 99999-8888", "11 99999 8888"]
+    assert {nz.telefone(g) for g in grafias} == {"11999998888"}
+
+
+def test_cpf_cnpj_email_aleatoria():
+    assert nz.chave_pix("cpf", "123.456.789-09") == nz.chave_pix("cpf", "12345678909") == "cpf:12345678909"
+    assert nz.chave_pix("cnpj", "30.908.453/0609-21") == "cnpj:30908453060921"
+    assert nz.chave_pix("email", "Jose.Silva@Gmail.com") == "email:jose.silva@gmail.com"
+    a = "8F3A1B2C-1111-2222-3333-444455556666"
+    assert nz.chave_pix("aleatoria", a) == nz.chave_pix(None, a.lower())
+
+
+def test_nome_link_protocolo():
+    assert nz.nome("Dra. Patrícia Albuquerque") == nz.nome("doutora Patricia Albuquerque") == "patricia albuquerque"
+    assert nz.nome("Ricardo de Menezes") == "ricardo menezes"
+    assert nz.link("@achadinhos.blackfriday") == nz.link("instagram.com/achadinhos.blackfriday")
+    assert nz.link("https://www.token-seguranca.net/validar") == nz.link("token-seguranca.net")
+    assert nz.protocolo_formato("SEG-482913") == nz.protocolo_formato("SEG-000001")
+
+
+def _e(rid, chave=None, contato=None, nome=None, proto=None):
+    return Extracao(relato_id=rid,
+                    chaves_pix=[ChavePix(tipo="email", valor=chave)] if chave else None,
+                    assinatura=Assinatura(telefone_contato=Campo(valor=contato) if contato else None,
+                                          nome_atendente=Campo(valor=nome) if nome else None,
+                                          protocolo=Campo(valor=proto) if proto else None))
+
+
+def test_infra_une_e_nome_sozinho_nao():
+    ex = [_e("R-1", "a@x.com", contato="11 98888-7777"), _e("R-2", "a@x.com"),
+          _e("R-3", "b@x.com", contato="(11) 9 8888-7777"), _e("R-4", "b@x.com"),
+          _e("R-5", "c@x.com", nome="Ricardo Menezes"), _e("R-6", "c@x.com"),
+          _e("R-7", "d@x.com", nome="Ricardo Menezes"), _e("R-8", "d@x.com")]
+    ag = agrupar(ex, "completo", {"limiar": 1.0, "frase_similaridade": 85, "min_suporte": 1})
+    assert ag.grupo_de["R-1"] == ag.grupo_de["R-3"]          # telefone de contato: une
+    assert ag.grupo_de["R-5"] != ag.grupo_de["R-7"]          # só o nome: não une
+    chave = agrupar(ex, "chave")
+    assert chave.grupo_de["R-1"] != chave.grupo_de["R-3"]
+
+
+def test_relato_novo_caso_novo_e_grupo():
+    ex = [_e("R-1", "a@x.com", contato="11988887777"), _e("R-2", "a@x.com")]
+    ag = agrupar(ex, "completo")
+    assert ligar_relato_novo(_e("N-1", contato="+55 11 98888-7777"), ag)["grupo_id"] == ag.grupo_de["R-1"]
+    assert ligar_relato_novo(_e("N-2", nome="Fulano"), ag)["grupo_id"] is None
+
+
+def test_metricas_caso_pequeno():
+    from backend.app.ligar import Agrupamento
+    ag = Agrupamento("x", {"a": "G1", "b": "G1", "c": None, "d": None}, {}, {}, [], [], {})
+    m = avaliar(ag, {"a": "A", "b": "A", "c": "A", "d": "iso:d"})
+    assert m.precisao == 1.0 and abs(m.revocacao - 1 / 3) < 0.01 and m.isolados_sozinhos == 1
+
+
+def test_gabarito_A_e_D_separadas_no_teste():
+    from dados.oraculo import carregar_gabarito, extracao
+    gab = carregar_gabarito()
+    sp = json.loads((RAIZ / "dados" / "split.json").read_text())
+    por = {f["id"]: f for f in gab["relatos"]}
+    ag = agrupar([extracao(por[r]) for r in sp["teste"]], "completo")
+    for ms in ag.grupos.values():
+        c = Counter(por[m]["quadrilha"] or "iso" for m in ms)
+        assert len(c) == 1, f"grupo misturado: {c}"
