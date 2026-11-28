@@ -64,22 +64,15 @@ export default function Painel({ abrirGrupo }) {
 
         {n && (
           <p className="pq-nota">
-            {completo ? (
-              <>
-                {falsas === 0
-                  ? 'Nenhuma vítima foi ligada à quadrilha errada.'
-                  : `${falsas} ligações precisam de revisão.`}{' '}
-                O que liga é a infraestrutura que a quadrilha repete: telefone de retorno, link e perfil.
-              </>
-            ) : (
-              'É assim que o banco cruza hoje: a quadrilha troca de conta laranja toda semana e some em casos pequenos.'
-            )}
-            {laranjas > 0 && (
-              <span className="pq-laranja" title="Chaves que receberam de várias vítimas em poucos dias. É pista, não culpa.">
-                <i aria-hidden="true" />
-                {laranjas} {laranjas === 1 ? 'chave parece' : 'chaves parecem'} conta laranja: revise antes de pedir bloqueio.
-              </span>
-            )}
+            {completo
+              ? `${falsas === 0 ? 'Nenhuma vítima na quadrilha errada.' : `${falsas} ligações para revisar.`} O que liga é a infraestrutura que se repete: telefone de retorno, link e perfil.`
+              : 'É assim que o banco cruza hoje: a quadrilha troca de conta laranja e some em casos pequenos.'}
+          </p>
+        )}
+        {laranjas > 0 && (
+          <p className="pq-laranja" title="Chaves que receberam de várias vítimas em poucos dias. É pista, não culpa.">
+            <i aria-hidden="true" />
+            {laranjas} {laranjas === 1 ? 'chave parece' : 'chaves parecem'} conta laranja
           </p>
         )}
       </header>

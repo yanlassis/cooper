@@ -1181,3 +1181,28 @@ h2 { letter-spacing: -0.03em; }
   .pq-quadro .graph { height: 480px !important; }
 }
 .legend .dash { border-top-style: dotted !important; border-top-width: 2px !important; }
+/* painel: tudo cabe em telas de notebook menores */
+.pq-nota { grid-column: 1; grid-row: 2; display: block; }
+.pq-laranja { grid-column: 2; grid-row: 2; justify-self: end; margin: 0; font-size: 13.5px; white-space: nowrap; }
+.pq-quadro .graph-hint { display: none; }
+.pq-quadro .legend::after {
+  content: 'Clique num grupo para abrir as provas e o dossiê';
+  margin-left: auto;
+  color: #5b6578;
+}
+@media (max-height: 760px) {
+  .main:has(.pq) { padding-top: 16px; padding-bottom: 12px; }
+  .pq { gap: 12px; height: calc(100vh - 28px); min-height: 480px; }
+  .pq-manchete { font-size: clamp(20px, 1.75vw, 26px); }
+  .pq-topo { row-gap: 6px; }
+  .pq-nota, .pq-laranja { font-size: 13px; }
+  .pq-quadro .legend { padding: 7px 16px; font-size: 12px; }
+}
+@media (max-width: 900px) {
+  .pq-nota, .pq-laranja { grid-column: 1; grid-row: auto; justify-self: start; }
+  .pq-quadro .legend::after { display: none; }
+}
+.pq-quadro .legend { flex-wrap: nowrap; overflow: hidden; white-space: nowrap; }
+.pq-quadro .legend::after { content: 'Clique num grupo para abrir'; }
+@media (max-width: 1180px) { .pq-quadro .legend::after { display: none; } .pq-quadro .legend { flex-wrap: wrap; } }
+@media (max-width: 1420px) { .pq-quadro .legend::after { display: none; } }
