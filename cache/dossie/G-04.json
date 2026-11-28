@@ -1,0 +1,138 @@
+{
+ "grupo_id": "G-04",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "7 vítimas e R$ 19.325,84 de prejuízo entre 01/11/2026 e 15/11/2026.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-204",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "71% das vítimas têm 60 anos ou mais.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-204",
+      "R-294"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha entra em contato por telefone fingindo ser de uma central de fraudes de bancos, alegando que a conta da vítima está em risco ou sofreu invasão.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-204",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Os golpistas utilizam frequentemente o nome de atendente Ricardo de Menezes, fornecem números de protocolo falsos e instruem a vítima a ligar para o número (11) 9 0533-0697.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-175"
+     ]
+    },
+    {
+     "texto": "Para gerar urgência e pânico, repetem que a conta será bloqueada em 30 minutos, exigindo que a vítima faça transferências via Pix para contas de terceiros.",
+     "citacoes": [
+      "R-072",
+      "R-163",
+      "R-204",
+      "R-294"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "ana.ferreira53@yahoo.com.br (chave Pix email) aparece em 3 relato(s).",
+     "citacoes": [
+      "R-072",
+      "R-175",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "9648c09a-909a-87f9-f0dd-7ab034d78238 (chave Pix aleatoria) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-102",
+      "R-163"
+     ]
+    },
+    {
+     "texto": "98953281299 (telefone) aparece em 1 relato(s).",
+     "citacoes": [
+      "R-175"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar o bloqueio cautelar das chaves Pix e contas receptoras envolvidas na fraude.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-204",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Contatar as vítimas para prestar suporte e orientar sobre os procedimentos de segurança.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-204",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Comunicar os órgãos policiais competentes sobre o esquema de fraude identificado.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-204",
+      "R-294"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:37"
+}

@@ -1,0 +1,83 @@
+{
+ "grupo_id": "G-06",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "2 vítimas e R$ 5.031,25 de prejuízo entre 01/10/2026 e 09/10/2026.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha entra em contato por telefone se passando pela segurança de instituições financeiras, como o banco Santander e o aplicativo Mercado Pago.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    },
+    {
+     "texto": "Os criminosos geram pânico nas vítimas afirmando que suas contas serão bloqueadas em trinta minutos e chegam a fornecer números de protocolo falsos para dar credibilidade à farsa.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    },
+    {
+     "texto": "Para finalizar o golpe, o grupo exige transferências via Pix para a mesma chave de e-mail lucas.soares14@outlook.com, vinculada ao titular Lucas Eduardo Soares no C6 Bank.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "lucas.soares14@outlook.com (chave Pix email) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar imediatamente o bloqueio cautelar das chaves Pix ativas ligadas aos fraudadores e acionar o Mecanismo Especial de Devolução junto ao C6 Bank.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    },
+    {
+     "texto": "Contatar as vítimas para prestar suporte, confirmar os detalhes dos boletins de ocorrência e orientar sobre os próximos passos da investigação.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    },
+    {
+     "texto": "Encaminhar o dossiê completo da fraude e os dados da conta receptora para as autoridades policiais competentes.",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:43"
+}

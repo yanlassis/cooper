@@ -1,0 +1,160 @@
+{
+ "grupo_id": "G-01",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "12 vítimas e R$ 9.262,36 de prejuízo entre 01/11/2026 e 30/11/2026.",
+     "citacoes": [
+      "R-001",
+      "R-047",
+      "R-062",
+      "R-099",
+      "R-141",
+      "R-155",
+      "R-158",
+      "R-179",
+      "R-186",
+      "R-233",
+      "R-237",
+      "R-268"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha atua através de anúncios e perfis falsos em redes sociais como o Instagram e sites de fachada utilizando nomes como @achadinhos.blackfriday e www.achadinhosbf.com.br, prometendo promoções de Black Friday e frete grátis.",
+     "citacoes": [
+      "R-001",
+      "R-047",
+      "R-062",
+      "R-099",
+      "R-141",
+      "R-155",
+      "R-158",
+      "R-179",
+      "R-186",
+      "R-233",
+      "R-237",
+      "R-268"
+     ]
+    },
+    {
+     "texto": "Durante o atendimento no chat, uma suposta atendente chamada Bruna utiliza argumentos de urgência com a frase de convencimento frete grátis até meia-noite para induzir as vítimas a realizarem pagamentos instantâneos via Pix.",
+     "citacoes": [
+      "R-047",
+      "R-099",
+      "R-141",
+      "R-155",
+      "R-158",
+      "R-186",
+      "R-233",
+      "R-237",
+      "R-268"
+     ]
+    },
+    {
+     "texto": "Após a confirmação das transferências para chaves Pix em nome de pessoas físicas e jurídicas variadas, os perfis e canais de atendimento são desativados e os produtos nunca são entregues.",
+     "citacoes": [
+      "R-001",
+      "R-047",
+      "R-062",
+      "R-099",
+      "R-141",
+      "R-155",
+      "R-158",
+      "R-179",
+      "R-186",
+      "R-233",
+      "R-237",
+      "R-268"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "30908453060921 (chave Pix cnpj) aparece em 5 relato(s).",
+     "citacoes": [
+      "R-001",
+      "R-141",
+      "R-179",
+      "R-186",
+      "R-233"
+     ]
+    },
+    {
+     "texto": "92933367513 (telefone) aparece em 3 relato(s).",
+     "citacoes": [
+      "R-047",
+      "R-158",
+      "R-268"
+     ]
+    },
+    {
+     "texto": "camila.alves66@outlook.com (chave Pix email) aparece em 3 relato(s).",
+     "citacoes": [
+      "R-099",
+      "R-155",
+      "R-158"
+     ]
+    },
+    {
+     "texto": "48972266247 (telefone) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-062",
+      "R-237"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar imediatamente o bloqueio cautelar das chaves Pix e das contas receptoras envolvidas nos relatos.",
+     "citacoes": [
+      "R-001",
+      "R-047",
+      "R-062",
+      "R-099",
+      "R-141",
+      "R-155",
+      "R-158",
+      "R-179",
+      "R-186",
+      "R-233",
+      "R-237",
+      "R-268"
+     ]
+    },
+    {
+     "texto": "Contatar as vítimas para orientar sobre o registro de contestação e formalização da ocorrência.",
+     "citacoes": [
+      "R-001",
+      "R-047",
+      "R-141",
+      "R-179"
+     ]
+    },
+    {
+     "texto": "Comunicar os casos às autoridades policiais para investigação da rede de contas utilizadas no esquema.",
+     "citacoes": [
+      "R-001",
+      "R-047",
+      "R-141",
+      "R-179"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:26"
+}

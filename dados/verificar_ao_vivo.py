@@ -26,15 +26,15 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--extrator", default="regex")
     ex = extrator(ap.parse_args().extrator)
-    gab = {f["id"]: f["quadrilha"] for f in json.loads((AQUI / "gabarito.json").read_text())["relatos"]}
+    gab = {f["id"]: f["quadrilha"] for f in json.loads((AQUI / "gabarito.json").read_text(encoding="utf-8"))["relatos"]}
     ag = servico._ag("completo")
     quad = {g: Counter(gab[m] for m in ms).most_common(1)[0][0] for g, ms in ag.grupos.items()}
     acertos = 0
-    for c in json.loads((AQUI / "ao_vivo.json").read_text()):
+    for c in json.loads((AQUI / "ao_vivo.json").read_text(encoding="utf-8")):
         r = servico.ligar_novo(ex(c["id"], c["texto"]))
         obtido = quad.get(r["grupo_id"]) if r["grupo_id"] else None
         ok = obtido == c["esperado"]
         acertos += ok
         print(f"{'OK ' if ok else 'ERRO'} {c['id']} {c['rotulo']}: {r['grupo_id'] or 'caso novo'} "
               f"(quadrilha {obtido}, esperado {c['esperado']}) [{r['confianca']}] {r['motivo']}")
-    print(f"{acertos}/{len(json.loads((AQUI / 'ao_vivo.json').read_text()))} certos")
+    print(f"{acertos}/{len(json.loads((AQUI / 'ao_vivo.json').read_text(encoding="utf-8")))} certos")

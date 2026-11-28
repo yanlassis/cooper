@@ -41,14 +41,14 @@ def _relatos() -> dict[str, Relato]:
     out = {f["id"]: relato(f, "") for f in carregar_gabarito()["relatos"]}
     arq = RAIZ / "dados" / "relatos.json"
     if arq.exists():
-        for r in json.loads(arq.read_text()):
+        for r in json.loads(arq.read_text(encoding="utf-8")):
             out[r["id"]] = Relato(**{k: v for k, v in r.items() if k in Relato.model_fields})
     return out
 
 
 @lru_cache(maxsize=1)
 def _ids() -> list[str]:
-    split = json.loads((RAIZ / "dados" / "split.json").read_text())
+    split = json.loads((RAIZ / "dados" / "split.json").read_text(encoding="utf-8"))
     return sorted(split[CONJUNTO]) if CONJUNTO in split else sorted(_relatos())
 
 
@@ -68,7 +68,7 @@ def _extracoes() -> dict[str, Extracao]:
     for r in _ids():
         p = CACHE_EXTRACAO / f"{r}.json"
         if p.exists():
-            out[r] = Extracao(**json.loads(p.read_text()))
+            out[r] = Extracao(**json.loads(p.read_text(encoding="utf-8")))
             _FONTE["cache"] += 1
         elif usar_oraculo:
             if oraculo is None:
@@ -90,7 +90,7 @@ def fonte_extracao() -> dict:
 
 def extracoes_do_cache(ids: list[str]) -> list[Extracao]:
     """Usado por metricas --fonte cache."""
-    return [Extracao(**json.loads((CACHE_EXTRACAO / f"{r}.json").read_text())) for r in ids
+    return [Extracao(**json.loads((CACHE_EXTRACAO / f"{r}.json").read_text(encoding="utf-8"))) for r in ids
             if (CACHE_EXTRACAO / f"{r}.json").exists()]
 
 
@@ -302,7 +302,7 @@ def ligar_novo(e: Extracao) -> dict:
 @lru_cache(maxsize=1)
 def metricas() -> Metricas:
     from .metricas import avaliar, rotulos_verdade
-    gab = json.loads((RAIZ / "dados" / "gabarito.json").read_text())
+    gab = json.loads((RAIZ / "dados" / "gabarito.json").read_text(encoding="utf-8"))
     verdade = rotulos_verdade(gab, _ids())
     f = fonte_extracao()
     return Metricas(conjunto=f"{CONJUNTO} ({len(_ids())} relatos; extração: {f.get('cache', 0)} LLM, {f.get('oraculo', 0)} gabarito)",

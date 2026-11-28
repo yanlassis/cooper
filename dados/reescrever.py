@@ -185,7 +185,7 @@ def chave_cache(f: dict) -> str:
 
 def ler_cache(f):
     p = CACHE / f"{chave_cache(f)}.json"
-    return json.loads(p.read_text()) if p.exists() else None
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
 def gravar_cache(f, reg):
@@ -246,7 +246,7 @@ if __name__ == "__main__":
     ap.add_argument("--limite", type=int, default=None)
     ap.add_argument("--workers", type=int, default=3)
     a = ap.parse_args()
-    gab = json.loads((RAIZ / "dados" / "gabarito.json").read_text())
+    gab = json.loads((RAIZ / "dados" / "gabarito.json").read_text(encoding="utf-8"))
     fatos = gab["relatos"][: a.limite] if a.limite else gab["relatos"]
     lotes = [fatos[i:i + LOTE] for i in range(0, len(fatos), LOTE)]
     t0 = time.time()

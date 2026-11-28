@@ -1,0 +1,169 @@
+{
+ "grupo_id": "G-03",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "9 vítimas e R$ 10.356,85 de prejuízo entre 02/10/2026 e 11/11/2026.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    },
+    {
+     "texto": "89% das vítimas têm 60 anos ou mais.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "Os criminosos entram em contato com as vítimas pelo WhatsApp fingindo ser um familiar que trocou de número, utilizando frequentemente a desculpa de que o celular caiu na água.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-214",
+      "R-260"
+     ]
+    },
+    {
+     "texto": "A quadrilha simula urgência financeira e, em alguns casos, conta com a participação de um suposto atendente chamado Sandro para intermediar e pressionar as transferências.",
+     "citacoes": [
+      "R-044",
+      "R-104",
+      "R-193",
+      "R-214"
+     ]
+    },
+    {
+     "texto": "Os valores solicitados via Pix são direcionados para contas no Banco Pan vinculadas aos titulares Rodrigo Cristina Martins e Eduarda Augusto Rocha.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "rodrigo.martins46@bol.com.br (chave Pix email) aparece em 6 relato(s).",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    },
+    {
+     "texto": "62929923374 (telefone) aparece em 5 relato(s).",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    },
+    {
+     "texto": "34906173625 (telefone) aparece em 4 relato(s).",
+     "citacoes": [
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-214"
+     ]
+    },
+    {
+     "texto": "62906718476 (telefone) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-104",
+      "R-113"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar o bloqueio cautelar das chaves Pix e das contas envolvidas na fraude.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    },
+    {
+     "texto": "Contatar as vítimas para prestar suporte e coletar mais detalhes sobre as transações e os números de telefone utilizados.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    },
+    {
+     "texto": "Comunicar os casos às autoridades policiais competentes para investigação da quadrilha.",
+     "citacoes": [
+      "R-026",
+      "R-044",
+      "R-069",
+      "R-104",
+      "R-113",
+      "R-193",
+      "R-209",
+      "R-214",
+      "R-260"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:33"
+}

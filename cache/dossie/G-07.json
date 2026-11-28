@@ -1,0 +1,90 @@
+{
+ "grupo_id": "G-07",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "2 vítimas e R$ 8.463,04 de prejuízo entre 22/10/2026 e 24/10/2026.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    },
+    {
+     "texto": "50% das vítimas têm 60 anos ou mais.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha entra em contato com as vítimas por ligação telefônica, passando-se por funcionários de instituições financeiras como o Itaú e o Bradesco para relatar fraudes ou invasões nas contas.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    },
+    {
+     "texto": "Os golpistas geram medo ao afirmar que a conta será bloqueada em breve e fornecem protocolos falsos para dar veracidade à farsa, utilizando o nome Ricardo de Menezes.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    },
+    {
+     "texto": "Para finalizar o golpe, instruem as vítimas a realizarem transferências via Pix para uma mesma chave específica em nome de Larissa Aparecida Santos no C6 Bank.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745 (chave Pix aleatoria) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar imediatamente o bloqueio cautelar das chaves Pix e contas envolvidas no esquema fraudulento.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    },
+    {
+     "texto": "Entrar em contato com as vítimas para prestar suporte e coletar mais informações detalhadas sobre a ocorrência.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    },
+    {
+     "texto": "Comunicar os fatos às autoridades policiais para que a investigação da quadrilha seja iniciada.",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:45"
+}

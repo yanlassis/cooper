@@ -1,0 +1,188 @@
+{
+ "grupo_id": "G-02",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "12 vítimas e R$ 37.384,31 de prejuízo entre 22/10/2026 e 25/11/2026.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    },
+    {
+     "texto": "50% das vítimas têm 60 anos ou mais.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha entra em contato com as vítimas por meio de ligações telefônicas fingindo pertencer a centrais de segurança de diversas instituições financeiras.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    },
+    {
+     "texto": "Os criminosos utilizam nomes falsos como Patrícia ou Dra. Patrícia Albuquerque, geram urgência alegando invasão de conta ou bloqueio iminente e fornecem protocolos falsos junto ao site token-seguranca.net ou ao telefone de contato +55 21 91986-2635.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    },
+    {
+     "texto": "Sob forte pressão psicológica, as vítimas são induzidas a realizar transferências via Pix para contas de terceiros em bancos como Bradesco, Santander e Sicredi.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "jose.santos91@hotmail.com (chave Pix email) aparece em 7 relato(s).",
+     "citacoes": [
+      "R-052",
+      "R-085",
+      "R-111",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-290"
+     ]
+    },
+    {
+     "texto": "pedro.barbosa29@outlook.com (chave Pix email) aparece em 4 relato(s).",
+     "citacoes": [
+      "R-086",
+      "R-187",
+      "R-254",
+      "R-263"
+     ]
+    },
+    {
+     "texto": "vanessa.costa19@gmail.com (chave Pix email) aparece em 1 relato(s).",
+     "citacoes": [
+      "R-051"
+     ]
+    },
+    {
+     "texto": "850a4771-9e68-1132-0c2d-b9c2e57c30e0 (chave Pix aleatoria) aparece em 1 relato(s).",
+     "citacoes": [
+      "R-195"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar o bloqueio cautelar imediato das chaves Pix e contas receptoras envolvidas nas fraudes relatadas.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    },
+    {
+     "texto": "Contatar as vítimas para prestar suporte e orientar sobre o registro formal das contestações e boletins de ocorrência.",
+     "citacoes": [
+      "R-052",
+      "R-085",
+      "R-228",
+      "R-241"
+     ]
+    },
+    {
+     "texto": "Comunicar os casos às autoridades policiais competentes para investigação da quadrilha e dos titulares das contas de destino.",
+     "citacoes": [
+      "R-051",
+      "R-052",
+      "R-085",
+      "R-086",
+      "R-111",
+      "R-187",
+      "R-195",
+      "R-228",
+      "R-241",
+      "R-254",
+      "R-263",
+      "R-290"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:30"
+}

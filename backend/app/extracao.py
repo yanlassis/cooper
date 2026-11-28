@@ -71,7 +71,7 @@ Relatos:
 
 
 # ---------- LLM ----------
-def _gemini(prompt: str) -> dict:
+def _gemini(prompt: str, esquema: dict) -> dict:
     from google import genai
     from google.genai import errors, types
     cli = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -79,7 +79,7 @@ def _gemini(prompt: str) -> dict:
     for tentativa in range(6):
         try:
             r = cli.models.generate_content(model=modelo, contents=prompt, config=types.GenerateContentConfig(
-                response_mime_type="application/json", response_json_schema=ESQUEMA, temperature=0))
+                response_mime_type="application/json", response_json_schema=esquema, temperature=0))
             return json.loads(r.text)
         except errors.APIError as e:
             msg = str(e)
@@ -93,26 +93,31 @@ def _gemini(prompt: str) -> dict:
             raise
 
 
-def _anthropic(prompt: str) -> dict:
+def _anthropic(prompt: str, esquema: dict) -> dict:
     import anthropic
     cli = anthropic.Anthropic()
     r = cli.messages.create(model="claude-haiku-5-5", max_tokens=16000,
-                            tools=[{"name": "responder", "description": "Devolve as extrações",
-                                    "input_schema": ESQUEMA}],
+                            tools=[{"name": "responder", "description": "Devolve a resposta no esquema",
+                                    "input_schema": esquema}],
                             tool_choice={"type": "tool", "name": "responder"},
                             messages=[{"role": "user", "content": prompt}])
     return next(b.input for b in r.content if b.type == "tool_use")
 
 
-def chamar_llm(prompt: str) -> dict:
+def chamar_llm_esquema(prompt: str, esquema: dict) -> dict:
+    """Gemini com resposta no esquema JSON dado; reserva Haiku se houver ANTHROPIC_API_KEY."""
     if os.environ.get("S1_LLM", "gemini") == "anthropic":
-        return _anthropic(prompt)
+        return _anthropic(prompt, esquema)
     try:
-        return _gemini(prompt)
+        return _gemini(prompt, esquema)
     except Exception:
         if os.environ.get("ANTHROPIC_API_KEY"):
-            return _anthropic(prompt)
+            return _anthropic(prompt, esquema)
         raise
+
+
+def chamar_llm(prompt: str) -> dict:
+    return chamar_llm_esquema(prompt, ESQUEMA)
 
 
 # ---------- extração ----------
