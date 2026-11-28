@@ -63,6 +63,32 @@ def _v(c):
     return c.valor if c is not None else None
 
 
+def _nome_completo(c) -> Optional[str]:
+    """O LLM às vezes põe só "Ricardo" no valor e "Ricardo Menezes" na evidência: usa o mais completo.
+
+    Só troca quando a evidência normalizada COMEÇA com o valor e tem de 2 a 4 palavras de nome
+    (evita pegar uma frase inteira como nome).
+    """
+    if c is None:
+        return None
+    v = nz.nome(c.valor)
+    ev = nz.nome(c.evidencia)
+    if v and ev and ev != v:
+        partes = ev.split()
+        i = next((k for k in range(len(partes)) if " ".join(partes[k:k + len(v.split())]) == v), None)
+        if i is not None:
+            cand = " ".join(partes[i:i + 4])
+            # para no primeiro token que não parece nome (palavra comum curta ou verbo comum)
+            corte = []
+            for p in cand.split():
+                if p in {"me", "que", "disse", "dizendo", "ligou", "do", "da", "falou", "era", "e"} or p.isdigit():
+                    break
+                corte.append(p)
+            if 2 <= len(corte) <= 4 and len(corte) > len(v.split()):
+                return " ".join(corte)
+    return v
+
+
 def pistas(e: Extracao) -> Pistas:
     p = Pistas(relato_id=e.relato_id)
     for ch in e.chaves_pix or []:
@@ -83,7 +109,7 @@ def pistas(e: Extracao) -> Pistas:
         ln = nz.link(_v(a.link_perfil))
         if ln:
             p.tracos["link_perfil"].add(ln)
-        nm = nz.nome(_v(a.nome_atendente))
+        nm = _nome_completo(a.nome_atendente)
         if nm:
             partes = nm.split()
             p.tracos["primeiro_nome"].add(partes[0])
