@@ -10,14 +10,16 @@ Números medidos no dia (`make numeros`, 20% de teste, extração com Gemini 3.5
 
 > *(frase de abertura: alguém que caiu num golpe ou que trabalha com fraude. Ex.: "Minha mãe fez um Pix de R$ 1.800 achando que falava com o banco.")*
 >
-> Em 2025 foram 2,26 milhões de estelionatos no Brasil, e mais de 97% nunca chegaram à Justiça. *(conferir a fonte antes)* Cada golpe parece pequeno e solto. **Não é.**
+> Em 2025 foram 2,26 milhões de estelionatos no Brasil, e mais de 97% não viraram nem processo penal. *(Anuário Brasileiro de Segurança Pública 2026: 63,7 mil processos para 2.261.055 boletins)* Cada golpe parece pequeno e solto. **Não é.**
+>
+> A maioria das soluções tenta parar o golpe antes. Mas esses golpes já aconteceram, e quase nenhum foi investigado. O Cooper trabalha depois: junta as vítimas que o banco vê separadas.
 
 ## 0:30–2:00 · Demo
 
 1. **Painel, modo "só chave"** (é assim que se cruza hoje):
    > Estes são 60 relatos de golpe. Cruzando pela chave Pix, como o banco faz hoje, viram **11 grupos pequenos**, e **nenhuma quadrilha aparece inteira**.
 2. **Liga "chave + traços"**: o grafo se reorganiza.
-   > Agora o Cooper lê o relato. As mesmas 60 vítimas viram **3 quadrilhas inteiras**, com **R$ 93 mil** de prejuízo agrupado. Elas trocam de laranja toda semana, mas deixam a mesma digital no relato.
+   > Agora o Cooper lê o relato. As mesmas 60 vítimas viram **3 quadrilhas inteiras**, com **R$ 93 mil** de prejuízo agrupado. Elas trocam de laranja toda semana, mas deixam a mesma digital no relato. E, nos dados de teste, nenhuma vítima foi ligada à quadrilha errada: zero ligações falsas. *(Se o `[KIT]` tiver ligação falsa, tirar esta frase.)*
 3. **Abre "Falsa central — Ricardo Menezes"**: 11 vítimas, R$ 32,8 mil.
    - Mostra a **linha do tempo**: 4 contas laranja diferentes ao longo de 7 semanas, e a mesma quadrilha.
    - Mostra o chip **"laranja provável"**: "recebeu de 3 vítimas em 4 dias. Possível laranja: revisar antes de qualquer bloqueio."
@@ -28,7 +30,7 @@ Números medidos no dia (`make numeros`, 20% de teste, extração com Gemini 3.5
 
 ## 2:00–2:30 · Como funciona
 
-> O LLM extrai as pistas, cada uma com o trecho de onde saiu. O código liga pela chave e pela **infraestrutura que a quadrilha repete**: o telefone de retorno, o perfil, o link. O que pode vir de um kit vendido pronto, como nome, protocolo e frase, só reforça; nunca liga sozinho. O mais difícil foi separar duas falsas centrais que usam o mesmo kit, e o Cooper separou.
+> O LLM extrai as pistas, cada uma com o trecho de onde saiu. O código liga pela chave e pela **infraestrutura que a quadrilha repete**: o telefone de retorno, o perfil, o link. **A gente não confunde o kit com a quadrilha: roteiro, nome e protocolo podem vir de um kit vendido pronto; o que liga é o telefone, o link e o perfil que a quadrilha repete.** O mais difícil foi separar duas falsas centrais que usam o mesmo kit, e o Cooper separou.
 
 Número da IA (escolher um conforme o `[KIT]`):
 - **Bom:** "Em 12 relatos escritos à mão por pessoas que não sabiam de qual quadrilha eram, com o gabarito lacrado antes, o Cooper acertou `[KIT]` de `[KIT]` ligações. A busca sem IA acertou `[KIT]`."
@@ -41,6 +43,8 @@ Número da IA (escolher um conforme o `[KIT]`):
 ---
 
 ## Números de bolso (para as perguntas)
+
+Número principal para a banca: **0 ligações falsas** (precisão 1,00) nos dados de teste. Atenção: o modo "só chave" também tem 0, então este número mostra que o Cooper **não erra ao juntar**, não que ele junta mais; o ganho está nas quadrilhas inteiras. Quando sair o `[KIT]`, as ligações falsas do kit substituem este número. O ARI fica só para perguntas técnicas.
 
 | | Só chave (hoje) | Cooper (chave + traços) |
 |---|---|---|
@@ -58,4 +62,5 @@ Número da IA (escolher um conforme o `[KIT]`):
 
 As respostas para a banca estão no guia, na seção "Respostas para a banca". As mais prováveis aqui:
 - "Não é IA testando IA?" → os fatos são sorteados por código antes do texto, e o gabarito do kit foi lacrado com hash antes de os relatos existirem.
+- "O gerar_kit.py está no repositório. Dá para recriar o gabarito rodando ele?" → *(Yan: preparar a resposta, por exemplo se a semente do sorteio ficou fora do git.)*
 - "E o laranja inocente?" → o Cooper só aponta, e o texto sempre pede revisão antes de bloquear.
