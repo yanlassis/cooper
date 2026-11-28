@@ -15,3 +15,11 @@ test:
 
 metricas:
 	$(PY) -m backend.app.metricas
+
+# depois que a extração do LLM estiver em cache/extracao/: calibra no treino e mede no teste
+numeros:
+	$(PY) -m dados.conferir_extracao --n 30
+	$(PY) -m backend.app.calibrar --fonte cache | tail -1
+	$(PY) -m backend.app.metricas --fonte cache
+	$(PY) -m backend.app.metricas --fonte regex
+	$(PY) -m dados.verificar_ao_vivo --extrator regex

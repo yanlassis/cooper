@@ -210,5 +210,53 @@
       "motivo": "Mesmo telefone de retorno e mesmo nome de atendente, com contas laranja diferentes.",
       "confianca": "alta"
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "inicio": "2026-10-05",
+      "fim": "2026-10-11",
+      "relatos": [
+        "R-001"
+      ],
+      "prejuizo": 2300.0,
+      "chaves": [
+        {
+          "valor": "jose.silva@gmail.com",
+          "relatos": [
+            "R-001"
+          ]
+        }
+      ],
+      "chaves_novas": [
+        "jose.silva@gmail.com"
+      ]
+    },
+    {
+      "inicio": "2026-10-12",
+      "fim": "2026-10-18",
+      "relatos": [],
+      "prejuizo": 0.0,
+      "chaves": [],
+      "chaves_novas": []
+    },
+    {
+      "inicio": "2026-10-19",
+      "fim": "2026-10-25",
+      "relatos": [
+        "R-002"
+      ],
+      "prejuizo": 2300.0,
+      "chaves": [
+        {
+          "valor": "47105486586",
+          "relatos": [
+            "R-002"
+          ]
+        }
+      ],
+      "chaves_novas": [
+        "47105486586"
+      ]
+    }
   ]
 }

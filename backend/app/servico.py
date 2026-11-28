@@ -23,7 +23,7 @@ from typing import Optional
 
 import networkx as nx
 
-from .contrato import (Aresta, DetalheGrupo, Entidade, Extracao, GrupoResumo, Ligacao, Metricas, No, NumerosChave,
+from .contrato import (Aresta, ChaveAtiva, DetalheGrupo, PontoTempo, Entidade, Extracao, GrupoResumo, Ligacao, Metricas, No, NumerosChave,
                        Relato, RelatoNoGrupo, RespostaGrupos)
 from .alertas import laranjas_provaveis
 from .ligar import Agrupamento, agrupar, carregar_params, ligar_relato_novo
@@ -57,20 +57,29 @@ _FONTE: Counter = Counter()
 
 @lru_cache(maxsize=1)
 def _extracoes() -> dict[str, Extracao]:
+    """Extração do LLM (cache/extracao/). O que faltar no cache cai na regex, lida do texto.
+
+    O gabarito (oráculo) só entra com COOPER_ORACULO=1, para desenvolvimento: a demo nunca o usa.
+    """
     out = {}
+    usar_oraculo = os.environ.get("COOPER_ORACULO") == "1"
+    rel = _relatos()
     oraculo = None
     for r in _ids():
         p = CACHE_EXTRACAO / f"{r}.json"
         if p.exists():
             out[r] = Extracao(**json.loads(p.read_text()))
             _FONTE["cache"] += 1
-        else:
+        elif usar_oraculo:
             if oraculo is None:
                 from dados.oraculo import carregar_gabarito, extracao
-                por = {f["id"]: f for f in carregar_gabarito()["relatos"]}
-                oraculo = (por, extracao)
+                oraculo = ({f["id"]: f for f in carregar_gabarito()["relatos"]}, extracao)
             out[r] = oraculo[1](oraculo[0][r])
             _FONTE["oraculo"] += 1
+        else:
+            from .regex_base import extrair
+            out[r] = extrair(r, rel[r].texto)
+            _FONTE["regex"] += 1
     return out
 
 
@@ -224,7 +233,35 @@ def detalhe_grupo(gid: str, modo: str = "completo") -> Optional[DetalheGrupo]:
             lig.append(Ligacao(relato_a=_rep(l.a, ms), relato_b=_rep(l.b, ms), tracos=l.tracos, motivo=l.motivo,
                                confianca=l.confianca))
     return DetalheGrupo(grupo=resumo, relatos=[RelatoNoGrupo(relato=rel[m], extracao=ex[m]) for m in ms],
-                        entidades=entidades, ligacoes=lig)
+                        entidades=entidades, ligacoes=lig, linha_do_tempo=linha_do_tempo(ms, ag))
+
+
+def linha_do_tempo(ms: list[str], ag: Agrupamento) -> list[PontoTempo]:
+    """Semanas (segunda a domingo) do primeiro ao último relato, sem pular semana vazia."""
+    from datetime import date, timedelta
+    rel = _relatos()
+    datados = [(date.fromisoformat(rel[m].data), m) for m in ms if rel[m].data]
+    if not datados:
+        return []
+    ini = min(d for d, _ in datados)
+    ini -= timedelta(days=ini.weekday())
+    fim = max(d for d, _ in datados)
+    vistas, out = set(), []
+    while ini <= fim:
+        sem = sorted(m for d, m in datados if ini <= d < ini + timedelta(days=7))
+        chaves = {}
+        for m in sem:
+            for v in ag.pistas[m].nucleo:
+                if not v.startswith("telefone:"):
+                    chaves.setdefault(v.split(":", 1)[1], []).append(m)
+        novas = sorted(c for c in chaves if c not in vistas)
+        vistas |= set(chaves)
+        out.append(PontoTempo(inicio=ini.isoformat(), fim=(ini + timedelta(days=6)).isoformat(), relatos=sem,
+                              prejuizo=_prejuizo(sem),
+                              chaves=[ChaveAtiva(valor=c, relatos=sorted(rs)) for c, rs in sorted(chaves.items())],
+                              chaves_novas=novas))
+        ini += timedelta(days=7)
+    return out
 
 
 def _rep(x: str, ms: list[str]) -> str:

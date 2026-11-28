@@ -128,11 +128,27 @@ class RelatoNoGrupo(BaseModel):
     extracao: Extracao
 
 
+class ChaveAtiva(BaseModel):
+    valor: str                    # chave normalizada
+    relatos: list[str]
+
+
+class PontoTempo(BaseModel):
+    """Uma semana do grupo: quantas vítimas, quanto perdido e quais chaves recebiam."""
+    inicio: str                   # segunda-feira da semana, "2026-10-05"
+    fim: str
+    relatos: list[str]
+    prejuizo: float
+    chaves: list[ChaveAtiva]
+    chaves_novas: list[str] = Field(default_factory=list)   # chaves que aparecem pela 1ª vez = troca de laranja
+
+
 class DetalheGrupo(BaseModel):
     grupo: GrupoResumo
     relatos: list[RelatoNoGrupo]
     entidades: list[Entidade]
     ligacoes: list[Ligacao]
+    linha_do_tempo: list[PontoTempo] = Field(default_factory=list)
 
 
 # ---------- POST /grupos/{id}/dossie ----------
@@ -165,6 +181,7 @@ class RespostaRelato(BaseModel):
     motivo: str
     confianca: Optional[Confianca] = None
     tracos: list[str] = Field(default_factory=list)
+    extracao_por_regras: bool = False
 
 
 # ---------- GET /metricas ----------

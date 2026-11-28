@@ -98,3 +98,14 @@ def test_alerta_laranja_janela():
     al = laranjas_provaveis(pistas, rel)
     assert set(al) == {"email:x@y.com"}                   # telefone nunca vira laranja
     assert al["email:x@y.com"]["vitimas"] == 3           # 01, 03 e 07/11 (7 dias); 08/11 já fica fora
+
+
+def test_linha_do_tempo_cobre_o_grupo():
+    from backend.app import servico
+    for g in servico._ag("completo").grupos:
+        d = servico.detalhe_grupo(g)
+        lt = d.linha_do_tempo
+        assert sum(len(p.relatos) for p in lt) == d.grupo.n_relatos
+        assert abs(sum(p.prejuizo for p in lt) - d.grupo.prejuizo) < 0.05
+        novas = [c for p in lt for c in p.chaves_novas]
+        assert len(novas) == len(set(novas))            # cada chave é "nova" uma vez só
