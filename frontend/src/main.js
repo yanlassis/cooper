@@ -7,8 +7,7 @@ import { renderRelatoNovo } from './telas/relatoNovo.js'
 const ROTAS_APP = [
   { id: 'relato-novo', label: 'Relato novo', badge: 'P4' },
   { id: 'metricas', label: 'Métricas', badge: 'P4' },
-  { id: 'painel', label: 'Painel e grafo', badge: 'P3' },
-  { id: 'grupo', label: 'Detalhe do grupo', badge: 'P3' },
+  { id: 'painel', label: 'Painel e grafo ↗', badge: 'P3' },
 ]
 
 function simboloCooperSvg() {
@@ -71,6 +70,13 @@ function iniciarApp() {
     root.querySelector('#cooper-ir-landing').addEventListener('click', abrirLanding)
 
     const navegar = (rotaId, navParams = {}) => {
+      // o painel e a tela do grupo (P3) são a página /painel, aberta em outra aba
+      if (rotaId === 'painel' || rotaId === 'grupo') {
+        const destino = navParams.grupoId ? `/painel/grupo/${encodeURIComponent(navParams.grupoId)}` : '/painel'
+        window.open(destino, '_blank', 'noopener')
+        return
+      }
+
       navBotoes.forEach((b) => {
         b.classList.toggle('is-active', b.getAttribute('data-rota') === rotaId)
       })

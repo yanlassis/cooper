@@ -11,5 +11,9 @@
       "maxDuration": 30
     }
   },
-  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }]
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/painel", "destination": "/painel/index.html" },
+    { "source": "/painel/:rota*", "destination": "/painel/index.html" }
+  ]
 }
