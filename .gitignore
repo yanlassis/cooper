@@ -8,4 +8,4 @@ dist/
 .DS_Store
 dados/kit_dia/gabarito.json
 .vercel
-.env*
+.env*.local
