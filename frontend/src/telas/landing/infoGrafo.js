@@ -98,10 +98,10 @@ export function criarInfoGrafo(el, { fechar }) {
     const hero = el.parentElement.getBoundingClientRect()
     if (hero.width < 760) {
       el.style.width = 'auto'
-      el.style.left = '16px'
-      el.style.right = '16px'
+      el.style.left = '12px'
+      el.style.right = '12px'
       el.style.top = 'auto'
-      el.style.bottom = '72px'
+      el.style.bottom = '12px'
       return
     }
     el.style.width = ''
@@ -111,10 +111,10 @@ export function criarInfoGrafo(el, { fechar }) {
     const h = el.offsetHeight
     let x = info.x + 18
     let y = info.y + 18
-    if (x + w > hero.width - 16) x = info.x - w - 18
-    if (y + h > hero.height - 16) y = hero.height - h - 16
-    el.style.left = `${Math.max(16, x)}px`
-    el.style.top = `${Math.max(80, y)}px`
+    if (x + w > hero.width - 12) x = info.x - w - 18
+    if (y + h > hero.height - 12) y = hero.height - h - 12
+    el.style.left = `${Math.max(12, x)}px`
+    el.style.top = `${Math.max(12, y)}px`
   }
 
   function render(info, d) {

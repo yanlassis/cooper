@@ -5,19 +5,40 @@
 // arrastar move a bolinha (as conexões acompanham). No toque, só tap (não trava a rolagem).
 // Sem WebGL; para quando sai da tela, com a aba oculta, no botão de pausa e com reduced-motion.
 
-const COR = {
-  aresta: 'rgba(111, 134, 255, 0.26)',
-  arestaForte: 'rgba(140, 158, 255, 0.85)',
-  arestaFoco: '#c9d3ff',
-  relato: 'rgba(201, 209, 221, 0.78)',
-  relatoForte: '#ffffff',
-  isolado: 'rgba(133, 145, 166, 0.45)',
-  hub: '#2a45e0',
-  hubBorda: '#6f86ff',
-  risco: '#e5675f',
-  pulso: 'rgba(255, 255, 255, 0.92)',
-  rotulo: 'rgba(201, 209, 221, 0.92)',
+const TEMAS = {
+  escuro: {
+    aresta: 'rgba(111, 134, 255, 0.26)',
+    arestaForte: 'rgba(140, 158, 255, 0.85)',
+    arestaFoco: '#c9d3ff',
+    relato: 'rgba(201, 209, 221, 0.78)',
+    relatoForte: '#ffffff',
+    isolado: 'rgba(133, 145, 166, 0.45)',
+    hub: '#2a45e0',
+    hubBorda: '#6f86ff',
+    risco: '#e5675f',
+    pulso: 'rgba(255, 255, 255, 0.92)',
+    rotulo: 'rgba(201, 209, 221, 0.92)',
+    pilula: 'rgba(12, 20, 36, 0.85)',
+    pilulaBorda: 'rgba(111, 134, 255, 0.45)',
+  },
+  // DESIGN.md: tinta sobre névoa, cobalto só nas ligações e nos hubs
+  claro: {
+    aresta: 'rgba(42, 69, 224, 0.22)',
+    arestaForte: 'rgba(42, 69, 224, 0.62)',
+    arestaFoco: '#2a45e0',
+    relato: 'rgba(12, 20, 36, 0.5)',
+    relatoForte: '#0c1424',
+    isolado: 'rgba(74, 85, 104, 0.32)',
+    hub: '#2a45e0',
+    hubBorda: '#2239c4',
+    risco: '#b8322b',
+    pulso: 'rgba(42, 69, 224, 0.85)',
+    rotulo: '#0c1424',
+    pilula: '#ffffff',
+    pilulaBorda: '#d5dde6',
+  },
 }
+
 
 const T_INICIO = 0.9 // s até o primeiro grupo começar a se ligar
 const T_ENTRE_GRUPOS = 0.65
@@ -46,7 +67,8 @@ function distSegmento(px, py, ax, ay, bx, by) {
   return Math.hypot(px - (ax + k * dx), py - (ay + k * dy))
 }
 
-export function criarGrafoHero(canvas, { onInfo, reduzido = false } = {}) {
+export function criarGrafoHero(canvas, { onInfo, reduzido = false, tema = 'escuro', regiaoCheia = false } = {}) {
+  const COR = TEMAS[tema] || TEMAS.escuro
   const ctx = canvas.getContext('2d')
   const rnd = aleatorio(1407)
   let largura = 0
@@ -77,6 +99,10 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false } = {}) {
   const animando = () => !reduzido && visivel && !pausado && abaVisivel && nos.length > 0
 
   function regiao() {
+    if (regiaoCheia) {
+      const m = Math.min(largura, altura) * 0.08
+      return { x0: m, x1: largura - m, y0: m + 16, y1: altura - m, alfa: 1 }
+    }
     const largo = largura >= 900
     return largo
       ? { x0: largura * 0.54, x1: largura * 0.97, y0: altura * 0.16, y1: altura * 0.82, alfa: 1 }
@@ -305,8 +331,8 @@ export function criarGrafoHero(canvas, { onInfo, reduzido = false } = {}) {
         const xC = membros.reduce((s, n) => s + posNo(n)[0], 0) / membros.length
         const xT = Math.min(Math.max(xC - lt / 2, 8), largura - lt - 8)
         const yT = Math.max(topo - 26, 12)
-        ctx.fillStyle = 'rgba(12, 20, 36, 0.85)'
-        ctx.strokeStyle = 'rgba(111, 134, 255, 0.45)'
+        ctx.fillStyle = COR.pilula
+        ctx.strokeStyle = COR.pilulaBorda
         ctx.lineWidth = 1
         ctx.beginPath()
         ctx.roundRect(xT - 8, yT - 13, lt + 16, 20, 6)

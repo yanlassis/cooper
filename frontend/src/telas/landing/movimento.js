@@ -60,15 +60,6 @@ export function montarMovimento(root) {
     if (window.matchMedia(ANIMAR).matches) tlTela = animarTela(telas[i])
   }
 
-  // nav sólida depois do hero (vale com ou sem movimento)
-  const nav = root.querySelector('#lp-nav')
-  ScrollTrigger.create({
-    trigger: root.querySelector('.lp-hero'),
-    start: 'bottom top+=72',
-    onEnter: () => nav.classList.add('is-solida'),
-    onLeaveBack: () => nav.classList.remove('is-solida'),
-  })
-
   mm.add({ animar: ANIMAR, largo: LARGO }, (ctx) => {
     const { animar, largo } = ctx.conditions
     root.classList.toggle('lp--estatico', !animar)
@@ -78,34 +69,13 @@ export function montarMovimento(root) {
       return
     }
 
-    // entrada do hero
-    gsap.from(root.querySelectorAll('.lp-hero [data-intro]'), {
-      y: 28,
-      opacity: 0,
-      duration: 1,
-      stagger: 0.09,
-      ease: 'power3.out',
-      delay: 0.15,
-    })
-
-    // manifesto acende palavra a palavra conforme rola
-    gsap.fromTo(
-      root.querySelectorAll('.lp-palavra'),
-      { opacity: 0.14 },
-      {
-        opacity: 1,
-        stagger: 0.06,
-        ease: 'none',
-        scrollTrigger: { trigger: '#lp-manifesto', start: 'top 78%', end: 'bottom 45%', scrub: 0.6 },
-      }
-    )
     gsap.from(root.querySelectorAll('#lp-fatos > div'), {
       y: 24,
       opacity: 0,
       stagger: 0.1,
       duration: 0.8,
       ease: 'power3.out',
-      scrollTrigger: { trigger: '#lp-fatos', start: 'top 85%', once: true },
+      scrollTrigger: { trigger: '#lp-fatos', start: 'top 90%', once: true },
     })
 
     // como funciona: pin com 3 passos no desktop; empilhado no resto
@@ -136,7 +106,7 @@ export function montarMovimento(root) {
     }
 
     // cards e seções que sobem ao entrar
-    gsap.utils.toArray(root.querySelectorAll('.lp-cab, .lp-result__grade > *, .lp-testar__in > *, .lp-fecho__in > *')).forEach((el, i) => {
+    gsap.utils.toArray(root.querySelectorAll('.lp-cab, .lp-rede__quadro, .lp-result__grade > *, .lp-testar__in > *, .lp-fecho__in > *')).forEach((el, i) => {
       gsap.from(el, {
         y: 32,
         opacity: 0,

@@ -5,6 +5,7 @@ import { escapeHtml } from '../../escapeHtml.js'
 import { criarGrafoHero } from './grafoHero.js'
 import { criarInfoGrafo } from './infoGrafo.js'
 import { montarMovimento, rolarNumero } from './movimento.js'
+import { montarRolo } from './rolo.js'
 import { landingHtml } from './secoes.js'
 
 const brl = (v) =>
@@ -13,11 +14,6 @@ const pct = (v) => `${Math.round(Number(v) * 100)}%`
 const dec = (v) => Number(v).toFixed(2).replace('.', ',')
 
 let instancia = null
-
-function separarPalavras(el) {
-  const palavras = el.textContent.trim().split(/\s+/)
-  el.innerHTML = palavras.map((p) => `<span class="lp-palavra">${escapeHtml(p)}</span>`).join(' ')
-}
 
 function pistasDaExtracao(ex = {}) {
   const lista = []
@@ -51,12 +47,13 @@ export async function renderLanding(container, { onAbrirApp }) {
   const $ = (sel) => root.querySelector(sel)
   const reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-  separarPalavras($('#lp-manifesto'))
+  // --- herói: rolo de relatos ---
+  const rolo = montarRolo(root)
 
-  // --- hero: grafo real, interativo (arrastar + detalhes de relatos e ligações) ---
+  // --- rede: grafo real, interativo (arrastar + detalhes de relatos e ligações) ---
   let grafo = null
   const onInfo = criarInfoGrafo($('#lp-info'), { fechar: () => grafo?.fecharInfo() })
-  grafo = criarGrafoHero($('#lp-grafo'), { reduzido, onInfo })
+  grafo = criarGrafoHero($('#lp-grafo'), { reduzido, onInfo, tema: 'claro', regiaoCheia: true })
   const btnPausa = $('#lp-pausa')
   if (reduzido) btnPausa.hidden = true
   btnPausa.addEventListener('click', () => {
@@ -72,6 +69,7 @@ export async function renderLanding(container, { onAbrirApp }) {
 
   const destruir = () => {
     grafo.destruir()
+    rolo.destruir()
     mov.destruir()
     instancia = null
   }
