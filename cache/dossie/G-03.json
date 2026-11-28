@@ -5,31 +5,35 @@
    "titulo": "Resumo",
    "frases": [
     {
-     "texto": "9 vítimas e R$ 10.356,85 de prejuízo entre 02/10/2026 e 11/11/2026.",
+     "texto": "11 vítimas e R$ 32.820,13 de prejuízo entre 01/10/2026 e 15/11/2026.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     },
     {
-     "texto": "89% das vítimas têm 60 anos ou mais.",
+     "texto": "54% das vítimas têm 60 anos ou mais.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     }
    ]
@@ -38,38 +42,47 @@
    "titulo": "Modus operandi",
    "frases": [
     {
-     "texto": "Os criminosos entram em contato com as vítimas pelo WhatsApp fingindo ser um familiar que trocou de número, utilizando frequentemente a desculpa de que o celular caiu na água.",
+     "texto": "A quadrilha entra em contato com as vítimas por ligação telefônica, passando-se por falsa central de segurança de diferentes instituições bancárias.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     },
     {
-     "texto": "A quadrilha simula urgência financeira e, em alguns casos, conta com a participação de um suposto atendente chamado Sandro para intermediar e pressionar as transferências.",
+     "texto": "Os golpistas geram pânico ao alegar invasão de conta e utilizam consistentemente a frase sobre o bloqueio em trinta minutos, além de fornecerem números de protocolo falsos e orientarem ligações para o número de telefone 11 90533 0697.",
      "citacoes": [
-      "R-044",
-      "R-104",
-      "R-193",
-      "R-214"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     },
     {
-     "texto": "Os valores solicitados via Pix são direcionados para contas no Banco Pan vinculadas aos titulares Rodrigo Cristina Martins e Eduarda Augusto Rocha.",
+     "texto": "Para dar credibilidade ao golpe, o atendente frequentemente se identifica com o nome Ricardo de Menezes e instrui as vítimas a realizarem transferências via Pix para contas de terceiros.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-175",
+      "R-201",
+      "R-208",
+      "R-294"
      ]
     }
    ]
@@ -78,40 +91,38 @@
    "titulo": "Chaves e contas",
    "frases": [
     {
-     "texto": "rodrigo.martins46@bol.com.br (chave Pix email) aparece em 6 relato(s).",
+     "texto": "ana.ferreira53@yahoo.com.br (chave Pix email) aparece em 3 relato(s).",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-072",
+      "R-175",
+      "R-294"
      ]
     },
     {
-     "texto": "62929923374 (telefone) aparece em 5 relato(s).",
+     "texto": "lucas.soares14@outlook.com (chave Pix email) aparece em 2 relato(s).",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-042",
+      "R-208"
      ]
     },
     {
-     "texto": "34906173625 (telefone) aparece em 4 relato(s).",
+     "texto": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745 (chave Pix aleatoria) aparece em 2 relato(s).",
      "citacoes": [
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-214"
+      "R-067",
+      "R-201"
      ]
     },
     {
-     "texto": "62906718476 (telefone) aparece em 2 relato(s).",
+     "texto": "9648c09a-909a-87f9-f0dd-7ab034d78238 (chave Pix aleatoria) aparece em 2 relato(s).",
      "citacoes": [
-      "R-104",
-      "R-113"
+      "R-102",
+      "R-163"
+     ]
+    },
+    {
+     "texto": "98953281299 (telefone) aparece em 1 relato(s).",
+     "citacoes": [
+      "R-175"
      ]
     }
    ]
@@ -120,50 +131,56 @@
    "titulo": "Próximos passos",
    "frases": [
     {
-     "texto": "Solicitar o bloqueio cautelar das chaves Pix e das contas envolvidas na fraude.",
+     "texto": "Solicitar o bloqueio cautelar das chaves Pix e das contas dos titulares envolvidos no esquema fraudulento.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     },
     {
-     "texto": "Contatar as vítimas para prestar suporte e coletar mais detalhes sobre as transações e os números de telefone utilizados.",
+     "texto": "Entrar em contato com as vítimas para prestar suporte e consolidar as informações sobre a fraude relatada.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     },
     {
-     "texto": "Comunicar os casos às autoridades policiais competentes para investigação da quadrilha.",
+     "texto": "Comunicar os casos e repassar os dados da quadrilha para as autoridades policiais competentes.",
      "citacoes": [
-      "R-026",
-      "R-044",
-      "R-069",
-      "R-104",
-      "R-113",
-      "R-193",
-      "R-209",
-      "R-214",
-      "R-260"
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
      ]
     }
    ]
   }
  ],
  "do_cache": false,
- "gerado_em": "2026-11-28T12:03:33"
+ "gerado_em": "2026-11-28T12:07:56"
 }

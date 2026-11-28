@@ -117,3 +117,16 @@ def test_nome_completo_vem_da_evidencia():
     assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo de Menezes")) == "ricardo menezes"
     assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo me ligou dizendo")) == "ricardo"
     assert _nome_completo(Campo(valor="Bruna", evidencia="uma moça chamada Bruna")) == "bruna"
+
+
+def test_dossie_em_cache_de_outro_grupo_e_ignorado(tmp_path, monkeypatch):
+    # o id G-xx muda quando muda a ligação: cache gerado para outros relatos não pode ser servido
+    import json
+    from backend.app import dossie
+    from backend.app.contrato import Dossie, FraseDossie, SecaoDossie
+    monkeypatch.setattr(dossie, "CACHE", tmp_path)
+    d = Dossie(grupo_id="G-09", gerado_em="2026-11-28T12:00:00",
+               secoes=[SecaoDossie(titulo="Resumo", frases=[FraseDossie(texto="2 vítimas.", citacoes=["R-001", "R-002"])])])
+    (tmp_path / "G-09.json").write_text(json.dumps(d.model_dump()), encoding="utf-8")
+    assert dossie.ler_cache("G-09", {"R-001", "R-002"}) is not None
+    assert dossie.ler_cache("G-09", {"R-001", "R-003"}) is None

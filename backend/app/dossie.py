@@ -99,20 +99,35 @@ def _secoes_llm(ms: list[str]) -> tuple[SecaoDossie, SecaoDossie]:
             SecaoDossie(titulo="Próximos passos", frases=_conferir(resp.get("proximos_passos"), membros)))
 
 
-def ler_cache(gid: str) -> Optional[Dossie]:
+def _membros_do_cache(d: Dossie) -> set[str]:
+    """A frase do Resumo cita todos os relatos do grupo (ver _secoes_por_codigo)."""
+    resumo = next((s for s in d.secoes if s.titulo == "Resumo" and s.frases), None)
+    return set(resumo.frases[0].citacoes) if resumo else set()
+
+
+def ler_cache(gid: str, membros: Optional[set[str]] = None) -> Optional[Dossie]:
+    """Dossiê em cache, só se foi gerado para os mesmos relatos.
+
+    O id do grupo (G-01, G-02...) muda quando muda a ligação ou a extração, e um cache antigo
+    descreveria outra quadrilha. Com `membros`, o cache só vale se o grupo tiver os mesmos relatos.
+    """
     p = CACHE / f"{gid}.json"
-    if p.exists():
-        return Dossie(**{**json.loads(p.read_text(encoding="utf-8")), "do_cache": True})
-    return None
+    if not p.exists():
+        return None
+    d = Dossie(**{**json.loads(p.read_text(encoding="utf-8")), "do_cache": True})
+    if membros is not None and _membros_do_cache(d) != membros:
+        print(f"dossiê em cache de {gid} é de outro conjunto de relatos: ignorado")
+        return None
+    return d
 
 
 def gerar(gid: str, usar_cache: bool = True) -> Optional[Dossie]:
     """Dossiê do grupo, ou None se o grupo não existe. Sem LLM, sai só a parte calculada por código."""
-    if usar_cache and (d := ler_cache(gid)):
-        return d
     n = servico.numeros_dossie(gid)
     if n is None:
         return None
+    if usar_cache and (d := ler_cache(gid, set(n["relatos"]))):
+        return d
     resumo, chaves = _secoes_por_codigo(n)
     try:
         modus, passos = _secoes_llm(n["relatos"])

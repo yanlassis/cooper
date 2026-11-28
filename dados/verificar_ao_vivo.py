@@ -37,4 +37,4 @@ if __name__ == "__main__":
         acertos += ok
         print(f"{'OK ' if ok else 'ERRO'} {c['id']} {c['rotulo']}: {r['grupo_id'] or 'caso novo'} "
               f"(quadrilha {obtido}, esperado {c['esperado']}) [{r['confianca']}] {r['motivo']}")
-    print(f"{acertos}/{len(json.loads((AQUI / 'ao_vivo.json').read_text(encoding="utf-8")))} certos")
+    print(f"{acertos}/{len(json.loads((AQUI / 'ao_vivo.json').read_text(encoding='utf-8')))} certos")
