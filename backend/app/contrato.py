@@ -174,6 +174,15 @@ class NovoRelato(BaseModel):
     texto: str
 
 
+class KitEncontrado(BaseModel):
+    """Kit de golpe conhecido reconhecido no relato. Só informa: nunca liga relatos."""
+    id: str                       # "KIT-01"
+    nome: str                     # "Falsa central · procedimento padrão"
+    trecho: str                   # trecho do relato que bateu
+    pontuacao: float              # 0..100
+    nota: str = "frase de kit, não liga relatos sozinha"
+
+
 class RespostaRelato(BaseModel):
     relato_id: str
     extracao: Extracao
@@ -182,6 +191,7 @@ class RespostaRelato(BaseModel):
     confianca: Optional[Confianca] = None
     tracos: list[str] = Field(default_factory=list)
     extracao_por_regras: bool = False
+    kits: list[KitEncontrado] = Field(default_factory=list)   # opcional; vazio = nada a mostrar
 
 
 # ---------- GET /metricas ----------

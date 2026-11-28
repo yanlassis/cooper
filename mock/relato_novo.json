@@ -73,5 +73,14 @@
   "tracos": [
     "telefone_contato: 11999998888"
   ],
-  "extracao_por_regras": false
+  "extracao_por_regras": false,
+  "kits": [
+    {
+      "id": "KIT-01",
+      "nome": "Falsa central · procedimento padrão",
+      "trecho": "conta bloqueada em 30 minutos",
+      "pontuacao": 100.0,
+      "nota": "frase de kit, não liga relatos sozinha"
+    }
+  ]
 }

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "KIT-01",
+    "nome": "Falsa central · procedimento padrão",
+    "roteiro": "falsa_central",
+    "frases_tipicas": [
+      "conta bloqueada em 30 minutos",
+      "sua conta seria bloqueada em 30 minutos",
+      "central de segurança do banco",
+      "transferência de segurança",
+      "ligar de volta caso a ligação caia"
+    ],
+    "protocolos": ["SEG-"],
+    "por_que_nao_liga_sozinho": "O roteiro de falsa central é vendido e copiado entre quadrilhas: a mesma frase aparece em grupos diferentes."
+  },
+  {
+    "id": "KIT-02",
+    "nome": "Falsa central · token por link",
+    "roteiro": "falsa_central",
+    "frases_tipicas": [
+      "gerar um token",
+      "link pra gerar um token",
+      "validar o token de segurança",
+      "acesso estranho na sua conta"
+    ],
+    "protocolos": ["ATD-"],
+    "por_que_nao_liga_sozinho": "Páginas de token falso são montadas a partir do mesmo modelo por quadrilhas diferentes."
+  },
+  {
+    "id": "KIT-03",
+    "nome": "Loja falsa · promoção relâmpago",
+    "roteiro": "loja_falsa",
+    "frases_tipicas": [
+      "frete grátis até meia-noite",
+      "frete era grátis só até meia-noite",
+      "promoção de black friday",
+      "nunca recebi código de rastreio"
+    ],
+    "protocolos": [],
+    "por_que_nao_liga_sozinho": "A promoção com prazo curto é um modelo comum de loja falsa; lojas sem relação usam o mesmo texto."
+  },
+  {
+    "id": "KIT-04",
+    "nome": "Falso parente · número novo",
+    "roteiro": "falso_parente",
+    "frases_tipicas": [
+      "o celular caiu na água",
+      "estou com número novo",
+      "salva meu número novo",
+      "preciso pagar uma conta urgente"
+    ],
+    "protocolos": [],
+    "por_que_nao_liga_sozinho": "A história do celular que caiu na água circula em milhares de golpes de falso parente."
+  },
+  {
+    "id": "KIT-05",
+    "nome": "Falso investimento · rendimento garantido",
+    "roteiro": "outro",
+    "frases_tipicas": [
+      "investimento com retorno garantido",
+      "dobrar o valor investido",
+      "rendimento todo dia na plataforma"
+    ],
+    "protocolos": [],
+    "por_que_nao_liga_sozinho": "Promessa de retorno garantido é um roteiro genérico, usado por golpistas sem ligação entre si."
+  },
+  {
+    "id": "KIT-06",
+    "nome": "Falsa vaga · taxa de cadastro",
+    "roteiro": "outro",
+    "frases_tipicas": [
+      "vaga de emprego",
+      "pagar a taxa de cadastro da vaga",
+      "trabalho em casa curtindo vídeos"
+    ],
+    "protocolos": [],
+    "por_que_nao_liga_sozinho": "A cobrança de taxa para uma vaga falsa é um modelo repetido por golpistas diferentes."
+  }
+]

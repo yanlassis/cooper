@@ -9,7 +9,7 @@ from pathlib import Path
 from backend.app.contrato import (
     Aresta, Assinatura, Campo, ChavePix, DetalheGrupo, Dossie, Entidade, Extracao, FraseDossie,
     GrupoResumo, Ligacao, PontoTempo, ChaveAtiva, Metricas, MetricasModo, No, NumerosChave, Relato, RelatoNoGrupo,
-    RespostaGrupos, RespostaRelato, SecaoDossie,
+    KitEncontrado, RespostaGrupos, RespostaRelato, SecaoDossie,
 )
 
 AQUI = Path(__file__).parent
@@ -109,7 +109,9 @@ DOSSIE = Dossie(grupo_id="G-01", do_cache=True, gerado_em="2026-11-28T10:00:00",
 
 RESP_RELATO = RespostaRelato(relato_id="R-NOVO-1", extracao=EXTR.model_copy(update={"relato_id": "R-NOVO-1"}), grupo_id="G-01",
                              motivo="Mesmo telefone de retorno (11999998888) do grupo G-01.", confianca="alta",
-                             tracos=["telefone_contato: 11999998888"])
+                             tracos=["telefone_contato: 11999998888"],
+                             kits=[KitEncontrado(id="KIT-01", nome="Falsa central · procedimento padrão",
+                                                 trecho="conta bloqueada em 30 minutos", pontuacao=100.0)])
 
 MODO = dict(precisao=0.0, revocacao=0.0, f1=0.0, ari=0.0, quadrilhas_total=4, ligacoes_falsas=0, isolados_total=12)
 METRICAS = Metricas(n_relatos=60,

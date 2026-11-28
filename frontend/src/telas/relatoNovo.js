@@ -228,6 +228,17 @@ function renderResultado(res, textoOriginal, origem, options) {
               : ''
           }
 
+          ${(res.kits || [])
+            .filter((k) => k && k.nome)
+            .map(
+              (k) => `
+            <div class="cooper-tracos-lista">
+              <span class="cooper-label-muted">Kit de golpe conhecido: ${escapeHtml(k.nome)}</span>
+              <span class="cooper-label-muted">Trecho: “${escapeHtml(k.trecho || '')}” · frase de kit, não liga relatos sozinha</span>
+            </div>`
+            )
+            .join('')}
+
           ${
             ex.revisar
               ? `<div class="cooper-alerta-revisar">Extração marcada para revisão humana (falha parcial do modelo).</div>`
