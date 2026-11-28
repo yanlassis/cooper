@@ -1,0 +1,266 @@
+/*
+  Cooper — base da marca (moodboard tinta + cobalto).
+  Importado pelas duas páginas: / (main.js) e /painel (main.jsx).
+  Fontes vêm do <link> do Google Fonts em index.html e painel/index.html.
+*/
+:root {
+  /* tinta */
+  --m-tinta: #0c1424;
+  --m-tinta-2: #131d33;
+  --m-tinta-3: #1c2843;
+  --m-sobre-tinta: #c9d1dd;
+  --m-sobre-tinta-fraco: #8591a6;
+
+  /* superfícies */
+  --m-papel: #ffffff;
+  --m-nevoa: #f1f4f7;
+  --m-salvia: #e3ebe5;
+  --m-linha: #dde3ea;
+  --m-linha-suave: #e9edf2;
+  --m-grafite: #4a5568;
+
+  /* cobalto */
+  --m-cobalto: #2a45e0;
+  --m-cobalto-hover: #1e36c2;
+  --m-cobalto-lavado: #e6eaff;
+  --m-cobalto-luz: #6f86ff;
+
+  /* semânticas (só estado, nunca decoração) */
+  --m-risco: #b8322b;
+  --m-risco-bg: #fde9e7;
+  --m-ok: #116b47;
+  --m-ok-bg: #e2f4ea;
+  --m-ok-vivo: #3ecf8e;
+  --m-analise: #85500a;
+  --m-analise-bg: #fbf0dc;
+
+  /* tipo */
+  --m-f-display: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+  --m-f-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --m-f-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* forma e movimento */
+  --m-r-sm: 6px;
+  --m-r-md: 10px;
+  --m-r-lg: 14px;
+  --m-r-xl: 20px;
+  --m-r-pill: 999px;
+  --m-sombra: 0 0 0 1px rgba(12, 20, 36, 0.06), 0 1px 3px rgba(12, 20, 36, 0.06);
+  --m-sombra-alta: 0 0 0 1px rgba(12, 20, 36, 0.06), 0 12px 32px -12px rgba(12, 20, 36, 0.22);
+  --m-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --m-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- símbolo + nome ---------- */
+.m-marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: inherit;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.m-marca svg {
+  flex: none;
+  transition: transform 400ms var(--m-ease-out);
+}
+
+.m-marca:hover svg {
+  transform: rotate(-12deg);
+}
+
+.m-marca__nome {
+  font-family: var(--m-f-sans);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+/* ---------- botões ---------- */
+.m-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 22px;
+  border-radius: var(--m-r-pill);
+  border: 1px solid transparent;
+  font-family: var(--m-f-sans);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 180ms var(--m-ease),
+    color 180ms var(--m-ease),
+    border-color 180ms var(--m-ease),
+    transform 180ms var(--m-ease);
+}
+
+.m-btn:hover {
+  transform: translateY(-1px);
+}
+
+.m-btn:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.m-btn:focus-visible {
+  outline: 2px solid var(--m-cobalto-luz);
+  outline-offset: 3px;
+}
+
+.m-btn .m-btn__seta {
+  transition: transform 220ms var(--m-ease-out);
+}
+
+.m-btn:hover .m-btn__seta {
+  transform: translateX(3px);
+}
+
+.m-btn--cheio {
+  background: var(--m-cobalto);
+  color: #fff;
+}
+
+.m-btn--cheio:hover {
+  background: var(--m-cobalto-hover);
+}
+
+.m-btn--fantasma {
+  background: transparent;
+  color: var(--m-tinta);
+  border-color: rgba(12, 20, 36, 0.16);
+}
+
+.m-btn--fantasma:hover {
+  border-color: var(--m-tinta);
+}
+
+.m-btn--claro {
+  background: #fff;
+  color: var(--m-tinta);
+}
+
+.m-btn--claro:hover {
+  background: var(--m-cobalto-lavado);
+}
+
+.m-btn--vidro {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.m-btn--vidro:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.m-btn--sm {
+  height: 38px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+/* ---------- rótulos ---------- */
+.m-eyebrow {
+  font-family: var(--m-f-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--m-grafite);
+}
+
+.m-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: var(--m-r-pill);
+  font-family: var(--m-f-mono);
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--m-nevoa);
+  color: var(--m-tinta);
+  white-space: nowrap;
+}
+
+.m-ponto-vivo {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--m-ok-vivo);
+  flex: none;
+}
+
+.m-ponto-vivo::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid var(--m-ok-vivo);
+  opacity: 0;
+  animation: m-pulso 2.4s var(--m-ease-out) infinite;
+}
+
+.m-ponto-vivo.is-off {
+  background: #e0a13a;
+}
+
+.m-ponto-vivo.is-off::after {
+  display: none;
+}
+
+@keyframes m-pulso {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+/* sublinhado que se desenha */
+.m-link {
+  color: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 260ms var(--m-ease-out), color 180ms var(--m-ease);
+  padding-bottom: 2px;
+}
+
+.m-link:hover {
+  background-size: 100% 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m-ponto-vivo::after {
+    animation: none;
+  }
+  .m-btn,
+  .m-btn:hover,
+  .m-btn:active {
+    transform: none;
+  }
+}

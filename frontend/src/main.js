@@ -1,6 +1,8 @@
+import './styles/marca.css'
 import './styles/cooper-p4.css'
 import { verificarSaude } from './api/cooperApi.js'
-import { renderLanding } from './telas/landing.js'
+import { simboloSvg } from './marca.js'
+import { renderLanding } from './telas/landing/index.js'
 import { renderMetricas } from './telas/metricas.js'
 import { renderRelatoNovo } from './telas/relatoNovo.js'
 
@@ -11,14 +13,11 @@ const ROTAS_APP = [
 ]
 
 function simboloCooperSvg() {
-  return `
-    <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-      <path d="M21 7.5A9.5 9.5 0 1 0 21 20.5" stroke="#0c1424" stroke-width="3.2" stroke-linecap="round"/>
-      <circle cx="21" cy="7.5" r="2.8" fill="#2a45e0"/>
-      <circle cx="21" cy="20.5" r="2.8" fill="#2a45e0"/>
-    </svg>
-  `
+  return simboloSvg({ tamanho: 28, traco: '#ffffff', pontos: '#6f86ff' })
 }
+
+// a landing controla o próprio scroll (pin + seções); sem restaurar posição ao recarregar
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
 
 function iniciarApp() {
   const root = document.querySelector('#app')
@@ -36,7 +35,7 @@ function iniciarApp() {
         <aside class="cooper-sidebar">
           <button type="button" class="cooper-marca" id="cooper-voltar-landing" title="Voltar para a página inicial">
             ${simboloCooperSvg()}
-            <span class="cooper-marca__nome">Cooper</span>
+            <span class="cooper-marca__nome">cooper</span>
           </button>
 
           <nav class="cooper-nav" aria-label="Navegação principal">
@@ -51,7 +50,7 @@ function iniciarApp() {
           </nav>
 
           <div class="cooper-sidebar__rodape">
-            <div id="cooper-status-api"></div>
+            <div class="cooper-status"><span class="m-ponto-vivo is-off" id="cooper-status-ponto"></span><span id="cooper-status-api"></span></div>
             <button type="button" class="cooper-link" id="cooper-ir-landing" style="margin-top: 8px; padding-left: 0;">
               Página inicial
             </button>
@@ -63,6 +62,7 @@ function iniciarApp() {
     `
 
     root.querySelector('#cooper-status-api').textContent = saudeTexto
+    root.querySelector('#cooper-status-ponto').classList.toggle('is-off', !saudeTexto.startsWith('API conectada'))
     const conteudo = root.querySelector('#cooper-conteudo')
     const navBotoes = root.querySelectorAll('[data-rota]')
 
@@ -121,6 +121,7 @@ function iniciarApp() {
     }
     const statusEl = root.querySelector('#cooper-status-api')
     if (statusEl) statusEl.textContent = saudeTexto
+    root.querySelector('#cooper-status-ponto')?.classList.toggle('is-off', !saude?.ok)
   })
 }
 
