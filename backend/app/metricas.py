@@ -60,7 +60,11 @@ def carregar_extracoes(fonte: str, ids: list[str]):
         gab = carregar_gabarito()
         por_id = {f["id"]: f for f in gab["relatos"]}
         return [extracao(por_id[r]) for r in ids]
-    from .cache_extracao import extracoes_do_cache  # entra quando a extração real existir
+    if fonte == "regex":
+        from .regex_base import extrair
+        rel = {r["id"]: r["texto"] for r in json.loads((RAIZ / "dados" / "relatos.json").read_text())}
+        return [extrair(r, rel[r]) for r in ids]
+    from .servico import extracoes_do_cache  # extração real do LLM (cache/extracao/)
     return extracoes_do_cache(ids)
 
 
