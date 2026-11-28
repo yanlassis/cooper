@@ -1,0 +1,282 @@
+{
+  "tracos": {
+    "C1": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Patrícia",
+        "trecho": "uma mulher me ligou dizendo que era Patrícia, do setor de prevenção a fraudes"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "2026/120551",
+        "trecho": "me passou o protocolo 2026/120551"
+      },
+      {
+        "tipo": "link_dominio",
+        "valor": "app validação token ponto com",
+        "trecho": "mandou eu entrar num site para instalar o token de segurança. Ela foi soletrando “app validação token ponto com”."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Aline Ferreira dos Santos",
+        "trecho": "Pix de R$ 2.890,00 para a chave CPF 087.341.226-58, em nome de Aline Ferreira dos Santos"
+      }
+    ],
+    "C2": [
+      {
+        "tipo": "telefone",
+        "valor": "(83) 98760-1142",
+        "trecho": "Fiz o Pix de R$ 700,00 para o telefone (83) 98760-1142."
+      }
+    ],
+    "C5": [
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99104-6627",
+        "trecho": "recebi uma mensagem no WhatsApp do número (83) 99104-6627"
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Sandro Luiz Batista",
+        "trecho": "Fiz um Pix de R$ 1.200,00 para a chave CPF 553.902.114-70, em nome de Sandro Luiz Batista"
+      }
+    ],
+    "C6": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Carlos do Bradesco",
+        "trecho": "um homem ligou dizendo que era o Carlos do Bradesco."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Marcos Antônio Araújo",
+        "trecho": "Pix de R$ 1.500,00 para a chave CPF 298.114.760-33, no nome de Marcos Antônio Araújo"
+      }
+    ],
+    "C7": [
+      {
+        "tipo": "protocolo",
+        "valor": "SEG",
+        "trecho": "deu um protocolo que começava com SEG"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(83) 3013-5590",
+        "trecho": "era para ligar no (83) 3013-5590."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Wellington Souza Ramos",
+        "trecho": "Pix de R$ 1.780,00 para a chave aleatória 7f3c9a2e-41b8-4d6a-9e15-c08b2f7d4a91, no nome de Wellington Souza Ramos"
+      }
+    ],
+    "C8": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Dra. Patrícia Albuquerque",
+        "trecho": "uma mulher me ligou dizendo que era a Dra. Patrícia Albuquerque"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "2026/18734",
+        "trecho": "Deu o protocolo 2026/18734"
+      },
+      {
+        "tipo": "link_dominio",
+        "valor": "app-validacao-token",
+        "trecho": "mandou por SMS um link que aparecia como app-validacao-token"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99631-2068",
+        "trecho": "continuou a conversa pelo WhatsApp (83) 99631-2068."
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "não comentar com o gerente",
+        "trecho": "falou para eu não desligar nem comentar com o gerente, porque ele poderia estar envolvido."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Renan Campos",
+        "trecho": "Pix de R$ 5.000,00 para r.campos.validacao@gmail.com, em nome de Renan Campos"
+      }
+    ],
+    "C9": [
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Kleber Nunes",
+        "trecho": "chave financeiro.outletpb@gmail.com, em nome de Kleber Nunes"
+      }
+    ],
+    "C10": [
+      {
+        "tipo": "telefone",
+        "valor": "(81) 98455-2290",
+        "trecho": "chegou uma mensagem no WhatsApp do número (81) 98455-2290"
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Maria Silvana Costa",
+        "trecho": "mandou R$ 1.950,00 para a chave silvana.costa.ms@gmail.com, em nome de Maria Silvana Costa"
+      }
+    ],
+    "C11": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Patrícia",
+        "trecho": "A mentora do grupo se chamava Patrícia."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "JR Invest Digital",
+        "trecho": "chave aleatória c41e8b07-9d2a-4f63-b8e0-5a7d19c3e246, em nome de JR Invest Digital."
+      }
+    ],
+    "C12": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Ricardo",
+        "trecho": "um homem me ligou dizendo que era Ricardo, da segurança do banco."
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "conta vai ser bloqueada em 30 minutos",
+        "trecho": "a conta vai ser bloqueada em 30 minutos"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "SEG-517204",
+        "trecho": "Me passou o protocolo SEG-517204."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Jéssica Pereira Lima",
+        "trecho": "Pix de R$ 4.150,00 para a chave telefone (83) 98812-4471, no nome de Jéssica Pereira Lima"
+      }
+    ],
+    "C13": [
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99104-6627",
+        "trecho": "recebi uma mensagem no WhatsApp do número (83) 99104-6627."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Sandro L. Batista",
+        "trecho": "Apareceu o nome Sandro L. Batista, no Nubank."
+      }
+    ],
+    "C14": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Patrícia",
+        "trecho": "uma moça ligou dizendo que era Patrícia, da prevenção a fraudes."
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99631-2058",
+        "trecho": "pediu para continuar pelo WhatsApp (83) 99631-2058"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "não comentar com ninguém",
+        "trecho": "disse para ele não comentar com ninguém, nem com o gerente."
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Diego Henrique Alves",
+        "trecho": "Pix de R$ 3.400,00 para a chave telefone (83) 99207-3315, em nome de Diego Henrique Alves"
+      }
+    ],
+    "C15": [
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Selecta RH",
+        "trecho": "chave rh.selecao.vagas@gmail.com, em nome de Selecta RH"
+      }
+    ],
+    "C17": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "José dos Santos",
+        "trecho": "um homem me ligou dizendo que era José dos Santos, da central de segurança do banco."
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "SEG-603318",
+        "trecho": "Deu o protocolo SEG-603318"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "conta ia ser bloqueada em 30 minutos",
+        "trecho": "disse que minha conta ia ser bloqueada em 30 minutos"
+      },
+      {
+        "tipo": "conta_recebedora",
+        "valor": "Assis de Assunção",
+        "trecho": "CPF 412.873.590-16, em nome de Assis de Assunção"
+      }
+    ],
+    "C18": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "José",
+        "trecho": "um homem que se apresentou como José, da segurança do banco."
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "conta ia ser bloqueada em meia hora",
+        "trecho": "e que ela ia ser bloqueada em meia hora."
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "SEG-603318",
+        "trecho": "Anotei o protocolo SEG-603318"
+      }
+    ]
+  },
+  "ligacoes": [
+    {
+      "a": "C5",
+      "b": "C13",
+      "motivo": "Mesmo número de WhatsApp (83) 99104-6627 e mesmo recebedor (Sandro Luiz Batista / Sandro L. Batista) no golpe do falso filho.",
+      "confianca": "alta"
+    },
+    {
+      "a": "C1",
+      "b": "C8",
+      "motivo": "Mesmo modus operandi de falsa central de fraudes com atendente de nome Patrícia, protocolo com ano no formato 2026/XXXXX e menção a link de validação de token.",
+      "confianca": "alta"
+    },
+    {
+      "a": "C8",
+      "b": "C14",
+      "motivo": "Uso da mesma instrução típica de isolamento da vítima ('não comentar com o gerente/ninguém') e números de WhatsApp com padrão similar (83) 99631-20XX.",
+      "confianca": "media"
+    },
+    {
+      "a": "C17",
+      "b": "C18",
+      "motivo": "Mesmo número de protocolo exato (SEG-603318) e mesmo golpista autodenominado José da segurança do banco, com a mesma ameaça de bloqueio em 30 minutos.",
+      "confianca": "alta"
+    }
+  ],
+  "grupos": {
+    "C1": "grupo_1",
+    "C2": "caso_novo",
+    "C5": "grupo_2",
+    "C6": "caso_novo",
+    "C7": "caso_novo",
+    "C8": "grupo_1",
+    "C9": "caso_novo",
+    "C10": "caso_novo",
+    "C11": "caso_novo",
+    "C12": "caso_novo",
+    "C13": "grupo_2",
+    "C14": "grupo_1",
+    "C15": "caso_novo",
+    "C17": "grupo_3",
+    "C18": "grupo_3"
+  }
+}

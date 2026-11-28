@@ -21,7 +21,18 @@ PASTA = Path(__file__).resolve().parent
 
 # "[10:32, 28/11/2026] Nome: " ou "28/11/2026 10:32 - Nome: "
 RE_ZAP = re.compile(r"^\s*(\[\d{1,2}:\d{2}(?::\d{2})?, \d{1,2}/\d{1,2}/\d{2,4}\]|\d{1,2}/\d{1,2}/\d{2,4},? \d{1,2}:\d{2} -)\s*[^:]{1,40}:\s?")
-RE_CAB = re.compile(r"^\s*#{2,}\s*(\d{1,2})\s*$")
+RE_CAB = re.compile(r"^\s*(?:#{2,}\s*)?([Cc]?\d{1,2})\s*(?:[—–-].*)?$")  # rótulo depois do travessão é descartado  # "### 01", "C12" ou "12"
+
+
+def norm_id(i):
+    i = i.strip().upper()
+    return i.zfill(2) if i.isdigit() else i
+
+
+def ordem(i):
+    """C2 antes de C10."""
+    m = re.match(r"^(\D*)(\d+)$", i)
+    return (m.group(1), int(m.group(2))) if m else (i, 0)
 
 
 def limpar_zap(linha):
@@ -34,7 +45,7 @@ def relatos(txt):
         linha = limpar_zap(linha)
         m = RE_CAB.match(linha)
         if m:
-            atual = m.group(1).zfill(2)
+            atual = norm_id(m.group(1))
             if atual in blocos:
                 sys.exit(f"Relato {atual} aparece duas vezes.")
             blocos[atual] = []
@@ -42,7 +53,7 @@ def relatos(txt):
             blocos[atual].append(linha)
     if not blocos:
         sys.exit('Nenhum relato achado. Cada relato precisa começar com uma linha "### 01".')
-    saida = [{"id": i, "texto": "\n".join(l).strip()} for i, l in sorted(blocos.items())]
+    saida = [{"id": i, "texto": "\n".join(l).strip()} for i, l in sorted(blocos.items(), key=lambda kv: ordem(kv[0]))]
     for r in saida:
         if not r["texto"]:
             print(f"aviso: relato {r['id']} está vazio")
@@ -53,12 +64,12 @@ def gabarito(txt):
     out = {}
     for linha in txt.splitlines():
         linha = limpar_zap(linha).strip()
-        m = re.match(r"^(\d{1,2})\s*[-:=]?\s*(\S+)$", linha)
+        m = re.match(r"^([Cc]?\d{1,2})\s*[-:=]?\s*(\S+)$", linha)
         if m:
-            out[m.group(1).zfill(2)] = m.group(2).strip()
+            out[norm_id(m.group(1))] = m.group(2).strip()
     if not out:
         sys.exit('Nenhuma linha de gabarito achada. Formato: "01 A" ou "02 isolado".')
-    return dict(sorted(out.items())), "gabarito.json"
+    return dict(sorted(out.items(), key=lambda kv: (kv[0].rstrip("0123456789"), int("0" + kv[0][len(kv[0].rstrip("0123456789")):])))), "gabarito.json"
 
 
 def main():

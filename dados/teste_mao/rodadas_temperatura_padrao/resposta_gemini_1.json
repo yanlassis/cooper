@@ -1,0 +1,258 @@
+{
+  "tracos": {
+    "C1": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Patrícia",
+        "trecho": "uma mulher me ligou dizendo que era Patrícia, do setor de prevenção a fraudes"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "2026/120551",
+        "trecho": "me passou o protocolo 2026/120551"
+      },
+      {
+        "tipo": "link_dominio",
+        "valor": "app validação token ponto com",
+        "trecho": "mandou eu entrar num site para instalar o token de segurança. Ela foi soletrando “app validação token ponto com”"
+      }
+    ],
+    "C2": [
+      {
+        "tipo": "telefone",
+        "valor": "(83) 98760-1142",
+        "trecho": "Fiz o Pix de R$ 700,00 para o telefone (83) 98760-1142"
+      }
+    ],
+    "C5": [
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99104-6627",
+        "trecho": "recebi uma mensagem no WhatsApp do número (83) 99104-6627"
+      },
+      {
+        "tipo": "nome_titular",
+        "valor": "Sandro Luiz Batista",
+        "trecho": "Sandro Luiz Batista"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "Oi mãe, meu celular caiu na água, estou com um número novo",
+        "trecho": "dizia “Oi mãe, meu celular caiu na água, estou com um número novo”"
+      }
+    ],
+    "C6": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Carlos do Bradesco",
+        "trecho": "um homem ligou dizendo que era o Carlos do Bradesco"
+      }
+    ],
+    "C7": [
+      {
+        "tipo": "protocolo",
+        "valor": "SEG",
+        "trecho": "Um protocolo que começava com SEG"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(83) 3013-5590",
+        "trecho": "era para ligar no (83) 3013-5590"
+      }
+    ],
+    "C8": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Dra. Patrícia Albuquerque",
+        "trecho": "uma mulher me ligou dizendo que era a Dra. Patrícia Albuquerque"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "2026/18734",
+        "trecho": "Deu o protocolo 2026/18734"
+      },
+      {
+        "tipo": "link_dominio",
+        "valor": "app-validacao-token",
+        "trecho": "mandou por SMS um link que aparecia como app-validacao-token"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99631-2068",
+        "trecho": "continuou a conversa pelo WhatsApp (83) 99631-2068"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "para eu não desligar nem comentar com o gerente, porque ele poderia estar envolvido",
+        "trecho": "Falou para eu não desligar nem comentar com o gerente, porque ele poderia estar envolvido"
+      }
+    ],
+    "C9": [
+      {
+        "tipo": "email_chave",
+        "valor": "financeiro.outletpb@gmail.com",
+        "trecho": "na chave financeiro.outletpb@gmail.com"
+      }
+    ],
+    "C10": [
+      {
+        "tipo": "telefone",
+        "valor": "(81) 98455-2290",
+        "trecho": "mensagem no WhatsApp do número (81) 98455-2290"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "o celular tinha caído na água e que aquele era o número novo",
+        "trecho": "disse que o celular tinha caído na água e que aquele era o número novo"
+      }
+    ],
+    "C11": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Patrícia",
+        "trecho": "A mentora do grupo se chamava Patrícia"
+      }
+    ],
+    "C12": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Ricardo",
+        "trecho": "um homem me ligou dizendo que era Ricardo, da segurança"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "SEG-517204",
+        "trecho": "protocolo SEG-517204"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "a conta vai ser bloqueada em 30 minutos",
+        "trecho": "a conta vai ser bloqueada em 30 minutos"
+      }
+    ],
+    "C13": [
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99104-6627",
+        "trecho": "recebi uma mensagem no WhatsApp do número (83) 99104-6627"
+      },
+      {
+        "tipo": "nome_titular",
+        "valor": "Sandro L. Batista",
+        "trecho": "Sandro L. Batista"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "celular tinha caído na água e que aquele era o número novo",
+        "trecho": "dizia que o celular tinha caído na água e que aquele era o número novo"
+      }
+    ],
+    "C14": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "Patrícia",
+        "trecho": "uma moça ligou dizendo que era Patrícia, da prevenção a fraudes"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(83) 99631-2058",
+        "trecho": "continuar pelo WhatsApp (83) 99631-2058"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "disse para ele não comentar com ninguém, nem com o gerente",
+        "trecho": "disse para ele não comentar com ninguém, nem com o gerente"
+      }
+    ],
+    "C15": [
+      {
+        "tipo": "email_chave",
+        "valor": "rh.selecao.vagas@gmail.com",
+        "trecho": "pela chave rh.selecao.vagas@gmail.com"
+      }
+    ],
+    "C17": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "José dos Santos",
+        "trecho": "dizendo que era José dos Santos, da central de segurança"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "SEG-603318",
+        "trecho": "protocolo SEG-603318"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "conta ia ser bloqueada em 30 minutos",
+        "trecho": "minha conta ia ser bloqueada em 30 minutos"
+      }
+    ],
+    "C18": [
+      {
+        "tipo": "nome_golpista",
+        "valor": "José",
+        "trecho": "se apresentou como José, da segurança do banco"
+      },
+      {
+        "tipo": "protocolo",
+        "valor": "SEG-603318",
+        "trecho": "Anotei o protocolo SEG-603318"
+      },
+      {
+        "tipo": "frase_tipica",
+        "valor": "conta ia ser bloqueada em meia hora",
+        "trecho": "ela ia ser bloqueada em meia hora"
+      }
+    ]
+  },
+  "ligacoes": [
+    {
+      "a": "C5",
+      "b": "C13",
+      "motivo": "Mesmo número de WhatsApp (83) 99104-6627, mesma história do filho com celular na água e mesmo beneficiário (Sandro Luiz Batista / Sandro L. Batista)",
+      "confianca": "alta"
+    },
+    {
+      "a": "C17",
+      "b": "C18",
+      "motivo": "Mesmo número de protocolo SEG-603318 e mesma narrativa de bloqueio em 30 minutos com falso atendente José",
+      "confianca": "alta"
+    },
+    {
+      "a": "C1",
+      "b": "C8",
+      "motivo": "Mesmo modus operandi com falsa atendente Patrícia do setor de prevenção a fraudes, protocolo com formato anual (2026/...) e envio de link/site para instalação de token de segurança",
+      "confianca": "alta"
+    },
+    {
+      "a": "C8",
+      "b": "C14",
+      "motivo": "Instrução idêntica dada pela falsa Patrícia para não comentar com ninguém nem com o gerente, além do contato via WhatsApp com numeração muito próxima da mesma região ((83) 99631-2068 e (83) 99631-2058)",
+      "confianca": "alta"
+    },
+    {
+      "a": "C1",
+      "b": "C14",
+      "motivo": "Mesma golpista 'Patrícia' do setor de prevenção a fraudes",
+      "confianca": "media"
+    }
+  ],
+  "grupos": {
+    "C1": "grupo_1",
+    "C2": "caso_novo",
+    "C5": "grupo_2",
+    "C6": "caso_novo",
+    "C7": "caso_novo",
+    "C8": "grupo_1",
+    "C9": "caso_novo",
+    "C10": "caso_novo",
+    "C11": "caso_novo",
+    "C12": "caso_novo",
+    "C13": "grupo_2",
+    "C14": "grupo_1",
+    "C15": "caso_novo",
+    "C17": "grupo_3",
+    "C18": "grupo_3"
+  }
+}

@@ -73,7 +73,10 @@ def chamar_gemini(cliente, relatos):
     resposta = cliente.models.generate_content(
         model=MODELO,
         contents=PROMPT + texto_relatos,
-        config=types.GenerateContentConfig(response_mime_type="application/json"),
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0,  # resposta o mais repetível possível (decidido antes de ver o gabarito)
+        ),
     )
     return json.loads(resposta.text)
 
