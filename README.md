@@ -97,6 +97,25 @@ As métricas são calculadas por pares de relatos (precisão, revocação e F1),
 
 Os números são de dados sintéticos com traços plantados pelo próprio time, então são otimistas. O relato real é mais bagunçado, e é isso que o piloto precisa medir. Ponto fraco conhecido: o falso parente (B) quase não deixa infraestrutura e fica partido.
 
+## Verifique você mesmo
+
+O teste com relatos escritos à mão (o "kit do dia") foi feito para que ninguém, nem o time, pudesse ajustar o resultado. O gabarito (qual relato é de qual quadrilha) foi sorteado por código e lacrado: só o hash sha256 dele entrou no git, no commit `cec1c57` (28/11, 11:43), **antes** de existir qualquer relato escrito à mão. Os relatos foram escritos por pessoas do time a partir de cartões, sem ver o gabarito. O gabarito nunca é enviado ao LLM.
+
+Para conferir:
+
+```bash
+git log --format="%h %ad %s" -- dados/kit_dia/gabarito.sha256 dados/kit_dia/relatos/
+#   o commit do gabarito.sha256 (cec1c57) vem antes dos commits dos relatos
+
+sha256sum dados/kit_dia/gabarito.json            # depois que o lacre for aberto
+#   tem de bater com o conteúdo de dados/kit_dia/gabarito.sha256
+
+.venv/bin/python -m dados.kit_dia.avaliar_kit
+#   confere o lacre e mede o Cooper contra a busca sem IA
+```
+
+No Windows (PowerShell): `Get-FileHash dados\kit_dia\gabarito.json` no lugar do `sha256sum` (o hash sai em maiúsculas; compare sem diferenciar), e `.venv\Scripts\python` no lugar de `.venv/bin/python`.
+
 ## Estrutura
 
 ```
