@@ -1,0 +1,352 @@
+{
+  "modo": "completo",
+  "numeros": {
+    "relatos": 60,
+    "grupos": 4,
+    "prejuizo_agrupado": 72200.0,
+    "pct_ligados": 73.3,
+    "fonte": "60 relatos de teste, dados sintéticos"
+  },
+  "grupos": [
+    {
+      "id": "G-01",
+      "rotulo": "Falsa central — Ricardo Menezes",
+      "n_relatos": 12,
+      "prejuizo": 31400.0,
+      "confianca": "alta",
+      "roteiro_tipo": "falsa_central"
+    },
+    {
+      "id": "G-02",
+      "rotulo": "Loja falsa — Bruna",
+      "n_relatos": 12,
+      "prejuizo": 7800.0,
+      "confianca": "alta",
+      "roteiro_tipo": "loja_falsa"
+    },
+    {
+      "id": "G-03",
+      "rotulo": "Falsa central — Dra. Patrícia Albuquerque",
+      "n_relatos": 11,
+      "prejuizo": 27900.0,
+      "confianca": "media",
+      "roteiro_tipo": "falsa_central"
+    },
+    {
+      "id": "G-04",
+      "rotulo": "Falso parente — Sandro",
+      "n_relatos": 6,
+      "prejuizo": 5100.0,
+      "confianca": "baixa",
+      "roteiro_tipo": "falso_parente"
+    }
+  ],
+  "nos": [
+    {
+      "id": "R-001",
+      "tipo": "relato",
+      "rotulo": "R-001",
+      "grupo_id": "G-01",
+      "x": 230.0,
+      "y": 150.0
+    },
+    {
+      "id": "R-002",
+      "tipo": "relato",
+      "rotulo": "R-002",
+      "grupo_id": "G-01",
+      "x": 150.0,
+      "y": 230.0
+    },
+    {
+      "id": "R-003",
+      "tipo": "relato",
+      "rotulo": "R-003",
+      "grupo_id": "G-01",
+      "x": 70.0,
+      "y": 150.0
+    },
+    {
+      "id": "R-004",
+      "tipo": "relato",
+      "rotulo": "R-004",
+      "grupo_id": "G-01",
+      "x": 149.99999999999997,
+      "y": 70.0
+    },
+    {
+      "id": "chave:G-01",
+      "tipo": "chave",
+      "rotulo": "11999998888",
+      "grupo_id": "G-01",
+      "x": 150.0,
+      "y": 150.0
+    },
+    {
+      "id": "R-005",
+      "tipo": "relato",
+      "rotulo": "R-005",
+      "grupo_id": "G-02",
+      "x": 530.0,
+      "y": 150.0
+    },
+    {
+      "id": "R-006",
+      "tipo": "relato",
+      "rotulo": "R-006",
+      "grupo_id": "G-02",
+      "x": 450.0,
+      "y": 230.0
+    },
+    {
+      "id": "R-007",
+      "tipo": "relato",
+      "rotulo": "R-007",
+      "grupo_id": "G-02",
+      "x": 370.0,
+      "y": 150.0
+    },
+    {
+      "id": "R-008",
+      "tipo": "relato",
+      "rotulo": "R-008",
+      "grupo_id": "G-02",
+      "x": 450.0,
+      "y": 70.0
+    },
+    {
+      "id": "chave:G-02",
+      "tipo": "chave",
+      "rotulo": "11999998888",
+      "grupo_id": "G-02",
+      "x": 450.0,
+      "y": 150.0
+    },
+    {
+      "id": "R-009",
+      "tipo": "relato",
+      "rotulo": "R-009",
+      "grupo_id": "G-03",
+      "x": 230.0,
+      "y": 450.0
+    },
+    {
+      "id": "R-010",
+      "tipo": "relato",
+      "rotulo": "R-010",
+      "grupo_id": "G-03",
+      "x": 150.0,
+      "y": 530.0
+    },
+    {
+      "id": "R-011",
+      "tipo": "relato",
+      "rotulo": "R-011",
+      "grupo_id": "G-03",
+      "x": 70.0,
+      "y": 450.0
+    },
+    {
+      "id": "R-012",
+      "tipo": "relato",
+      "rotulo": "R-012",
+      "grupo_id": "G-03",
+      "x": 149.99999999999997,
+      "y": 370.0
+    },
+    {
+      "id": "chave:G-03",
+      "tipo": "chave",
+      "rotulo": "11999998888",
+      "grupo_id": "G-03",
+      "x": 150.0,
+      "y": 450.0
+    },
+    {
+      "id": "R-013",
+      "tipo": "relato",
+      "rotulo": "R-013",
+      "grupo_id": "G-04",
+      "x": 530.0,
+      "y": 450.0
+    },
+    {
+      "id": "R-014",
+      "tipo": "relato",
+      "rotulo": "R-014",
+      "grupo_id": "G-04",
+      "x": 450.0,
+      "y": 530.0
+    },
+    {
+      "id": "R-015",
+      "tipo": "relato",
+      "rotulo": "R-015",
+      "grupo_id": "G-04",
+      "x": 370.0,
+      "y": 450.0
+    },
+    {
+      "id": "R-016",
+      "tipo": "relato",
+      "rotulo": "R-016",
+      "grupo_id": "G-04",
+      "x": 450.0,
+      "y": 370.0
+    },
+    {
+      "id": "chave:G-04",
+      "tipo": "chave",
+      "rotulo": "11999998888",
+      "grupo_id": "G-04",
+      "x": 450.0,
+      "y": 450.0
+    },
+    {
+      "id": "R-017",
+      "tipo": "relato",
+      "rotulo": "R-017",
+      "grupo_id": null,
+      "x": 650.0,
+      "y": 100.0
+    },
+    {
+      "id": "R-018",
+      "tipo": "relato",
+      "rotulo": "R-018",
+      "grupo_id": null,
+      "x": 650.0,
+      "y": 220.0
+    },
+    {
+      "id": "R-019",
+      "tipo": "relato",
+      "rotulo": "R-019",
+      "grupo_id": null,
+      "x": 650.0,
+      "y": 340.0
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "R-001",
+      "destino": "chave:G-01",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-002",
+      "destino": "chave:G-01",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-003",
+      "destino": "chave:G-01",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-004",
+      "destino": "chave:G-01",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-001",
+      "destino": "R-004",
+      "tipo": "traco",
+      "confianca": "media"
+    },
+    {
+      "origem": "R-005",
+      "destino": "chave:G-02",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-006",
+      "destino": "chave:G-02",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-007",
+      "destino": "chave:G-02",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-008",
+      "destino": "chave:G-02",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-005",
+      "destino": "R-008",
+      "tipo": "traco",
+      "confianca": "media"
+    },
+    {
+      "origem": "R-009",
+      "destino": "chave:G-03",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-010",
+      "destino": "chave:G-03",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-011",
+      "destino": "chave:G-03",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-012",
+      "destino": "chave:G-03",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-009",
+      "destino": "R-012",
+      "tipo": "traco",
+      "confianca": "media"
+    },
+    {
+      "origem": "R-013",
+      "destino": "chave:G-04",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-014",
+      "destino": "chave:G-04",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-015",
+      "destino": "chave:G-04",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-016",
+      "destino": "chave:G-04",
+      "tipo": "chave",
+      "confianca": "alta"
+    },
+    {
+      "origem": "R-013",
+      "destino": "R-016",
+      "tipo": "traco",
+      "confianca": "media"
+    }
+  ]
+}

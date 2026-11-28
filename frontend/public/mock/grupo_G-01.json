@@ -1,0 +1,200 @@
+{
+  "grupo": {
+    "id": "G-01",
+    "rotulo": "Falsa central — Ricardo Menezes",
+    "n_relatos": 12,
+    "prejuizo": 31400.0,
+    "confianca": "alta",
+    "roteiro_tipo": "falsa_central"
+  },
+  "relatos": [
+    {
+      "relato": {
+        "id": "R-001",
+        "data": "2026-10-14",
+        "municipio": "Campinas",
+        "uf": "SP",
+        "valor": 2300.0,
+        "banco_vitima": "Caixa",
+        "idade_vitima": 67,
+        "texto": "Recebi uma ligação de um tal Ricardo Menezes dizendo ser da central do meu banco. Ele disse que minha conta seria bloqueada em 30 minutos e passou o protocolo SEG-482913. Pediu para eu ligar de volta no (11) 9 9999-8888 e fazer um Pix de R$ 2.300 para a chave jose.silva@gmail.com, titular José Carlos da Silva, no Banco Inter."
+      },
+      "extracao": {
+        "relato_id": "R-001",
+        "chaves_pix": [
+          {
+            "tipo": "email",
+            "valor": "jose.silva@gmail.com",
+            "evidencia": "Pix de R$ 2.300 para a chave jose.silva@gmail.com"
+          }
+        ],
+        "telefones_golpista": [
+          {
+            "valor": "(11) 9 9999-8888",
+            "evidencia": "ligar de volta no (11) 9 9999-8888"
+          }
+        ],
+        "nome_recebedor": {
+          "valor": "José Carlos da Silva",
+          "evidencia": "titular José Carlos da Silva"
+        },
+        "banco_destino": {
+          "valor": "Banco Inter",
+          "evidencia": "titular José Carlos da Silva, no Banco Inter"
+        },
+        "valor_total": {
+          "valor": "2300",
+          "evidencia": "Pix de R$ 2.300"
+        },
+        "data_fato": null,
+        "canal": {
+          "valor": "ligacao",
+          "evidencia": "Recebi uma ligação"
+        },
+        "roteiro_tipo": {
+          "valor": "falsa_central",
+          "evidencia": "dizendo ser da central do meu banco"
+        },
+        "roteiro_resumo": {
+          "valor": "Falso atendente ameaça bloqueio e pede Pix para 'proteger' a conta",
+          "evidencia": null
+        },
+        "sinais": [
+          {
+            "valor": "urgência",
+            "evidencia": "seria bloqueada em 30 minutos"
+          }
+        ],
+        "assinatura": {
+          "nome_atendente": {
+            "valor": "Ricardo Menezes",
+            "evidencia": "um tal Ricardo Menezes"
+          },
+          "protocolo": {
+            "valor": "SEG-482913",
+            "evidencia": "protocolo SEG-482913"
+          },
+          "link_perfil": null,
+          "telefone_contato": {
+            "valor": "(11) 9 9999-8888",
+            "evidencia": "ligar de volta no (11) 9 9999-8888"
+          },
+          "frase_tipica": {
+            "valor": "conta bloqueada em 30 minutos",
+            "evidencia": "seria bloqueada em 30 minutos"
+          }
+        },
+        "revisar": false
+      }
+    },
+    {
+      "relato": {
+        "id": "R-002",
+        "data": "2026-10-14",
+        "municipio": "Campinas",
+        "uf": "SP",
+        "valor": 2300.0,
+        "banco_vitima": "Caixa",
+        "idade_vitima": 67,
+        "texto": "Recebi uma ligação de um tal Ricardo Menezes dizendo ser da central do meu banco. Ele disse que minha conta seria bloqueada em 30 minutos e passou o protocolo SEG-482913. Pediu para eu ligar de volta no (11) 9 9999-8888 e fazer um Pix de R$ 2.300 para a chave jose.silva@gmail.com, titular José Carlos da Silva, no Banco Inter."
+      },
+      "extracao": {
+        "relato_id": "R-002",
+        "chaves_pix": [
+          {
+            "tipo": "email",
+            "valor": "jose.silva@gmail.com",
+            "evidencia": "Pix de R$ 2.300 para a chave jose.silva@gmail.com"
+          }
+        ],
+        "telefones_golpista": [
+          {
+            "valor": "(11) 9 9999-8888",
+            "evidencia": "ligar de volta no (11) 9 9999-8888"
+          }
+        ],
+        "nome_recebedor": {
+          "valor": "José Carlos da Silva",
+          "evidencia": "titular José Carlos da Silva"
+        },
+        "banco_destino": {
+          "valor": "Banco Inter",
+          "evidencia": "titular José Carlos da Silva, no Banco Inter"
+        },
+        "valor_total": {
+          "valor": "2300",
+          "evidencia": "Pix de R$ 2.300"
+        },
+        "data_fato": null,
+        "canal": {
+          "valor": "ligacao",
+          "evidencia": "Recebi uma ligação"
+        },
+        "roteiro_tipo": {
+          "valor": "falsa_central",
+          "evidencia": "dizendo ser da central do meu banco"
+        },
+        "roteiro_resumo": {
+          "valor": "Falso atendente ameaça bloqueio e pede Pix para 'proteger' a conta",
+          "evidencia": null
+        },
+        "sinais": [
+          {
+            "valor": "urgência",
+            "evidencia": "seria bloqueada em 30 minutos"
+          }
+        ],
+        "assinatura": {
+          "nome_atendente": {
+            "valor": "Ricardo Menezes",
+            "evidencia": "um tal Ricardo Menezes"
+          },
+          "protocolo": {
+            "valor": "SEG-482913",
+            "evidencia": "protocolo SEG-482913"
+          },
+          "link_perfil": null,
+          "telefone_contato": {
+            "valor": "(11) 9 9999-8888",
+            "evidencia": "ligar de volta no (11) 9 9999-8888"
+          },
+          "frase_tipica": {
+            "valor": "conta bloqueada em 30 minutos",
+            "evidencia": "seria bloqueada em 30 minutos"
+          }
+        },
+        "revisar": false
+      }
+    }
+  ],
+  "entidades": [
+    {
+      "tipo": "telefone",
+      "valor": "11999998888",
+      "relatos": [
+        "R-001",
+        "R-002"
+      ]
+    },
+    {
+      "tipo": "nome_atendente",
+      "valor": "ricardo menezes",
+      "relatos": [
+        "R-001",
+        "R-002"
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "relato_a": "R-001",
+      "relato_b": "R-002",
+      "tracos": [
+        "telefone_contato: 11999998888",
+        "nome_atendente: ricardo menezes"
+      ],
+      "motivo": "Mesmo telefone de retorno e mesmo nome de atendente, com contas laranja diferentes.",
+      "confianca": "alta"
+    }
+  ]
+}

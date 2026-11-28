@@ -1,0 +1,53 @@
+{
+  "grupo_id": "G-01",
+  "secoes": [
+    {
+      "titulo": "Resumo",
+      "frases": [
+        {
+          "texto": "12 vítimas, R$ 31.400 de prejuízo entre 01/10 e 14/11/2026.",
+          "citacoes": [
+            "R-001",
+            "R-002"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Modus operandi",
+      "frases": [
+        {
+          "texto": "Um falso atendente da central ameaça bloquear a conta em 30 minutos e pede um Pix de 'proteção'.",
+          "citacoes": [
+            "R-001"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Chaves e contas",
+      "frases": [
+        {
+          "texto": "jose.silva@gmail.com recebeu de 5 vítimas.",
+          "citacoes": [
+            "R-001",
+            "R-002"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Próximos passos",
+      "frases": [
+        {
+          "texto": "Revisar o bloqueio cautelar via MED das chaves ativas.",
+          "citacoes": [
+            "R-001"
+          ]
+        }
+      ]
+    }
+  ],
+  "do_cache": true,
+  "gerado_em": "2026-11-28T10:00:00"
+}

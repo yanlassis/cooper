@@ -1,0 +1,26 @@
+{
+  "conjunto": "teste (20%)",
+  "n_relatos": 60,
+  "chave": {
+    "precisao": 1.0,
+    "revocacao": 0.21,
+    "f1": 0.35,
+    "ari": 0.54,
+    "quadrilhas_recuperadas": 0,
+    "quadrilhas_total": 4,
+    "ligacoes_falsas": 0,
+    "isolados_sozinhos": 12,
+    "isolados_total": 12
+  },
+  "completo": {
+    "precisao": 0.98,
+    "revocacao": 0.95,
+    "f1": 0.96,
+    "ari": 0.95,
+    "quadrilhas_recuperadas": 4,
+    "quadrilhas_total": 4,
+    "ligacoes_falsas": 0,
+    "isolados_sozinhos": 12,
+    "isolados_total": 12
+  }
+}

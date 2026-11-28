@@ -1,0 +1,76 @@
+{
+  "relato_id": "R-NOVO-1",
+  "extracao": {
+    "relato_id": "R-NOVO-1",
+    "chaves_pix": [
+      {
+        "tipo": "email",
+        "valor": "jose.silva@gmail.com",
+        "evidencia": "Pix de R$ 2.300 para a chave jose.silva@gmail.com"
+      }
+    ],
+    "telefones_golpista": [
+      {
+        "valor": "(11) 9 9999-8888",
+        "evidencia": "ligar de volta no (11) 9 9999-8888"
+      }
+    ],
+    "nome_recebedor": {
+      "valor": "José Carlos da Silva",
+      "evidencia": "titular José Carlos da Silva"
+    },
+    "banco_destino": {
+      "valor": "Banco Inter",
+      "evidencia": "titular José Carlos da Silva, no Banco Inter"
+    },
+    "valor_total": {
+      "valor": "2300",
+      "evidencia": "Pix de R$ 2.300"
+    },
+    "data_fato": null,
+    "canal": {
+      "valor": "ligacao",
+      "evidencia": "Recebi uma ligação"
+    },
+    "roteiro_tipo": {
+      "valor": "falsa_central",
+      "evidencia": "dizendo ser da central do meu banco"
+    },
+    "roteiro_resumo": {
+      "valor": "Falso atendente ameaça bloqueio e pede Pix para 'proteger' a conta",
+      "evidencia": null
+    },
+    "sinais": [
+      {
+        "valor": "urgência",
+        "evidencia": "seria bloqueada em 30 minutos"
+      }
+    ],
+    "assinatura": {
+      "nome_atendente": {
+        "valor": "Ricardo Menezes",
+        "evidencia": "um tal Ricardo Menezes"
+      },
+      "protocolo": {
+        "valor": "SEG-482913",
+        "evidencia": "protocolo SEG-482913"
+      },
+      "link_perfil": null,
+      "telefone_contato": {
+        "valor": "(11) 9 9999-8888",
+        "evidencia": "ligar de volta no (11) 9 9999-8888"
+      },
+      "frase_tipica": {
+        "valor": "conta bloqueada em 30 minutos",
+        "evidencia": "seria bloqueada em 30 minutos"
+      }
+    },
+    "revisar": false
+  },
+  "grupo_id": "G-01",
+  "motivo": "Mesmo telefone de retorno (11999998888) do grupo G-01.",
+  "confianca": "alta",
+  "tracos": [
+    "telefone_contato: 11999998888"
+  ]
+}

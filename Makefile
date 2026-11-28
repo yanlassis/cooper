@@ -1,7 +1,7 @@
 PY=.venv/bin/python
 
 setup:
-	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
+	(command -v uv >/dev/null && uv venv -q .venv && uv pip install -q -p .venv/bin/python -r requirements.txt) || (python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt)
 	cd frontend && npm install
 
 api:
