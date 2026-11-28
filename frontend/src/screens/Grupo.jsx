@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
-import { Chip, ChipConfianca, ChipLaranja, TextoComEvidencia, TimelineSemanal } from '../components/ui.jsx'
+import { ChipConfianca, ChipLaranja, TextoComEvidencia, TimelineSemanal } from '../components/ui.jsx'
 import { getGrupo, postDossie, brl, dataBR } from '../api.js'
+
+// visão enxuta: poucos itens por bloco, o resto sob demanda
+const N_RELATOS = 4
+const N_LIGACOES = 4
 
 export default function Grupo({ id, voltar }) {
   const [d, setD] = useState(null)
@@ -8,6 +12,7 @@ export default function Grupo({ id, voltar }) {
   const [gerando, setGerando] = useState(false)
   const [sel, setSel] = useState(null)
   const [todos, setTodos] = useState(false)
+  const [todasLig, setTodasLig] = useState(false)
   const [confirmados, setConfirmados] = useState({})
   const refs = useRef({})
 
@@ -16,6 +21,7 @@ export default function Grupo({ id, voltar }) {
     setDossie(null)
     setSel(null)
     setTodos(false)
+    setTodasLig(false)
     getGrupo(id).then(setD)
   }, [id])
 
@@ -27,7 +33,8 @@ export default function Grupo({ id, voltar }) {
 
   if (!d) return <div className="empty">Carregando detalhes da quadrilha…</div>
   const g = d.grupo
-  const relatos = todos ? d.relatos : d.relatos.slice(0, 12)
+  const relatos = todos ? d.relatos : d.relatos.slice(0, N_RELATOS)
+  const ligacoes = todasLig ? d.ligacoes : d.ligacoes.slice(0, N_LIGACOES)
 
   const gerar = async () => {
     setGerando(true)
@@ -39,7 +46,7 @@ export default function Grupo({ id, voltar }) {
   }
 
   const abrirCitacao = (rid) => {
-    if (!d.relatos.slice(0, 12).some((x) => x.id === rid)) {
+    if (!d.relatos.slice(0, N_RELATOS).some((x) => x.id === rid)) {
       setTodos(true)
     }
     setSel(rid)
@@ -54,27 +61,18 @@ export default function Grupo({ id, voltar }) {
           </button>
           <h1 style={{ marginTop: 8 }}>{g.rotulo}</h1>
           <p className="muted">
-            {g.n_relatos} relatos de vítimas · {brl(g.prejuizo)} somados ·{' '}
-            {g.periodo && g.periodo[0] ? `${dataBR(g.periodo[0])} a ${dataBR(g.periodo[1])}` : 'período ativo'} ·{' '}
-            {g.chaves} chaves Pix identificadas
+            {g.n_relatos} relatos · {brl(g.prejuizo)} ·{' '}
+            {g.periodo && g.periodo[0] ? `${dataBR(g.periodo[0])} a ${dataBR(g.periodo[1])}` : 'período ativo'}
           </p>
         </div>
         <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
           <ChipConfianca nivel={g.confianca} />
           <button type="button" className="btn" onClick={gerar} disabled={gerando}>
             {gerando && <span className="spin" />}
-            {dossie ? 'Gerar novo dossiê' : 'Gerar dossiê da quadrilha'}
+            {dossie ? 'Gerar novo dossiê' : 'Gerar dossiê'}
           </button>
         </div>
       </div>
-
-      <nav className="sumario" aria-label="Seções da quadrilha">
-        {d.linha_do_tempo?.length > 0 && <a href="#linha-do-tempo">Linha do tempo</a>}
-        <a href="#pistas">Chaves e pistas</a>
-        <a href="#ligacoes">Ligações ({d.ligacoes.length})</a>
-        <a href="#dossie">Dossiê</a>
-        <a href="#relatos">Relatos ({d.relatos.length})</a>
-      </nav>
 
       {d.linha_do_tempo && d.linha_do_tempo.length > 0 && (
         <div id="linha-do-tempo">
@@ -87,110 +85,94 @@ export default function Grupo({ id, voltar }) {
           <div className="card" id="pistas">
             <div className="card-head">
               <h3>Chaves Pix ({d.entidades.chaves.length})</h3>
-              <span className="muted small">contas que receberam o Pix</span>
             </div>
             <div className="ent">
               {d.entidades.chaves.map((k) => (
                 <div
                   className={`ent-row ${k.status === 'laranja_provavel' ? 'row-alerta' : ''}`}
                   key={k.id || k.valor}
+                  title={k.status === 'laranja_provavel' ? k.motivo || 'Recebeu de várias vítimas em poucos dias' : undefined}
                 >
                   <div>
                     <span className="mono k" title={k.valor}>{k.valor}</span>
                     {k.status === 'laranja_provavel' && (
                       <div className="laranja-aviso">
                         <ChipLaranja />
-                        <span className="small muted">
-                          {k.motivo || 'Recebeu de 3+ vítimas em poucos dias — revisar antes de bloquear'}
-                        </span>
                       </div>
                     )}
                   </div>
                   <span className="muted small nowrap">
-                    {k.tipo} · {k.n_relatos} {k.n_relatos === 1 ? 'relato' : 'relatos'}
+                    {k.n_relatos} {k.n_relatos === 1 ? 'relato' : 'relatos'}
                   </span>
                 </div>
               ))}
             </div>
 
-            <div className="card-head" style={{ marginTop: 24 }}>
-              <h3>Pistas que a quadrilha repete</h3>
-              <span className="muted small">o que liga os relatos além da chave</span>
-            </div>
-            <div className="ent">
-              {d.entidades.tracos.map((t, idx) => (
-                <div className="ent-row" key={(t.tipo || '') + (t.valor || '') + idx}>
-                  <div>
-                    <span className="muted small">{t.tipo}</span>
-                    <br />
-                    <span className="mono">{t.valor}</span>
-                  </div>
-                  <span className={`small ${t.peso >= 1 ? 'tag-infra' : 'muted'}`}>
-                    {t.peso >= 1 ? 'liga sozinha' : 'só reforça'}
-                  </span>
+            {d.entidades.tracos.length > 0 && (
+              <>
+                <div className="card-head" style={{ marginTop: 20 }}>
+                  <h3>Pistas repetidas</h3>
                 </div>
-              ))}
-            </div>
+                <div className="ent">
+                  {d.entidades.tracos.map((t, idx) => (
+                    <div className="ent-row" key={(t.tipo || '') + (t.valor || '') + idx}>
+                      <div>
+                        <span className="muted small">{t.tipo}</span>
+                        <br />
+                        <span className="mono">{t.valor}</span>
+                      </div>
+                      <span className={`small ${t.peso >= 1 ? 'tag-infra' : 'muted'}`}>
+                        {t.peso >= 1 ? 'liga sozinha' : 'só reforça'}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
           </div>
 
           <div className="card" id="ligacoes">
             <div className="card-head">
-              <h3>Ligações entre relatos</h3>
-              <span className="muted small">por que cada relato entrou aqui</span>
+              <h3>Ligações ({d.ligacoes.length})</h3>
             </div>
-            {d.ligacoes.map((l, i) => {
+            {ligacoes.map((l, i) => {
               const k = `${l.de}-${l.para}`
               const isConfirmado = !!confirmados[k]
               return (
                 <div className="lig" key={k + i}>
                   <div className="lig-top">
+                    <span className="muted small mono">
+                      {l.de} → {l.para}
+                    </span>
                     <ChipConfianca nivel={l.confianca} confirmado={isConfirmado} />
-                    {!l.sugestao && !isConfirmado && (
-                      <button
-                        type="button"
-                        className="link small"
-                        onClick={() => setConfirmados({ ...confirmados, [k]: true })}
-                      >
-                        Confirmar ligação
-                      </button>
-                    )}
                   </div>
                   <div className="lig-motivo">{l.motivo}</div>
-                  {l.evidencia && (
-                    <div className="small">
-                      <span className="ev">{l.evidencia}</span>
-                    </div>
+                  {!l.sugestao && !isConfirmado && (
+                    <button
+                      type="button"
+                      className="link small"
+                      onClick={() => setConfirmados({ ...confirmados, [k]: true })}
+                    >
+                      Confirmar ligação
+                    </button>
                   )}
-                  <div className="muted small mono">
-                    {l.de} → {l.para}
-                  </div>
                 </div>
               )
             })}
+            {!todasLig && d.ligacoes.length > N_LIGACOES && (
+              <button type="button" className="link small" onClick={() => setTodasLig(true)} style={{ marginTop: 8 }}>
+                Ver todas as {d.ligacoes.length} ligações
+              </button>
+            )}
           </div>
         </div>
 
         <div className="stack">
-          {!dossie && !gerando && (
-            <div className="card salvia dossie" id="dossie">
-              <div className="card-head">
-                <h2>Dossiê</h2>
-              </div>
-              <p className="muted" style={{ marginBottom: 16 }}>
-                Um resumo da quadrilha para a contestação no MED 2.0 e para a polícia: prejuízo, contas laranja e
-                próximos passos. Cada frase cita os relatos de onde saiu; clique na citação para abrir o relato.
-              </p>
-              <button type="button" className="btn" onClick={gerar}>
-                Gerar dossiê da quadrilha
-              </button>
-            </div>
-          )}
-
           {(dossie || gerando) && (
             <div className="card salvia dossie" id="dossie">
               <div className="card-head">
-                <h2>Dossiê para o MED 2.0 e a polícia</h2>
-                {gerando && <span className="muted small">gerando o dossiê, leva alguns segundos…</span>}
+                <h2>Dossiê</h2>
+                {gerando && <span className="muted small">gerando, leva alguns segundos…</span>}
               </div>
               {dossie &&
                 dossie.secoes.map((s) => (
@@ -222,8 +204,8 @@ export default function Grupo({ id, voltar }) {
           )}
 
           <div className="card-head" style={{ marginBottom: 0 }} id="relatos">
-            <h2>Relatos das vítimas ({d.relatos.length})</h2>
-            <span className="muted small">os trechos marcados são as pistas encontradas</span>
+            <h2>Relatos ({d.relatos.length})</h2>
+            <span className="muted small">trechos marcados = pistas</span>
           </div>
 
           {relatos.map((x) => (
@@ -237,15 +219,12 @@ export default function Grupo({ id, voltar }) {
                 <span className="muted small">
                   {dataBR(x.data)} · {x.municipio || 'Local não informado'} · {brl(x.valor)}
                 </span>
-                {x.idade_vitima && (
-                  <span className="small muted">({x.idade_vitima} anos)</span>
-                )}
               </div>
               <TextoComEvidencia texto={x.texto} evidencias={x.evidencias} />
             </div>
           ))}
 
-          {!todos && d.relatos.length > 12 && (
+          {!todos && d.relatos.length > N_RELATOS && (
             <button
               type="button"
               className="btn ghost"
