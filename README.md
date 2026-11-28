@@ -20,6 +20,14 @@ make api     # API em http://localhost:8000  (docs em /docs)
 make front   # front em http://localhost:5173
 ```
 
+**No Windows** (sem `make`), no PowerShell, a partir da pasta do repositório:
+
+```powershell
+python -m venv .venv; .venv\Scripts\python -m pip install -r requirements.txt; cd frontend; npm install; cd ..
+.venv\Scripts\python -m uvicorn backend.app.main:app --port 8000     # API em http://localhost:8000
+cd frontend; npm run dev                                               # em outro terminal: front em http://localhost:5173
+```
+
 **Modo sem chave:** os relatos reescritos (`dados/relatos.json` e `cache/reescrita/`), as extrações (`cache/extracao/`) e os dossiês (`cache/dossie/`) estão commitados. Sem `.env`, tudo sai do cache.
 
 Para chamar os modelos de novo, copie `.env.example` para `.env` e preencha `GEMINI_API_KEY` (ou `ANTHROPIC_API_KEY` com `S1_LLM=anthropic`).
@@ -31,6 +39,8 @@ make test        # testes (normalização, ligação, métricas)
 make metricas    # os dois modos nos 20% de teste
 .venv/bin/python -m backend.app.metricas --fonte cache   # com a extração real do LLM
 ```
+
+No Windows, troque `make test` por `.venv\Scripts\python -m pytest -q backend/tests` e `.venv/bin/python` por `.venv\Scripts\python`.
 
 ## Como funciona
 
