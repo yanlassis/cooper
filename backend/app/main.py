@@ -1,10 +1,15 @@
-"""API do Cooper. Por enquanto serve mock/ (o front já pode integrar); as rotas reais entram no lugar."""
+"""API do Cooper.
+
+GET /grupos, /grupos/{id} e /metricas já são reais (backend/app/servico.py).
+POST /grupos/{id}/dossie e POST /relatos ainda servem mock/ — P2 liga a extração e o dossiê com LLM.
+"""
 import json
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
+from . import servico
 from .contrato import (Dossie, DetalheGrupo, Metricas, Modo, NovoRelato, RespostaGrupos, RespostaRelato)
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -20,19 +25,20 @@ def _mock(nome: str):
 
 @app.get("/saude")
 def saude():
-    return {"ok": True}
+    return {"ok": True, "extracao": servico.fonte_extracao()}
 
 
 @app.get("/grupos", response_model=RespostaGrupos)
 def grupos(modo: Modo = "completo"):
-    return _mock(f"grupos_{modo}.json")
+    return servico.respostas_grupos(modo)
 
 
 @app.get("/grupos/{grupo_id}", response_model=DetalheGrupo)
 def grupo(grupo_id: str):
-    if grupo_id != "G-01":
-        raise HTTPException(404, "mock só tem G-01")
-    return _mock("grupo_G-01.json")
+    d = servico.detalhe_grupo(grupo_id)
+    if d is None:
+        raise HTTPException(404, f"grupo {grupo_id} não existe")
+    return d
 
 
 @app.post("/grupos/{grupo_id}/dossie", response_model=Dossie)
@@ -47,4 +53,11 @@ def novo_relato(r: NovoRelato):
 
 @app.get("/metricas", response_model=Metricas)
 def metricas():
-    return _mock("metricas.json")
+    return servico.metricas()
+
+
+@app.on_event("startup")
+def aquecer():
+    # calcula os dois modos ao subir (calibração vem de dados/calibracao.json, não é refeita aqui)
+    servico.respostas_grupos("chave")
+    servico.respostas_grupos("completo")
