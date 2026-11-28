@@ -104,6 +104,7 @@ export default function Painel({ abrirGrupo }) {
           <Graph
             nos={dados?.nos}
             arestas={dados?.arestas}
+            grupos={dados?.grupos}
             onGrupo={abrirGrupo}
           />
         )}

@@ -7,71 +7,114 @@ const RISCO = '#d6453d'
 const RISCO_TXT = '#b8322b'
 
 const estilo = [
+  // Caixas suaves de agrupamento (compound nodes)
   {
-    selector: 'node',
+    selector: 'node[tipo = "cluster"]',
     style: {
-      width: 8,
-      height: 8,
-      'background-color': TINTA,
-      'border-width': 0,
-      label: '',
+      shape: 'round-rectangle',
+      'background-color': '#f8fafc',
+      'background-opacity': 0.92,
+      'border-width': 1.2,
+      'border-color': '#dce3ee',
+      padding: 26,
+      label: 'data(rotulo)',
+      color: TINTA,
+      'font-size': 12.5,
+      'font-family': 'Geist, sans-serif',
+      'font-weight': 600,
+      'text-valign': 'top',
+      'text-halign': 'center',
+      'text-margin-y': -10,
+      'text-background-color': '#ffffff',
+      'text-background-opacity': 0.95,
+      'text-background-padding': 4,
+      'text-background-shape': 'roundrectangle',
+      'z-index': 1,
     },
   },
   {
-    selector: 'node[?iso]',
+    selector: 'node[tipo = "cluster"][?isIsoBox]',
     style: {
-      'background-color': RISCO,
+      'background-color': '#fef7f6',
+      'border-color': '#f3ccc8',
+      'border-style': 'dashed',
+      color: RISCO_TXT,
+      'font-weight': 500,
+    },
+  },
+  {
+    selector: 'node[tipo = "cluster"].active-cluster',
+    style: {
+      'background-color': '#f3f6ff',
+      'border-color': COBALTO,
+      'border-width': 1.8,
+      color: COBALTO,
+    },
+  },
+  // Nós de relato (pontos limpos com leve contorno branco)
+  {
+    selector: 'node[tipo = "relato"]',
+    style: {
       width: 9,
       height: 9,
+      'background-color': TINTA,
+      'border-width': 1.5,
+      'border-color': '#ffffff',
+      label: '',
+      'z-index': 10,
     },
   },
+  {
+    selector: 'node[tipo = "relato"][?iso]',
+    style: {
+      'background-color': RISCO,
+      width: 10,
+      height: 10,
+      'border-width': 1.5,
+      'border-color': '#ffffff',
+    },
+  },
+  // Chaves Pix
   {
     selector: 'node[tipo = "chave"]',
     style: {
       width: 15,
       height: 15,
       'background-color': COBALTO,
+      'border-width': 2.5,
+      'border-color': '#ffffff',
+      label: '',
+      'z-index': 15,
     },
   },
+  // Chave com alerta de possível laranja (detalhes no hover para não poluir)
   {
     selector: 'node[status = "laranja_provavel"]',
     style: {
-      width: 20,
-      height: 20,
+      width: 19,
+      height: 19,
       'background-color': RISCO,
-      'border-width': 3,
+      'border-width': 3.5,
       'border-color': '#fde9e7',
-      label: 'data(rotulo)',
-      color: RISCO_TXT,
-      'font-size': 11,
-      'font-family': 'Geist Mono, monospace',
-      'font-weight': 600,
-      'text-valign': 'bottom',
-      'text-margin-y': 6,
-      'text-background-color': '#fff',
-      'text-background-opacity': 0.9,
-      'text-background-padding': 2,
+      label: '',
+      'z-index': 20,
     },
   },
+  // Traços de infraestrutura (telefone / link / perfil)
   {
     selector: 'node[tipo = "telefone"], node[tipo = "traco"]',
     style: {
       shape: 'diamond',
-      width: 22,
-      height: 22,
+      width: 19,
+      height: 19,
       'background-color': COBALTO,
-      label: 'data(rotulo)',
-      color: TINTA,
-      'font-size': 12,
-      'font-family': 'Geist, sans-serif',
-      'font-weight': 500,
-      'text-valign': 'bottom',
-      'text-margin-y': 6,
-      'text-background-color': '#fff',
-      'text-background-opacity': 0.9,
-      'text-background-padding': 3,
+      'border-width': 2,
+      'border-color': '#ffffff',
+      label: '',
+      'z-index': 18,
     },
   },
+  // Relato novo (tela RelatoNovo)
   {
     selector: 'node[?novo]',
     style: {
@@ -83,12 +126,15 @@ const estilo = [
       label: 'data(rotulo)',
       color: TINTA,
       'font-size': 13,
+      'font-family': 'Geist, sans-serif',
       'font-weight': 600,
       'text-valign': 'top',
       'text-margin-y': -8,
-      'text-background-color': '#fff',
-      'text-background-opacity': 0.95,
-      'text-background-padding': 3,
+      'text-background-color': '#ffffff',
+      'text-background-opacity': 0.96,
+      'text-background-padding': 4,
+      'text-background-shape': 'roundrectangle',
+      'z-index': 30,
     },
   },
   {
@@ -98,13 +144,15 @@ const estilo = [
       'border-color': '#f6c2bd',
     },
   },
+  // Arestas sutis em repouso para leitura limpa
   {
     selector: 'edge',
     style: {
-      width: 1.2,
-      'line-color': '#b4bdcb',
+      width: 1,
+      'line-color': '#9aa8bc',
       'curve-style': 'straight',
-      opacity: 0.75,
+      opacity: 0.34,
+      'z-index': 5,
     },
   },
   {
@@ -113,38 +161,299 @@ const estilo = [
       'line-style': 'dashed',
       'line-dash-pattern': [5, 4],
       'line-color': COBALTO,
-      width: 1.8,
-      opacity: 0.9,
+      width: 1.5,
+      opacity: 0.62,
     },
   },
   {
     selector: 'edge[confianca = "baixa"]',
     style: {
-      opacity: 0.35,
+      opacity: 0.25,
       'line-style': 'dashed',
     },
   },
+  // Estados interativos (spotlight no hover)
   {
-    selector: '.highlighted',
+    selector: '.dim',
     style: {
-      'border-width': 3,
-      'border-color': COBALTO,
+      opacity: 0.14,
     },
   },
   {
-    selector: '.fade',
+    selector: 'edge.active-edge',
     style: {
-      opacity: 0.15,
+      opacity: 0.95,
+      width: 2,
+      'line-color': COBALTO,
+      'z-index': 25,
+    },
+  },
+  {
+    selector: 'node.active-node',
+    style: {
+      'border-width': 3,
+      'border-color': COBALTO,
+      'z-index': 28,
     },
   },
 ]
 
-export default function Graph({ nos, arestas, onGrupo, mini = false }) {
+function shortLabel(text, max = 30) {
+  if (!text) return ''
+  return text.length > max ? text.slice(0, max - 1) + '…' : text
+}
+
+/**
+ * Calcula um layout radial/concêntrico limpo por cluster + zona organizada de isolados,
+ * ordenando relatos pelo ângulo do seu hub para evitar cruzamentos de arestas.
+ */
+function buildCleanElements(nos = [], arestas = [], grupos = []) {
+  const gruposById = new Map((grupos || []).map((g) => [g.id, g]))
+  const clusterMap = new Map()
+  const isolados = []
+  let novoNode = null
+
+  nos.forEach((n) => {
+    const gid = n.grupo || n.grupo_id || null
+    if (n.novo) {
+      novoNode = { ...n, gid }
+      return
+    }
+    if (!gid) {
+      isolados.push(n)
+      return
+    }
+    if (!clusterMap.has(gid)) {
+      clusterMap.set(gid, { hubs: [], relatos: [] })
+    }
+    const bucket = clusterMap.get(gid)
+    if (n.tipo === 'relato') bucket.relatos.push(n)
+    else bucket.hubs.push(n)
+  })
+
+  // Ordena clusters do maior para o menor para destacar as quadrilhas principais
+  const clusterIds = Array.from(clusterMap.keys()).sort((a, b) => {
+    const ca = clusterMap.get(a)
+    const cb = clusterMap.get(b)
+    return cb.relatos.length - ca.relatos.length
+  })
+
+  const manySmall = clusterIds.length > 6
+  const cols = manySmall
+    ? Math.ceil(Math.sqrt(clusterIds.length))
+    : Math.min(Math.max(clusterIds.length, 1), clusterIds.length <= 4 ? 2 : 3)
+  const cellW = manySmall ? 240 : 370
+  const cellH = manySmall ? 220 : 320
+
+  // Mapa de adjacência para agrupar relatos junto à chave/hub correspondente
+  const adj = new Map()
+  ;(arestas || []).forEach((e) => {
+    const a = e.de || e.origem
+    const b = e.para || e.destino
+    if (!adj.has(a)) adj.set(a, [])
+    if (!adj.has(b)) adj.set(b, [])
+    adj.get(a).push(b)
+    adj.get(b).push(a)
+  })
+
+  const positionedNodes = []
+  const parentNodes = []
+  const clusterCenters = new Map()
+
+  clusterIds.forEach((gid, idx) => {
+    const { hubs, relatos } = clusterMap.get(gid)
+    const cx = (idx % cols) * cellW + cellW / 2
+    const cy = Math.floor(idx / cols) * cellH + cellH / 2
+    clusterCenters.set(gid, { cx, cy })
+
+    const gMeta = gruposById.get(gid)
+    const parentId = `cluster:${gid}`
+    const tituloBase = gMeta?.rotulo || `Grupo ${gid}`
+    const rotulo = manySmall
+      ? `${shortLabel(tituloBase, 20)} (${relatos.length})`
+      : `${shortLabel(tituloBase, 34)} · ${gMeta?.n_relatos ?? relatos.length} relatos`
+
+    parentNodes.push({
+      group: 'nodes',
+      data: {
+        id: parentId,
+        tipo: 'cluster',
+        grupo: gid,
+        rotulo,
+        nRelatos: gMeta?.n_relatos ?? relatos.length,
+        prejuizo: gMeta?.prejuizo ?? null,
+        isIsoBox: false,
+      },
+    })
+
+    // 1. Posiciona infraestrutura no miolo e chaves Pix num anel interno uniforme
+    const infra = hubs.filter((h) => h.tipo === 'telefone' || h.tipo === 'traco')
+    const chaves = hubs.filter((h) => h.tipo !== 'telefone' && h.tipo !== 'traco')
+    const hubAngle = new Map()
+
+    infra.forEach((h, i) => {
+      const r = infra.length === 1 ? 0 : 22
+      const ang = (i / Math.max(infra.length, 1)) * 2 * Math.PI - Math.PI / 2
+      hubAngle.set(h.id, ang)
+      positionedNodes.push({
+        group: 'nodes',
+        data: {
+          id: h.id,
+          parent: parentId,
+          tipo: h.tipo,
+          grupo: gid,
+          rotulo: h.rotulo || '',
+          status: h.status || null,
+          iso: false,
+          novo: false,
+        },
+        position: { x: cx + Math.cos(ang) * r, y: cy + Math.sin(ang) * r },
+      })
+    })
+
+    const chaveR = chaves.length === 0 ? 0 : chaves.length === 1 && infra.length === 0 ? 0 : manySmall ? 30 : 46
+    chaves.forEach((h, i) => {
+      const ang = (i / Math.max(chaves.length, 1)) * 2 * Math.PI - Math.PI / 2
+      hubAngle.set(h.id, ang)
+      positionedNodes.push({
+        group: 'nodes',
+        data: {
+          id: h.id,
+          parent: parentId,
+          tipo: h.tipo,
+          grupo: gid,
+          rotulo: h.rotulo || '',
+          status: h.status || null,
+          iso: false,
+          novo: false,
+        },
+        position: { x: cx + Math.cos(ang) * chaveR, y: cy + Math.sin(ang) * chaveR },
+      })
+    })
+
+    // 2. Ordena relatos pelo ângulo do hub conectado (evita cruzamento de linhas)
+    const sortedRelatos = [...relatos].sort((a, b) => {
+      const ha = (adj.get(a.id) || []).find((nb) => hubAngle.has(nb))
+      const hb = (adj.get(b.id) || []).find((nb) => hubAngle.has(nb))
+      const aa = ha != null ? hubAngle.get(ha) : 99
+      const ab = hb != null ? hubAngle.get(hb) : 99
+      return aa - ab || a.id.localeCompare(b.id)
+    })
+
+    const maxPerRing = manySmall ? 14 : 26
+    const baseOuterR = manySmall ? 64 : Math.max(92, chaveR + 52)
+    sortedRelatos.forEach((rNode, i) => {
+      const ringIdx = Math.floor(i / maxPerRing)
+      const inRingCount =
+        ringIdx === Math.floor((sortedRelatos.length - 1) / maxPerRing)
+          ? sortedRelatos.length - ringIdx * maxPerRing
+          : maxPerRing
+      const posInRing = i % maxPerRing
+      const ang = (posInRing / Math.max(inRingCount, 1)) * 2 * Math.PI - Math.PI / 2 + ringIdx * 0.14
+      const rad = baseOuterR + ringIdx * 22
+      positionedNodes.push({
+        group: 'nodes',
+        data: {
+          id: rNode.id,
+          parent: parentId,
+          tipo: 'relato',
+          grupo: gid,
+          rotulo: rNode.rotulo || rNode.id,
+          status: null,
+          iso: false,
+          novo: false,
+        },
+        position: { x: cx + Math.cos(ang) * rad, y: cy + Math.sin(ang) * rad },
+      })
+    })
+  })
+
+  // 3. Zona organizada para relatos isolados à direita
+  const isoParentId = 'cluster:__isolados__'
+  const isoStartX = cols * cellW + 70
+  const isoStartY = 64
+
+  if (isolados.length > 0 || (novoNode && !novoNode.gid)) {
+    const totalIso = isolados.length + (novoNode && !novoNode.gid ? 1 : 0)
+    parentNodes.push({
+      group: 'nodes',
+      data: {
+        id: isoParentId,
+        tipo: 'cluster',
+        grupo: null,
+        rotulo: `Casos isolados · ${totalIso}`,
+        isIsoBox: true,
+      },
+    })
+
+    const isoCols = Math.min(4, Math.max(2, Math.ceil(Math.sqrt(isolados.length))))
+    const spacing = 32
+    isolados.forEach((n, j) => {
+      positionedNodes.push({
+        group: 'nodes',
+        data: {
+          id: n.id,
+          parent: isoParentId,
+          tipo: 'relato',
+          grupo: null,
+          rotulo: n.rotulo || n.id,
+          status: null,
+          iso: true,
+          novo: false,
+        },
+        position: {
+          x: isoStartX + (j % isoCols) * spacing,
+          y: isoStartY + Math.floor(j / isoCols) * spacing,
+        },
+      })
+    })
+  }
+
+  // 4. Relato novo (se presente na tela RelatoNovo)
+  if (novoNode) {
+    const center = novoNode.gid ? clusterCenters.get(novoNode.gid) : null
+    const pos = center
+      ? { x: center.cx + 115, y: center.cy - 95 }
+      : { x: isoStartX + 48, y: isoStartY - 36 }
+    positionedNodes.push({
+      group: 'nodes',
+      data: {
+        id: novoNode.id,
+        parent: novoNode.gid ? `cluster:${novoNode.gid}` : isoParentId,
+        tipo: 'relato',
+        grupo: novoNode.gid,
+        rotulo: novoNode.rotulo || 'seu relato',
+        status: null,
+        iso: !novoNode.gid,
+        novo: true,
+      },
+      position: pos,
+    })
+  }
+
+  const existentes = new Set(positionedNodes.map((n) => n.data.id))
+  const edges = (arestas || [])
+    .filter((e) => existentes.has(e.de || e.origem) && existentes.has(e.para || e.destino))
+    .map((e, i) => ({
+      group: 'edges',
+      data: {
+        id: `e${i}-${e.de || e.origem}-${e.para || e.destino}`,
+        source: e.de || e.origem,
+        target: e.para || e.destino,
+        tipo: e.tipo,
+        confianca: e.confianca,
+      },
+    }))
+
+  return { parentNodes, positionedNodes, edges }
+}
+
+export default function Graph({ nos, arestas, grupos, onGrupo, mini = false }) {
   const boxRef = useRef(null)
   const cyRef = useRef(null)
   const onGrupoRef = useRef(onGrupo)
   onGrupoRef.current = onGrupo
-  const [hoverNode, setHoverNode] = useState(null)
+  const [hoverInfo, setHoverInfo] = useState(null)
 
   useEffect(() => {
     const cy = cytoscape({
@@ -153,9 +462,10 @@ export default function Graph({ nos, arestas, onGrupo, mini = false }) {
       style: estilo,
       userZoomingEnabled: true,
       userPanningEnabled: true,
-      minZoom: 0.3,
-      maxZoom: 3,
+      minZoom: 0.28,
+      maxZoom: 2.8,
       boxSelectionEnabled: false,
+      autoungrabify: true,
     })
     cyRef.current = cy
 
@@ -170,18 +480,49 @@ export default function Graph({ nos, arestas, onGrupo, mini = false }) {
       if (data.grupo) {
         boxRef.current.style.cursor = 'pointer'
       }
-      setHoverNode({
+
+      // Spotlight elegante: atenua o que não pertence ao grupo/nó focado
+      cy.elements().removeClass('dim active-cluster active-edge active-node')
+      if (data.tipo === 'cluster') {
+        if (data.grupo) {
+          const clusterEles = cy.elements().filter((el) => {
+            const d = el.data()
+            if (el.isNode()) return d.grupo === data.grupo
+            return el.source().data('grupo') === data.grupo && el.target().data('grupo') === data.grupo
+          })
+          cy.elements().not(clusterEles).addClass('dim')
+          node.addClass('active-cluster')
+          clusterEles.edges().addClass('active-edge')
+        }
+      } else if (data.grupo) {
+        const gid = data.grupo
+        const clusterNode = cy.getElementById(`cluster:${gid}`)
+        const neighborhood = node.closedNeighborhood()
+        const clusterEles = cy.elements().filter((el) => {
+          const d = el.data()
+          if (el.isNode()) return d.grupo === gid
+          return el.source().data('grupo') === gid && el.target().data('grupo') === gid
+        })
+        cy.elements().not(clusterEles).addClass('dim')
+        if (clusterNode.nonempty()) clusterNode.addClass('active-cluster')
+        node.addClass('active-node')
+        neighborhood.edges().addClass('active-edge')
+      }
+
+      setHoverInfo({
         id: data.id,
         tipo: data.tipo,
         rotulo: data.rotulo,
         grupo: data.grupo,
         status: data.status,
+        isIsoBox: data.isIsoBox,
       })
     })
 
     cy.on('mouseout', 'node', () => {
       boxRef.current.style.cursor = 'default'
-      setHoverNode(null)
+      cy.elements().removeClass('dim active-cluster active-edge active-node')
+      setHoverInfo(null)
     })
 
     const ro = new ResizeObserver(() => cy.resize())
@@ -201,67 +542,46 @@ export default function Graph({ nos, arestas, onGrupo, mini = false }) {
     // Cliques rápidos na alternância: para qualquer animação em curso antes de atualizar
     cy.stop(true)
     cy.elements().stop(true)
+    cy.elements().removeClass('dim active-cluster active-edge active-node')
 
-    const ids = new Set(nos.map((n) => n.id))
+    const { parentNodes, positionedNodes, edges } = buildCleanElements(nos, arestas, grupos)
+
+    // Guarda posições anteriores dos nós folha para animar a reorganização entre modos
+    const oldPos = new Map()
+    cy.nodes().forEach((n) => {
+      if (n.data('tipo') !== 'cluster') {
+        oldPos.set(n.id(), { ...n.position() })
+      }
+    })
+    const primeira = oldPos.size === 0
 
     cy.batch(() => {
-      cy.edges().remove()
-      cy.nodes().filter((n) => !ids.has(n.id())).remove()
-    })
-
-    const primeira = cy.nodes().length === 0
-
-    nos.forEach((n) => {
-      const data = {
-        id: n.id,
-        tipo: n.tipo,
-        grupo: n.grupo || n.grupo_id || null,
-        rotulo: n.rotulo || '',
-        status: n.status || null,
-        iso: n.tipo === 'relato' && !(n.grupo || n.grupo_id),
-        novo: !!n.novo,
-      }
-      const ex = cy.getElementById(n.id)
-      if (ex.nonempty()) {
-        ex.data(data)
-        if (primeira) {
-          ex.position({ x: n.x, y: n.y })
-        } else {
-          ex.animate(
-            { position: { x: n.x, y: n.y } },
-            { duration: 700, easing: 'ease-in-out-cubic' },
-          )
-        }
-      } else {
-        cy.add({ group: 'nodes', data, position: { x: n.x, y: n.y } })
-      }
-    })
-
-    const existentes = new Set(cy.nodes().map((n) => n.id()))
-    cy.add(
-      (arestas || [])
-        .filter((e) => existentes.has(e.de) && existentes.has(e.para))
-        .map((e, i) => ({
-          group: 'edges',
-          data: {
-            id: `e${i}-${e.de}-${e.para}`,
-            source: e.de,
-            target: e.para,
-            tipo: e.tipo,
-            confianca: e.confianca,
-          },
+      cy.elements().remove()
+      cy.add(parentNodes)
+      cy.add(
+        positionedNodes.map((n) => ({
+          ...n,
+          position: !primeira && oldPos.has(n.data.id) ? oldPos.get(n.data.id) : n.position,
         })),
-    )
+      )
+      cy.add(edges)
+    })
 
     if (primeira) {
-      cy.fit(undefined, 32)
+      cy.fit(undefined, 36)
     } else {
+      positionedNodes.forEach((n) => {
+        const el = cy.getElementById(n.data.id)
+        if (el.nonempty()) {
+          el.animate({ position: n.position }, { duration: 480, easing: 'ease-in-out-cubic' })
+        }
+      })
       cy.animate(
-        { fit: { eles: cy.elements(), padding: 32 } },
-        { duration: 700, easing: 'ease-in-out-cubic' },
+        { fit: { eles: cy.elements(), padding: 36 } },
+        { duration: 480, easing: 'ease-in-out-cubic' },
       )
     }
-  }, [nos, arestas])
+  }, [nos, arestas, grupos])
 
   const zoomIn = () => {
     const cy = cyRef.current
@@ -275,7 +595,7 @@ export default function Graph({ nos, arestas, onGrupo, mini = false }) {
 
   const fitView = () => {
     const cy = cyRef.current
-    if (cy) cy.animate({ fit: { eles: cy.elements(), padding: 32 } }, { duration: 400 })
+    if (cy) cy.animate({ fit: { eles: cy.elements(), padding: 36 } }, { duration: 350 })
   }
 
   return (
@@ -286,20 +606,27 @@ export default function Graph({ nos, arestas, onGrupo, mini = false }) {
         <button type="button" onClick={zoomOut} title="Afastar">−</button>
         <button type="button" onClick={fitView} title="Enquadrar grafo">⤢</button>
       </div>
-      {hoverNode && (
+      {!hoverInfo && !mini && (
+        <div className="graph-hint">
+          Passe o mouse para destacar um grupo · clique para abrir a investigação
+        </div>
+      )}
+      {hoverInfo && (
         <div className="graph-tooltip">
           <strong>
-            {hoverNode.tipo === 'relato'
-              ? `Relato ${hoverNode.id}`
-              : hoverNode.tipo === 'chave'
-                ? `Chave Pix: ${hoverNode.rotulo || hoverNode.id}`
-                : `Infraestrutura: ${hoverNode.rotulo || hoverNode.id}`}
+            {hoverInfo.tipo === 'cluster'
+              ? hoverInfo.rotulo
+              : hoverInfo.tipo === 'relato'
+                ? `Relato ${hoverInfo.id}`
+                : hoverInfo.tipo === 'chave'
+                  ? `Chave Pix · ${hoverInfo.rotulo || hoverInfo.id}`
+                  : `Infraestrutura · ${hoverInfo.rotulo || hoverInfo.id}`}
           </strong>
-          {hoverNode.status === 'laranja_provavel' && (
-            <span className="tooltip-tag risco">⚠️ Laranja provável</span>
+          {hoverInfo.status === 'laranja_provavel' && (
+            <span className="tooltip-tag risco">Laranja provável</span>
           )}
-          {hoverNode.grupo && (
-            <span className="tooltip-grupo">Grupo {hoverNode.grupo} (clique para abrir)</span>
+          {hoverInfo.grupo && (
+            <span className="tooltip-grupo">Clique para investigar →</span>
           )}
         </div>
       )}
