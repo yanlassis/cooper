@@ -2,6 +2,7 @@
 // com prefers-reduced-motion nada anima e todo conteúdo já aparece no estado final.
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { escapeHtml } from '../../escapeHtml.js'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -182,7 +183,7 @@ export function rolarNumero(el, texto) {
             .split('')
             .map((d) => `<span>${d}</span>`)
             .join('')}</span></span>`
-        : `<span>${c === ' ' ? '&nbsp;' : c}</span>`
+        : `<span>${c === ' ' ? '&nbsp;' : escapeHtml(c)}</span>`
     )
     .join('')
   el.setAttribute('aria-label', texto)
