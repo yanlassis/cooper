@@ -8,3 +8,5 @@ __pycache__
 cache/reescrita
 dados/teste_mao
 dados/kit_dia
+.env.local
+.vercel
