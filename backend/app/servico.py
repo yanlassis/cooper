@@ -25,6 +25,7 @@ import networkx as nx
 
 from .contrato import (Aresta, DetalheGrupo, Entidade, Extracao, GrupoResumo, Ligacao, Metricas, No, NumerosChave,
                        Relato, RelatoNoGrupo, RespostaGrupos)
+from .alertas import laranjas_provaveis
 from .ligar import Agrupamento, agrupar, carregar_params, ligar_relato_novo
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -90,7 +91,7 @@ def _ag(modo: str) -> Agrupamento:
 
 
 def recarregar():
-    for f in (_relatos, _ids, _extracoes, _ag, _layout, metricas):
+    for f in (_relatos, _ids, _extracoes, _ag, _layout, metricas, alertas):
         f.cache_clear()
     _FONTE.clear()
 
@@ -148,9 +149,16 @@ def _layout(modo: str) -> dict[str, tuple[float, float]]:
     return pos
 
 
+@lru_cache(maxsize=2)
+def alertas(modo: str = "completo") -> dict[str, dict]:
+    """chave normalizada (ex.: 'email:x@y.com') → alerta de possível laranja."""
+    return laranjas_provaveis(_ag(modo).pistas, _relatos())
+
+
 def respostas_grupos(modo: str = "completo") -> RespostaGrupos:
     ag = _ag(modo)
     pos = _layout(modo)
+    al = alertas(modo)
     nos, arestas = [], []
     for r, g in ag.grupo_de.items():
         x, y = pos.get(r, (0, 0))
@@ -167,7 +175,8 @@ def respostas_grupos(modo: str = "completo") -> RespostaGrupos:
                     vistos.add(nid)
                     x, y = pos.get(nid, (0, 0))
                     tipo = "telefone" if v.startswith("telefone:") else "chave"
-                    nos.append(No(id=nid, tipo=tipo, rotulo=v.split(":", 1)[1], grupo_id=g, x=x, y=y))
+                    nos.append(No(id=nid, tipo=tipo, rotulo=v.split(":", 1)[1], grupo_id=g, x=x, y=y,
+                                  status="laranja_provavel" if v in al else None))
                 arestas.append(Aresta(origem=m, destino=nid, tipo="telefone" if v.startswith("telefone:") else "chave",
                                       confianca="alta"))
     for l in ag.ligacoes:
@@ -179,6 +188,7 @@ def respostas_grupos(modo: str = "completo") -> RespostaGrupos:
     numeros = NumerosChave(relatos=n, grupos=len(ag.grupos),
                            prejuizo_agrupado=_prejuizo([r for r, g in ag.grupo_de.items() if g]),
                            pct_ligados=round(100 * ligados / n, 1) if n else 0.0,
+                           laranjas_provaveis=len(al),
                            fonte=f"{n} relatos de {'teste' if CONJUNTO == 'teste' else 'todos'}, dados sintéticos")
     return RespostaGrupos(modo=modo, numeros=numeros, grupos=_resumos(ag), nos=nos, arestas=arestas)
 
@@ -200,8 +210,14 @@ def detalhe_grupo(gid: str, modo: str = "completo") -> Optional[DetalheGrupo]:
                 continue
             for v in vs:
                 ent.setdefault((k, v), []).append(m)
-    entidades = sorted((Entidade(tipo=t, valor=v, relatos=sorted(set(rs))) for (t, v), rs in ent.items()),
-                       key=lambda e: (-len(e.relatos), e.tipo))
+    al = alertas(modo)
+    norm = {v.split(":", 1)[1]: v for m in ms for v in ag.pistas[m].nucleo}
+    entidades = []
+    for (t, v), rs in ent.items():
+        a = al.get(norm.get(v, "")) if t == "chave_pix" else None
+        entidades.append(Entidade(tipo=t, valor=v, relatos=sorted(set(rs)),
+                                  status="laranja_provavel" if a else None, motivo=a["motivo"] if a else None))
+    entidades.sort(key=lambda e: (e.status is None, -len(e.relatos), e.tipo))
     lig = []
     for l in ag.ligacoes:
         if l.a in ms or l.b in ms:

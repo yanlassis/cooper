@@ -13,3 +13,13 @@ A fonte da verdade são os modelos em `backend/app/contrato.py`. Os exemplos fic
 Para regerar os mocks: `.venv/bin/python -m mock.gerar_mock`.
 
 Nó: `tipo` relato (tinta), chave (cobalto), telefone, traco. Aresta `tipo=traco` é tracejada. `grupo_id=null` é isolado (vermelho).
+
+## Alerta de possível laranja (campos opcionais, 28/11 ~10:00)
+
+Regra: chave Pix que recebe de 3 ou mais vítimas em até 7 dias (`backend/app/alertas.py`). Telefone não entra.
+
+- `No.status = "laranja_provavel"` nos nós de chave → cor Risco (#D6453D).
+- `Entidade.status` + `Entidade.motivo` em `GET /grupos/{id}`; as entidades com alerta vêm primeiro.
+- `NumerosChave.laranjas_provaveis`: quantas chaves têm alerta.
+
+O Cooper só aponta, nunca acusa: o texto do motivo sempre termina com "revisar antes de qualquer bloqueio".

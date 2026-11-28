@@ -68,6 +68,7 @@ class No(BaseModel):
     tipo: Literal["relato", "chave", "telefone", "traco"]
     rotulo: str
     grupo_id: Optional[str] = None            # null = isolado
+    status: Optional[Literal["laranja_provavel"]] = None   # chave com alerta (cor Risco)
     x: float = 0.0                            # posição calculada no backend
     y: float = 0.0
 
@@ -93,6 +94,7 @@ class NumerosChave(BaseModel):
     grupos: int
     prejuizo_agrupado: float
     pct_ligados: float            # 0..100
+    laranjas_provaveis: int = 0   # chaves com alerta
     fonte: str = "dados sintéticos"
 
 
@@ -117,6 +119,8 @@ class Entidade(BaseModel):
     tipo: str                     # chave_pix | telefone | nome_atendente | protocolo | link_perfil ...
     valor: str                    # normalizado
     relatos: list[str]
+    status: Optional[Literal["laranja_provavel"]] = None   # alerta: muitas vítimas em poucos dias
+    motivo: Optional[str] = None
 
 
 class RelatoNoGrupo(BaseModel):

@@ -169,12 +169,24 @@
   ],
   "entidades": [
     {
+      "tipo": "chave_pix",
+      "valor": "jose.silva@gmail.com",
+      "relatos": [
+        "R-001",
+        "R-002"
+      ],
+      "status": "laranja_provavel",
+      "motivo": "Recebeu de 3 vítimas em 4 dias (12/11 a 15/11). Possível laranja: revisar antes de qualquer bloqueio."
+    },
+    {
       "tipo": "telefone",
       "valor": "11999998888",
       "relatos": [
         "R-001",
         "R-002"
-      ]
+      ],
+      "status": null,
+      "motivo": null
     },
     {
       "tipo": "nome_atendente",
@@ -182,7 +194,9 @@
       "relatos": [
         "R-001",
         "R-002"
-      ]
+      ],
+      "status": null,
+      "motivo": null
     }
   ],
   "ligacoes": [

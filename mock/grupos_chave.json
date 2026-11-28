@@ -5,6 +5,7 @@
     "grupos": 23,
     "prejuizo_agrupado": 18300.0,
     "pct_ligados": 31.7,
+    "laranjas_provaveis": 1,
     "fonte": "60 relatos de teste, dados sintéticos"
   },
   "grupos": [
@@ -31,6 +32,7 @@
       "tipo": "relato",
       "rotulo": "R-001",
       "grupo_id": "G-01",
+      "status": null,
       "x": 230.0,
       "y": 150.0
     },
@@ -39,6 +41,7 @@
       "tipo": "relato",
       "rotulo": "R-002",
       "grupo_id": "G-01",
+      "status": null,
       "x": 70.0,
       "y": 150.0
     },
@@ -47,6 +50,7 @@
       "tipo": "chave",
       "rotulo": "11999998888",
       "grupo_id": "G-01",
+      "status": "laranja_provavel",
       "x": 150.0,
       "y": 150.0
     },
@@ -55,6 +59,7 @@
       "tipo": "relato",
       "rotulo": "R-003",
       "grupo_id": "G-02",
+      "status": null,
       "x": 530.0,
       "y": 150.0
     },
@@ -63,6 +68,7 @@
       "tipo": "relato",
       "rotulo": "R-004",
       "grupo_id": "G-02",
+      "status": null,
       "x": 370.0,
       "y": 150.0
     },
@@ -71,6 +77,7 @@
       "tipo": "chave",
       "rotulo": "11999998888",
       "grupo_id": "G-02",
+      "status": null,
       "x": 450.0,
       "y": 150.0
     },
@@ -79,6 +86,7 @@
       "tipo": "relato",
       "rotulo": "R-005",
       "grupo_id": "G-03",
+      "status": null,
       "x": 230.0,
       "y": 450.0
     },
@@ -87,6 +95,7 @@
       "tipo": "relato",
       "rotulo": "R-006",
       "grupo_id": "G-03",
+      "status": null,
       "x": 70.0,
       "y": 450.0
     },
@@ -95,6 +104,7 @@
       "tipo": "chave",
       "rotulo": "11999998888",
       "grupo_id": "G-03",
+      "status": null,
       "x": 150.0,
       "y": 450.0
     },
@@ -103,6 +113,7 @@
       "tipo": "relato",
       "rotulo": "R-007",
       "grupo_id": "G-04",
+      "status": null,
       "x": 530.0,
       "y": 450.0
     },
@@ -111,6 +122,7 @@
       "tipo": "relato",
       "rotulo": "R-008",
       "grupo_id": "G-04",
+      "status": null,
       "x": 370.0,
       "y": 450.0
     },
@@ -119,6 +131,7 @@
       "tipo": "chave",
       "rotulo": "11999998888",
       "grupo_id": "G-04",
+      "status": null,
       "x": 450.0,
       "y": 450.0
     },
@@ -127,6 +140,7 @@
       "tipo": "relato",
       "rotulo": "R-009",
       "grupo_id": null,
+      "status": null,
       "x": 650.0,
       "y": 100.0
     },
@@ -135,6 +149,7 @@
       "tipo": "relato",
       "rotulo": "R-010",
       "grupo_id": null,
+      "status": null,
       "x": 650.0,
       "y": 220.0
     },
@@ -143,6 +158,7 @@
       "tipo": "relato",
       "rotulo": "R-011",
       "grupo_id": null,
+      "status": null,
       "x": 650.0,
       "y": 340.0
     }

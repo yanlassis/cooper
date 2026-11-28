@@ -85,3 +85,16 @@ def test_relatos_ao_vivo_com_regex():
     for c in json.loads((RAIZ / "dados" / "ao_vivo.json").read_text()):
         r = servico.ligar_novo(extrair(c["id"], c["texto"]))
         assert (quad.get(r["grupo_id"]) if r["grupo_id"] else None) == c["esperado"], c["id"]
+
+
+def test_alerta_laranja_janela():
+    from types import SimpleNamespace as NS
+    from backend.app.alertas import laranjas_provaveis
+    from backend.app.ligar import Pistas
+    datas = {"R-1": "2026-11-01", "R-2": "2026-11-03", "R-3": "2026-11-07", "R-4": "2026-11-08", "R-5": "2026-11-20"}
+    pistas = {r: Pistas(relato_id=r, nucleo={"email:x@y.com"}) for r in datas}
+    pistas["R-9"] = Pistas(relato_id="R-9", nucleo={"telefone:11999998888"})
+    rel = {r: NS(data=d) for r, d in {**datas, "R-9": "2026-11-01"}.items()}
+    al = laranjas_provaveis(pistas, rel)
+    assert set(al) == {"email:x@y.com"}                   # telefone nunca vira laranja
+    assert al["email:x@y.com"]["vitimas"] == 3           # 01, 03 e 07/11 (7 dias); 08/11 já fica fora
