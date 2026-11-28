@@ -967,3 +967,207 @@ ul.clean li {
   .main { padding: 24px 20px 48px; }
   .stats, .cols, .novo-grid, .mcols { grid-template-columns: 1fr; }
 }
+
+/* ============ Grafo estilo Obsidian + linha de raciocínio ============ */
+.graph-wrap {
+  background: #0b0f19;
+  border-color: #1c2335;
+  box-shadow: 0 10px 40px rgba(6, 10, 20, 0.35);
+}
+.graph-container.obs .graph {
+  background:
+    radial-gradient(1200px 500px at 30% 20%, rgba(111, 134, 255, 0.07), transparent 60%),
+    radial-gradient(900px 500px at 80% 90%, rgba(255, 107, 94, 0.04), transparent 60%),
+    #0b0f19;
+}
+.graph-wrap .legend {
+  background: #0e1320;
+  border-top-color: #1c2335;
+  color: #8d97ad;
+}
+.graph-container.obs .graph-controls {
+  background: rgba(16, 21, 34, 0.85);
+  border-color: #232b40;
+  backdrop-filter: blur(8px);
+}
+.graph-container.obs .graph-controls button { color: #c9d1e3; }
+.graph-container.obs .graph-controls button:hover { background: #1b2236; }
+.graph-container.obs .graph-tooltip {
+  background: rgba(16, 21, 34, 0.92);
+  border: 1px solid #263049;
+  font-family: 'Geist Mono', monospace;
+  font-size: 12px;
+}
+.obs-dica {
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  font-size: 12px;
+  color: #6f7a93;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+.obs-dica::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #6f86ff;
+  box-shadow: 0 0 10px #6f86ff;
+  vertical-align: middle;
+  animation: obs-pulso 1.8s ease-in-out infinite;
+}
+@keyframes obs-pulso { 50% { opacity: 0.3; transform: scale(0.7); } }
+
+/* painel da linha de raciocínio */
+.raciocinio {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  bottom: 14px;
+  width: min(340px, calc(100% - 90px));
+  overflow-y: auto;
+  padding: 16px 16px 14px;
+  border-radius: 14px;
+  background: rgba(13, 17, 28, 0.82);
+  border: 1px solid rgba(143, 162, 255, 0.16);
+  backdrop-filter: blur(12px);
+  color: #dfe4f0;
+  z-index: 12;
+  animation: r-entra 0.35s ease-out;
+}
+@keyframes r-entra { from { opacity: 0; transform: translateX(-12px); } }
+.raciocinio header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+.r-kicker {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8fa2ff;
+  font-weight: 600;
+}
+.r-sub { display: block; font-size: 12px; color: #6f7a93; margin-top: 2px; }
+.r-fechar {
+  background: none;
+  border: 0;
+  color: #6f7a93;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.r-fechar:hover { color: #fff; }
+
+.r-passos { list-style: none; margin: 0; padding: 0; }
+.r-passo {
+  position: relative;
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 12px;
+  padding-bottom: 18px;
+  opacity: 0.18;
+  transform: translateY(6px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+.r-passo.on { opacity: 1; transform: none; }
+/* a linha que liga um passo ao próximo e "enche" quando o passo seguinte acende */
+.r-passo:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 28px;
+  bottom: 2px;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(#8fa2ff, #8fa2ff) top / 100% 0% no-repeat, #232b40;
+  transition: background-size 0.9s ease;
+}
+.r-passo.on:not(.atual)::after { background-size: 100% 100%; }
+.r-marco {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 600 11px 'Geist Mono', monospace;
+  color: #8fa2ff;
+  border: 1.5px solid #34406a;
+  background: #0f1424;
+  transition: all 0.35s ease;
+}
+.r-passo.on .r-marco { border-color: #8fa2ff; }
+.r-passo.atual .r-marco {
+  background: #8fa2ff;
+  color: #0b0f19;
+  box-shadow: 0 0 0 4px rgba(143, 162, 255, 0.18), 0 0 18px rgba(143, 162, 255, 0.6);
+}
+.r-corpo strong { display: block; font-size: 14px; color: #fff; margin-top: 3px; }
+.r-corpo p { margin: 4px 0 0; font-size: 12.5px; line-height: 1.5; color: #9aa4ba; }
+.r-itens { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.r-itens li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(111, 134, 255, 0.08);
+  border: 1px solid rgba(111, 134, 255, 0.18);
+  font-size: 11.5px;
+}
+.r-itens li span { color: #8fa2ff; }
+.r-itens li code { color: #e6eaff; font-family: 'Geist Mono', monospace; word-break: break-all; }
+.r-itens li.risco { background: rgba(255, 107, 94, 0.08); border-color: rgba(255, 107, 94, 0.3); }
+.r-itens li.risco span, .r-itens li em { color: #ff8a80; }
+.r-itens li em { font-style: normal; font-size: 10.5px; margin-left: auto; }
+.r-passo.risco .r-marco { border-color: #ff6b5e; color: #ff8a80; }
+
+.r-passo.fim .r-corpo {
+  padding: 10px 12px;
+  margin-top: -4px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(111, 134, 255, 0.22), rgba(111, 134, 255, 0.05));
+  border: 1px solid rgba(143, 162, 255, 0.35);
+}
+.r-passo.novo .r-corpo {
+  padding: 10px 12px;
+  margin-top: -4px;
+  border-radius: 10px;
+  background: rgba(224, 121, 111, 0.1);
+  border: 1px solid rgba(224, 121, 111, 0.3);
+}
+.r-abrir {
+  margin-top: 10px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #6f86ff;
+  color: #0b0f19;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.r-abrir:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(111, 134, 255, 0.4); }
+.r-refazer {
+  background: none;
+  border: 0;
+  color: #6f7a93;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+}
+.r-refazer:hover { color: #c9d1e3; }
+
+@media (prefers-reduced-motion: reduce) {
+  .r-passo, .r-passo::after, .raciocinio, .obs-dica::before { transition: none; animation: none; }
+}
+.graph-wrap .legend .dot.tinta { background: #c9d1e3; box-shadow: 0 0 6px rgba(201, 209, 227, 0.6); }
+.graph-wrap .legend .dot.cobalto { background: #6f86ff; box-shadow: 0 0 6px #6f86ff; }
