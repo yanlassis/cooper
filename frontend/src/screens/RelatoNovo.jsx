@@ -7,6 +7,7 @@ export default function RelatoNovo({ abrirGrupo }) {
   const [texto, setTexto] = useState('')
   const [res, setRes] = useState(null)
   const [carregando, setCarregando] = useState(false)
+  const [erro, setErro] = useState(null)
   const [base, setBase] = useState(null)
 
   useEffect(() => {
@@ -16,9 +17,13 @@ export default function RelatoNovo({ abrirGrupo }) {
   const enviar = async () => {
     if (!texto.trim()) return
     setCarregando(true)
+    setErro(null)
     try {
       const resp = await postRelato(texto)
       setRes(resp)
+    } catch (e) {
+      setRes(null)
+      setErro(e.name === 'AbortError' ? 'A análise demorou demais. Tente de novo.' : `Não foi possível analisar o relato (${e.message}).`)
     } finally {
       setCarregando(false)
     }
@@ -121,7 +126,9 @@ export default function RelatoNovo({ abrirGrupo }) {
         </div>
 
         <div>
-          {!res && (
+          {erro && <div className="card empty">{erro}</div>}
+
+          {!res && !erro && (
             <div className="card empty">
               O resultado da análise e conexão aparecerá aqui após o envio.
             </div>
@@ -133,6 +140,13 @@ export default function RelatoNovo({ abrirGrupo }) {
                 <h2>{gid ? nomeGrupo || gid : 'Nenhum grupo: caso novo'}</h2>
                 <ChipConfianca nivel={gid ? res.confianca : 'baixa'} />
               </div>
+
+              {res.extracao_por_regras && (
+                <p className="muted small">
+                  Demonstração · extração por regras. O resultado é preliminar: as regras não distinguem o papel de
+                  cada telefone; confirme as pistas antes de agir.
+                </p>
+              )}
 
               <div className="resultado-motivos">
                 <strong>Motivo da classificação:</strong>

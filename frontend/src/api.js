@@ -20,10 +20,11 @@ export function useUsandoMock() {
   )
 }
 
-async function chamar(path, opts, fallback) {
-  if (FORCE_MOCK) return fallback()
+// POST /relatos e o dossiê esperam o LLM (5-6 s a frio na Vercel, que corta em 30 s)
+async function chamar(path, opts, fallback, timeoutMs = 6000) {
+  if (FORCE_MOCK && fallback) return fallback()
   const ctrl = new AbortController()
-  const timer = setTimeout(() => ctrl.abort(), 6000)
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
     const res = await fetch(BASE + path, {
       headers: { 'Content-Type': 'application/json' },
@@ -35,6 +36,7 @@ async function chamar(path, opts, fallback) {
     setMock(false)
     return data
   } catch (e) {
+    if (!fallback) throw e
     console.warn('[cooper] API indisponível, usando dados de demonstração:', path, e.message)
     setMock(true)
     return fallback()
@@ -297,10 +299,14 @@ export const getGrupo = async (id) => {
   return normalizeGrupo(raw)
 }
 
-export const postDossie = (id) => chamar(`/grupos/${id}/dossie`, { method: 'POST' }, () => mock.postDossie(id))
+export const postDossie = (id) => chamar(`/grupos/${id}/dossie`, { method: 'POST' }, () => mock.postDossie(id), 25000)
 
 export const postRelato = async (texto) => {
-  const raw = await chamar('/relatos', { method: 'POST', body: JSON.stringify({ texto }) }, () => mock.postRelato(texto))
+  // Sem fallback para o mock: ele tem respostas prontas para os 5 exemplos e grupos (G-A, G-C...)
+  // que não existem na API; um "Ligado ao grupo" inventado enganaria na demo. Com VITE_USE_MOCK=1
+  // (front sem back) o mock continua valendo.
+  const raw = await chamar('/relatos', { method: 'POST', body: JSON.stringify({ texto }) },
+    FORCE_MOCK ? () => mock.postRelato(texto) : null, 25000)
   return normalizeRelato(raw)
 }
 
