@@ -46,7 +46,7 @@ export default function Grupo({ id, voltar }) {
   }
 
   return (
-    <>
+    <div className="grupo-tela">
       <div className="page-head">
         <div>
           <button type="button" className="link back-btn" onClick={voltar}>
@@ -257,6 +257,6 @@ export default function Grupo({ id, voltar }) {
           )}
         </div>
       </div>
-    </>
+    </div>
   )
 }
