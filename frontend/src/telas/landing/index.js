@@ -13,6 +13,8 @@ const brl = (v) =>
 const pct = (v) => `${Math.round(Number(v) * 100)}%`
 const dec = (v) => Number(v).toFixed(2).replace('.', ',')
 
+const CANAIS = { ligacao: 'ligação', whatsapp: 'WhatsApp', instagram: 'Instagram', site: 'site', sms: 'SMS', telegram: 'Telegram', outro: 'outro' }
+
 let instancia = null
 
 function pistasDaExtracao(ex = {}) {
@@ -20,22 +22,23 @@ function pistasDaExtracao(ex = {}) {
   const add = (rotulo, campo) => campo?.valor && lista.push([rotulo, campo.valor])
   ;(ex.chaves_pix || []).forEach((c) => c?.valor && lista.push(['chave Pix', c.valor]))
   ;(ex.telefones_golpista || []).forEach((c) => add('telefone', c))
-  add('recebedor', ex.nome_recebedor)
-  add('banco', ex.banco_destino)
+  add('titular da conta', ex.nome_recebedor)
+  add('banco de destino', ex.banco_destino)
   add('valor', ex.valor_total)
-  add('canal', ex.canal)
+  if (ex.canal?.valor) lista.push(['canal', CANAIS[ex.canal.valor] || ex.canal.valor])
   add('atendente', ex.assinatura?.nome_atendente)
   add('protocolo', ex.assinatura?.protocolo)
-  add('tel. de retorno', ex.assinatura?.telefone_contato)
-  add('perfil', ex.assinatura?.link_perfil)
+  add('telefone de retorno', ex.assinatura?.telefone_contato)
+  add('perfil ou link', ex.assinatura?.link_perfil)
   return lista
 }
 
 function medidor(confianca) {
   const n = { alta: 3, media: 2, média: 2, baixa: 1 }[String(confianca || '').toLowerCase()] || 0
-  return `<span class="lp-conf" aria-label="confiança ${escapeHtml(confianca || 'indefinida')}">${[0, 1, 2]
+  const rot = { 3: 'confiança alta', 2: 'confiança média', 1: 'confiança baixa' }[n] || 'confiança indefinida'
+  return `<span class="lp-conf" aria-hidden="true">${[0, 1, 2]
     .map((i) => `<i class="${i < n ? '' : 'is-vazio'}"></i>`)
-    .join('')}</span>`
+    .join('')}</span><span class="lp-conf-txt">${rot}</span>`
 }
 
 export async function renderLanding(container, { onAbrirApp }) {
@@ -107,29 +110,32 @@ export async function renderLanding(container, { onAbrirApp }) {
   buscarMetricas()
     .then(({ data, origem }) => {
       const c = data.completo
+      const k = data.chave
       const valores = {
         falsas: String(c.ligacoes_falsas),
-        precisao: pct(c.precisao),
+        quadrilhas: `${c.quadrilhas_recuperadas} de ${c.quadrilhas_total}`,
         revocacao: pct(c.revocacao),
-        ari: dec(c.ari),
-        quadrilhas: `${c.quadrilhas_recuperadas}/${c.quadrilhas_total}`,
+        isolados: `${c.isolados_sozinhos} de ${c.isolados_total}`,
       }
-      $('#lp-fonte').textContent = `${data.conjunto} · dados sintéticos${origem === 'mock' ? ' · amostra offline' : ''}`
-      $('[data-barra-val="chave"]').textContent = pct(data.chave.revocacao)
-      $('[data-barra-val="completo"]').textContent = pct(c.revocacao)
+      $('[data-base="quadrilhas"]').textContent = `só pela chave Pix: ${k.quadrilhas_recuperadas} de ${k.quadrilhas_total}`
+      $('[data-base="revocacao"]').textContent = `só pela chave Pix: ${pct(k.revocacao)}`
+      $('#lp-falsas-txt').textContent =
+        Number(c.ligacoes_falsas) === 0
+          ? 'Nenhuma vítima foi ligada à quadrilha errada. Golpes com o mesmo roteiro, mas de quadrilhas diferentes, continuaram separados.'
+          : 'Ligações que juntaram vítimas de quadrilhas diferentes. Por isso toda ligação passa pela revisão do analista.'
+      $('#lp-fonte').textContent =
+        `Teste com ${data.n_relatos} relatos simulados, separados antes do ajuste. ` +
+        `Índice técnico de agrupamento (ARI): ${dec(c.ari)} com o Cooper, ${dec(k.ari)} só pela chave.` +
+        (origem === 'mock' ? ' Resultados de exemplo: o servidor não respondeu.' : '')
       mov.aoEntrar($('.lp-result__grade'), () => {
-        Object.entries(valores).forEach(([k, v]) => rolarNumero(root.querySelector(`[data-roleta="${k}"]`), v))
-      })
-      mov.aoEntrar($('#lp-compara'), () => {
-        $('[data-barra="chave"]').style.width = pct(data.chave.revocacao)
-        $('[data-barra="completo"]').style.width = pct(c.revocacao)
+        Object.entries(valores).forEach(([chave, v]) => rolarNumero(root.querySelector(`[data-roleta="${chave}"]`), v))
       })
     })
     .catch(() => {
-      $('#lp-fonte').textContent = 'Métricas indisponíveis no momento.'
+      $('#lp-fonte').textContent = 'Não foi possível carregar os resultados agora.'
     })
 
-  // --- teste ao vivo (POST /relatos) ---
+  // --- teste ao vivo (analisa um relato de exemplo na API) ---
   const consoleEl = $('#lp-console')
   const estadoEl = $('#lp-console-estado')
   const casos = root.querySelectorAll('[data-caso]')
@@ -141,20 +147,20 @@ export async function renderLanding(container, { onAbrirApp }) {
         b.classList.toggle('is-ativo', b === btn)
         b.disabled = true
       })
-      estadoEl.textContent = 'enviando…'
+      estadoEl.textContent = 'lendo o relato…'
       estadoEl.className = 'm-chip'
       const resumo = exemplo.texto.length > 230 ? `${exemplo.texto.slice(0, 230)}…` : exemplo.texto
       consoleEl.innerHTML = `
         <p class="lp-console__relato">${escapeHtml(resumo)}</p>
         <div class="lp-varredura" aria-hidden="true"><i></i></div>
-        <p class="lp-console__passo">Extraindo pistas e cruzando infraestrutura…</p>`
+        <p class="lp-console__passo">Lendo o relato e procurando pistas em comum com as quadrilhas conhecidas…</p>`
       const t0 = performance.now()
       try {
         const { data } = await enviarRelato(exemplo.texto)
         const seg = ((performance.now() - t0) / 1000).toFixed(1).replace('.', ',')
         const pistas = pistasDaExtracao(data.extracao)
         const ligado = Boolean(data.grupo_id)
-        estadoEl.textContent = `200 · ${seg} s`
+        estadoEl.textContent = `pronto em ${seg} s`
         estadoEl.className = 'm-chip lp-chip-ok'
         consoleEl.innerHTML = `
           <p class="lp-console__relato">${escapeHtml(resumo)}</p>
@@ -168,18 +174,18 @@ export async function renderLanding(container, { onAbrirApp }) {
           </ul>
           <div class="lp-veredito ${ligado ? 'is-ligado' : ''}" style="--i:${pistas.length}">
             <div class="lp-veredito__topo">
-              <strong>${ligado ? `Ligado ao ${escapeHtml(data.grupo_id)}` : 'Caso novo · nenhuma quadrilha'}</strong>
-              ${medidor(data.confianca)}
+              <strong>${ligado ? `Pertence à quadrilha ${escapeHtml(data.grupo_id)}` : 'Caso novo: nenhuma quadrilha conhecida'}</strong>
+              ${ligado ? medidor(data.confianca) : ''}
             </div>
-            <p>${escapeHtml(data.motivo || 'Sem infraestrutura em comum com os grupos conhecidos.')}</p>
-            <span class="m-chip">${data.extracao_por_regras ? 'extração por regras' : 'extração por LLM'}</span>
+            <p>${ligado ? escapeHtml(data.motivo || '') : 'Nenhuma chave Pix, telefone ou perfil em comum com as quadrilhas conhecidas. O Cooper não força a ligação: o caso segue para análise individual.'}</p>
+            <span class="m-chip">${data.extracao_por_regras ? 'lido por regras (IA indisponível)' : 'lido com IA'}</span>
+            <p class="lp-veredito__nota">Sugestão para revisão do analista, não uma decisão automática.</p>
           </div>`
       } catch (err) {
-        estadoEl.textContent = 'erro'
+        estadoEl.textContent = 'sem resposta'
         estadoEl.className = 'm-chip lp-chip-risco'
-        consoleEl.innerHTML = `<p class="lp-console__vazio">A API não respondeu agora (${escapeHtml(
-          err.message.slice(0, 80)
-        )}). Tente de novo em instantes.</p>`
+        consoleEl.innerHTML =
+          '<p class="lp-console__vazio">Não deu para analisar agora: o servidor não respondeu. Tente de novo em alguns segundos.</p>'
       } finally {
         casos.forEach((b) => (b.disabled = false))
       }

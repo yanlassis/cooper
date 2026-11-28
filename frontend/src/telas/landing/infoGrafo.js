@@ -10,8 +10,8 @@ const dataBr = (d) => (d && /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(0, 10).split(
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9@.]/g, '')
 const corta = (s, n) => (s && s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s || '')
 
-const HUB = { chave: 'Chave Pix', telefone: 'Telefone', traco: 'Traço em comum' }
-const LIGA = { chave: 'mesma chave Pix', telefone: 'mesmo telefone', traco: 'traço em comum' }
+const HUB = { chave: 'Chave Pix em comum', telefone: 'Telefone em comum', traco: 'Pista de reforço' }
+const LIGA = { chave: 'mesma chave Pix', telefone: 'mesmo telefone', traco: 'pista de reforço (nome, frase ou protocolo)' }
 const CONF = { alta: 'confiança alta', media: 'confiança média', baixa: 'confiança baixa' }
 
 export function criarInfoGrafo(el, { fechar }) {
@@ -47,7 +47,8 @@ export function criarInfoGrafo(el, { fechar }) {
     return `
       <dl class="lp-info__dados">
         ${r.valor != null ? `<div><dt>prejuízo</dt><dd>${e(brl(r.valor))}</dd></div>` : ''}
-        ${r.banco_vitima || destino ? `<div><dt>banco</dt><dd>${e(r.banco_vitima || '?')} → ${e(destino || '?')}</dd></div>` : ''}
+        ${r.banco_vitima ? `<div><dt>banco da vítima</dt><dd>${e(r.banco_vitima)}</dd></div>` : ''}
+        ${destino ? `<div><dt>Pix foi para</dt><dd>${e(destino)}</dd></div>` : ''}
         ${lugar || r.data ? `<div><dt>onde</dt><dd>${e([lugar, dataBr(r.data)].filter(Boolean).join(' · '))}</dd></div>` : ''}
       </dl>
       ${resumo ? `<p class="lp-info__texto">${e(corta(resumo, 150))}</p>` : ''}`
@@ -62,12 +63,12 @@ export function criarInfoGrafo(el, { fechar }) {
       const n = info.alvo
       if (!n.grupo_id) {
         return `
-          <p class="lp-info__tipo">Relato · caso isolado</p>
+          <p class="lp-info__tipo">Relato sem quadrilha</p>
           <h3 class="lp-info__tit">${e(n.rotulo || n.id)}</h3>
-          <p class="lp-info__texto">Nenhuma chave, telefone ou traço em comum com outro relato. Fica fora das quadrilhas.</p>`
+          <p class="lp-info__texto">Nenhuma chave Pix, telefone ou perfil em comum com outro relato. O Cooper não força a ligação.</p>`
       }
       return `
-        <p class="lp-info__tipo">Relato</p>
+        <p class="lp-info__tipo">Relato de uma vítima</p>
         <h3 class="lp-info__tit">${e(n.rotulo || n.id)}</h3>
         ${carregando}${linhaRelato(relatoDe(d, n.id))}${rodape}`
     }
@@ -79,7 +80,7 @@ export function criarInfoGrafo(el, { fechar }) {
       return `
         <p class="lp-info__tipo">${e(HUB[n.tipo] || 'Ligação')}</p>
         <h3 class="lp-info__tit lp-info__tit--mono">${e(n.rotulo)}</h3>
-        <p class="lp-info__texto">Liga ${n.grau} ${n.grau === 1 ? 'relato' : 'relatos'}${g ? ` da quadrilha ${e(g.id)}` : ''}.</p>
+        <p class="lp-info__texto">Aparece em ${n.grau} ${n.grau === 1 ? 'relato' : 'relatos'}${g ? ` da quadrilha ${e(g.id)}` : ''}.</p>
         ${laranja ? `<p class="lp-info__alerta">Conta laranja provável${ent?.motivo ? ` · ${e(corta(ent.motivo, 120))}` : ''}</p>` : ''}
         ${carregando}${rodape}`
     }
