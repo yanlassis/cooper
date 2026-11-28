@@ -2,7 +2,7 @@
 
 16:30, 3 min cronometrados + 2 min de perguntas. **Mostrar o produto, não a arquitetura.** Ensaiar duas vezes com cronômetro entre 15:40 e 16:00. Plano B: vídeo da demo aberto no notebook.
 
-Números medidos no dia (`make numeros`, 20% de teste, extração com Gemini 3.5 Flash-Lite). Refazer a medição antes de congelar, às 15:15. `[KIT]` = preencher com `python -m dados.kit_dia.avaliar_kit`.
+Números medidos no dia (`make numeros`, 20% de teste, extração com Gemini 3.5 Flash-Lite). Refazer a medição antes de congelar, às 15:15. Kit do dia medido às 14:10, com o lacre conferido (`dados/kit_dia/`).
 
 ---
 
@@ -19,7 +19,7 @@ Números medidos no dia (`make numeros`, 20% de teste, extração com Gemini 3.5
 1. **Painel, modo "só chave"** (é assim que se cruza hoje):
    > Estes são 60 relatos de golpe. Cruzando pela chave Pix, como o banco faz hoje, viram **11 grupos pequenos**, e **nenhuma quadrilha aparece inteira**.
 2. **Liga "chave + traços"**: o grafo se reorganiza.
-   > Agora o Cooper lê o relato. As mesmas 60 vítimas viram **3 quadrilhas inteiras**, com **R$ 93 mil** de prejuízo agrupado. Elas trocam de laranja toda semana, mas deixam a mesma digital no relato. E, nos dados de teste, nenhuma vítima foi ligada à quadrilha errada: zero ligações falsas. *(Se o `[KIT]` tiver ligação falsa, tirar esta frase.)*
+   > Agora o Cooper lê o relato. As mesmas 60 vítimas viram **3 quadrilhas inteiras**, com **R$ 93 mil** de prejuízo agrupado. Elas trocam de laranja toda semana, mas deixam a mesma digital no relato. E, nos dados de teste, nenhuma vítima foi ligada à quadrilha errada: zero ligações falsas. Nos relatos escritos à mão também: zero.
 3. **Abre "Falsa central — Ricardo Menezes"**: 11 vítimas, R$ 32,8 mil.
    - Mostra a **linha do tempo**: 4 contas laranja diferentes ao longo de 7 semanas, e a mesma quadrilha.
    - Mostra o chip **"laranja provável"**: "recebeu de 3 vítimas em 4 dias. Possível laranja: revisar antes de qualquer bloqueio."
@@ -32,9 +32,11 @@ Números medidos no dia (`make numeros`, 20% de teste, extração com Gemini 3.5
 
 > O LLM extrai as pistas, cada uma com o trecho de onde saiu. O código liga pela chave e pela **infraestrutura que a quadrilha repete**: o telefone de retorno, o perfil, o link. **A gente não confunde o kit com a quadrilha: roteiro, nome e protocolo podem vir de um kit vendido pronto; o que liga é o telefone, o link e o perfil que a quadrilha repete.** O mais difícil foi separar duas falsas centrais que usam o mesmo kit, e o Cooper separou.
 
-Número da IA (escolher um conforme o `[KIT]`):
-- **Bom:** "Em 12 relatos escritos à mão por pessoas que não sabiam de qual quadrilha eram, com o gabarito lacrado antes, o Cooper acertou `[KIT]` de `[KIT]` ligações. A busca sem IA acertou `[KIT]`."
-- **Fraco:** "Nos relatos à mão acertamos `[KIT]` de `[KIT]`. É pouco, e mostra o que o piloto precisa medir. Por isso toda ligação passa pelo analista."
+Número da IA (**usar a versão fraca e honesta**, medida às 14:10):
+> Testamos com 12 relatos escritos à mão pelo time, com o gabarito lacrado por hash antes de os relatos existirem. Cruzando só pela chave, como se faz hoje, dá **2 de 12** ligações. O Cooper achou **4 de 12**, e **nenhuma ligação errada**: as duas iscas, nome parecido sem a mesma infraestrutura, ficaram de fora. É pouco, e mostra o que o piloto precisa medir, que é se as quadrilhas reais repetem esses traços. Por isso toda ligação passa pelo analista.
+
+Se perguntarem por que o Cooper empatou com a busca sem IA nos relatos à mão:
+> Em texto curto e limpo, a regex acha chave e link tão bem quanto o LLM. O LLM ganha quando a pista vem escrita de formas diferentes, como o nome do atendente ou o papel do telefone. Nos 30 relatos conferidos, a regex acertou 0% dos nomes de atendente, e o LLM, 100%. Achamos também um defeito de leitura durante o teste, dois links num campo só. Com ele corrigido, o resultado sobe para 5 de 12, mas o número oficial é o de antes da correção.
 
 ## 2:30–3:00 · Próximos passos
 
@@ -44,7 +46,7 @@ Número da IA (escolher um conforme o `[KIT]`):
 
 ## Números de bolso (para as perguntas)
 
-Número principal para a banca: **0 ligações falsas** (precisão 1,00) nos dados de teste. Atenção: o modo "só chave" também tem 0, então este número mostra que o Cooper **não erra ao juntar**, não que ele junta mais; o ganho está nas quadrilhas inteiras. Quando sair o `[KIT]`, as ligações falsas do kit substituem este número. O ARI fica só para perguntas técnicas.
+Número principal para a banca: **0 ligações falsas** (precisão 1,00) nos dados de teste. Atenção: o modo "só chave" também tem 0, então este número mostra que o Cooper **não erra ao juntar**, não que ele junta mais; o ganho está nas quadrilhas inteiras. No kit do dia, escrito à mão, também foram 0 ligações falsas. O ARI fica só para perguntas técnicas.
 
 | | Só chave (hoje) | Cooper (chave + traços) |
 |---|---|---|
@@ -52,7 +54,7 @@ Número principal para a banca: **0 ligações falsas** (precisão 1,00) nos dad
 | Quadrilhas inteiras | 0 de 4 | 3 de 4 |
 | Ligações falsas | 0 | 0 |
 | Isolados que ficaram sozinhos | 12 de 12 | 12 de 12 |
-| Relatos à mão (kit do dia) | `[KIT]` | `[KIT]` |
+| Relatos à mão (kit do dia), ligações certas | 2 de 12 | **4 de 12**, 0 erradas, 2 de 2 iscas fora |
 
 - **Extração (30 relatos conferidos):** 100% das chaves, telefones, nomes e roteiros, sem nenhum valor inventado.
 - **Sem IA (regex):** acerta 75% das chaves e 0% dos nomes de atendente.

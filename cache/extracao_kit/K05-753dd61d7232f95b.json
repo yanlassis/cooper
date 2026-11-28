@@ -1,0 +1,53 @@
+{
+ "relato_id": "K05",
+ "chaves_pix": [
+  {
+   "tipo": "aleatoria",
+   "valor": "a8ae6b10-4fea-3bf6-7589-dec6ac20fbfc",
+   "evidencia": "a8ae6b10-4fea-3bf6-7589-dec6ac20fbfc"
+  }
+ ],
+ "telefones_golpista": [
+  {
+   "valor": "62984552091",
+   "evidencia": "62) 9 8455-2091"
+  }
+ ],
+ "nome_recebedor": {
+  "valor": "Rogério Batista Cunha",
+  "evidencia": "titular que apareceu foi Rogério Batista Cunha"
+ },
+ "banco_destino": {
+  "valor": "PagBank",
+  "evidencia": "banco PagBank"
+ },
+ "valor_total": {
+  "valor": "R$3.100,26",
+  "evidencia": "R$3.100,26"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "whatsapp",
+  "evidencia": "a conversa para a realização da compra foi toda via WhatsApp"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "Comprei um videogame em um anúncio no Facebook Marketplace, realizei o pagamento e o vendedor sumiu"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima comprou um videogame em um anúncio no Facebook Marketplace, negociou via WhatsApp, realizou o pagamento via Pix para uma chave aleatória em nome de Rogério Batista Cunha no PagBank e o vendedor sumiu.",
+  "evidencia": "Comprei um videogame em um anúncio no Facebook Marketplace, realizei o pagamento e o vendedor sumiu, a conversa para a realização da compra foi toda via WhatsApp no número 62) 9 8455-2091, a conversa corria bem e o anúncio parecia verdadeiro, onome da vendedora era Letícia Santos, porém quando fui realizar o pagamento o  titular que apareceu foi Rogério Batista Cunha, banco PagBank, o pix foi no valor de R$3.100,26\npara a chave aleatória: a8ae6b10-4fea-3bf6-7589-dec6ac20fbfc."
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": {
+   "valor": "Letícia Santos",
+   "evidencia": "onome da vendedora era Letícia Santos"
+  },
+  "protocolo": null,
+  "link_perfil": null,
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

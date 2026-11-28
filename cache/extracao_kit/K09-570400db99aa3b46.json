@@ -1,0 +1,53 @@
+{
+ "relato_id": "K09",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "057.423.390-80",
+   "evidencia": "pix de chave 057.423.390-80"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Fábio Teixeira",
+  "evidencia": "titular de banco Fábio Teixeira"
+ },
+ "banco_destino": {
+  "valor": "Neon",
+  "evidencia": "banco Neon"
+ },
+ "valor_total": {
+  "valor": "R$ 782,38",
+  "evidencia": "R$ 782,38"
+ },
+ "data_fato": null,
+ "canal": {
+  "valor": "site",
+  "evidencia": "uma oferta no site megaofertascelulares.com.br"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vi uma oferta no site megaofertascelulares.com.br, que estava com uma promoção muito boa e falava que eram as ultimas unidades, então resolvi pagar no pix... e apos eu realizar o envio de R$ 782,38, o produto não chegou e não me responderam mais."
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima comprou um produto em um site falso de ofertas e pagou via Pix, mas o produto não foi entregue.",
+  "evidencia": "vi uma oferta no site megaofertascelulares.com.br, que estava com uma promoção muito boa... resolvi pagar no pix... e apos eu realizar o envio de R$ 782,38, o produto não chegou e não me responderam mais."
+ },
+ "sinais": [
+  {
+   "valor": "urgência",
+   "evidencia": "ultimas unidades"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "megaofertascelulares.com.br",
+   "evidencia": "site megaofertascelulares.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

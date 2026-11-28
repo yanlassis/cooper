@@ -88,6 +88,27 @@ Ruído planejado:
 
 O split 80/20 é estratificado por quadrilha (`dados/split.json`). As métricas mostradas são as dos 20% de teste.
 
+## Teste com relatos escritos à mão (kit do dia)
+
+É o teste que vale, porque os traços dos dados sintéticos foram plantados pelo próprio time.
+
+1. **11:43:** `dados/kit_dia/gerar_kit.py` sorteou por código 12 cartões de caso (3 quadrilhas novas, de 4, 3 e 3 cartões, e 2 isolados com isca) e o gabarito. **Só o sha256 do gabarito foi commitado** (`gabarito.sha256`, commit `cec1c57`).
+2. Quatro pessoas do time escreveram um relato por cartão, à mão (`dados/kit_dia/relatos/`).
+3. **14:10:** o lacre foi aberto. O `sha256` do `gabarito.json` confere com o do commit `cec1c57`. Para conferir: `sha256sum dados/kit_dia/gabarito.json`.
+4. O `dados/kit_dia/avaliar_kit.py` mede o Cooper real (extração com LLM e ligação) contra a busca sem IA (regex).
+
+| 12 relatos à mão | Ligações certas | Ligações erradas | Isolados fora | Quadrilhas inteiras |
+|---|---|---|---|---|
+| Sem IA, só chave | 2 de 12 | 0 | 2 de 2 | 0 de 3 |
+| Sem IA, chave + traços | 4 de 12 | 0 | 2 de 2 | 1 de 3 |
+| **Cooper (oficial)** | **4 de 12** | **0** | **2 de 2** | **1 de 3** |
+| Cooper, depois da correção #28 | 5 de 12 | 0 | 2 de 2 | 1 de 3 |
+
+Ressalvas declaradas:
+- **Correção durante o teste:** com o lacre ainda fechado, encontramos um defeito de leitura (dois links num campo só) e o corrigimos no PR #28. O número oficial é o de **antes** da correção (commit `2e2b07a`). Como o P1 gerou o kit, nada mais na ligação foi mudado antes da avaliação.
+- **Relatos editados:** em K01 e K02, o agente de IA de quem escreveu corrigiu o nome, o valor e a chave para o que estava no cartão (registrado no PR #18). Sem esses dois relatos, sobram 10: só chave 1 de 7, regex com traços 3 de 7, Cooper oficial 3 de 7, Cooper depois do #28 4 de 7, sempre com 0 ligações erradas (`resultado_10_sem_edicao.json`).
+- **Kit antigo:** os 15 relatos de `dados/teste_mao/` ficaram sem avaliação, porque o gabarito original se perdeu e não foi reconstruído.
+
 ## Métricas
 
 As métricas são calculadas por pares de relatos (precisão, revocação e F1), além do ARI.

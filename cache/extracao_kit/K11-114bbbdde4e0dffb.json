@@ -1,0 +1,45 @@
+{
+ "relato_id": "K11",
+ "chaves_pix": [
+  {
+   "tipo": "email",
+   "valor": "recebe.96@gmail.com",
+   "evidencia": "recebe.96@gmail.com"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "marcos vinicius leal",
+  "evidencia": "marcos vinicius leal"
+ },
+ "banco_destino": {
+  "valor": "pagbank",
+  "evidencia": "pagbank"
+ },
+ "valor_total": {
+  "valor": "1.281,13 reais",
+  "evidencia": "1.281,13 reais"
+ },
+ "data_fato": null,
+ "canal": null,
+ "roteiro_tipo": {
+  "valor": "falso_investimento",
+  "evidencia": "um investimento de 1.281,13 reais no site rendafacil-invest.com"
+ },
+ "roteiro_resumo": {
+  "valor": "Vítima fez um Pix para um suposto investimento em um site e foi bloqueada em seguida.",
+  "evidencia": "me pediu pra fazer um investimento de 1.281,13 reais no site rendafacil-invest.com, fiz o pix e ele me bloeuqeou nao recebi o dinheiro de volta"
+ },
+ "sinais": null,
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "rendafacil-invest.com",
+   "evidencia": "rendafacil-invest.com"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}

@@ -1,0 +1,56 @@
+{
+ "relato_id": "K10",
+ "chaves_pix": [
+  {
+   "tipo": "cpf",
+   "valor": "801.907.588-15",
+   "evidencia": "na chave 801.907.588-15"
+  }
+ ],
+ "telefones_golpista": null,
+ "nome_recebedor": {
+  "valor": "Wesley Antunes",
+  "evidencia": "chave pix no nome de Wesley Antunes"
+ },
+ "banco_destino": {
+  "valor": "PicPay",
+  "evidencia": "no PicPay"
+ },
+ "valor_total": {
+  "valor": "R$1377,85",
+  "evidencia": "valor de R$1377,85"
+ },
+ "data_fato": {
+  "valor": "27/10",
+  "evidencia": "No dia 27/10"
+ },
+ "canal": {
+  "valor": "instagram",
+  "evidencia": "loja falsa no instagram @megaofertas.celulares"
+ },
+ "roteiro_tipo": {
+  "valor": "loja_falsa",
+  "evidencia": "vítima de uma loja falsa no instagram @megaofertas.celulares e megaofertascelulares.com.br, realizei a compra de um celular"
+ },
+ "roteiro_resumo": {
+  "valor": "A vítima comprou um celular em uma loja falsa no Instagram, pagou via Pix para Wesley Antunes no PicPay e o produto nunca foi enviado.",
+  "evidencia": "vítima de uma loja falsa no instagram @megaofertas.celulares e megaofertascelulares.com.br, realizei a compra de um celular no valor de R$1377,85 na chave 801.907.588-15 que nunca foi enviado.Me enviaram uma chave pix no nome de Wesley Antunes no PicPay"
+ },
+ "sinais": [
+  {
+   "valor": "falsa escassez",
+   "evidencia": "ele tinha falado que era uma das ultimas unidades"
+  }
+ ],
+ "assinatura": {
+  "nome_atendente": null,
+  "protocolo": null,
+  "link_perfil": {
+   "valor": "@megaofertas.celulares, megaofertascelulares.com.br",
+   "evidencia": "@megaofertas.celulares e megaofertascelulares.com.br"
+  },
+  "telefone_contato": null,
+  "frase_tipica": null
+ },
+ "revisar": false
+}
