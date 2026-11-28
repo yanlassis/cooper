@@ -136,30 +136,13 @@
 .lp-hero {
   position: relative;
   min-height: 100svh;
-  background:
-    radial-gradient(70% 60% at 78% 45%, rgba(42, 69, 224, 0.22), transparent 70%),
-    radial-gradient(50% 50% at 0% 100%, rgba(42, 69, 224, 0.1), transparent 70%),
-    var(--m-tinta);
+  background: var(--m-tinta);
   color: #fff;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: 1fr auto;
   overflow: hidden;
   isolation: isolate;
-}
-
-.lp-hero::after {
-  /* grão de grade bem leve, cara de terminal */
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(80% 70% at 60% 45%, #000 30%, transparent 80%);
-  -webkit-mask-image: radial-gradient(80% 70% at 60% 45%, #000 30%, transparent 80%);
 }
 
 .lp-hero__grafo {
@@ -737,9 +720,7 @@
   padding: 28px;
   border-radius: var(--m-r-xl);
   color: #fff;
-  background:
-    radial-gradient(80% 70% at 0% 0%, rgba(42, 69, 224, 0.45), transparent 70%),
-    var(--m-tinta);
+  background: var(--m-tinta);
   transition: transform 220ms var(--m-ease);
 }
 
@@ -1114,9 +1095,7 @@
 
 /* ---------- fecho ---------- */
 .lp-fecho {
-  background:
-    radial-gradient(60% 80% at 50% 120%, rgba(42, 69, 224, 0.35), transparent 70%),
-    var(--m-tinta);
+  background: var(--m-tinta);
   color: #fff;
   min-height: 86svh;
   display: flex;
