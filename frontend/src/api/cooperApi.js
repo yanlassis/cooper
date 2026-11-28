@@ -16,18 +16,12 @@ async function fetchJsonComTimeout(url, options = {}, timeoutMs = 15000) {
 }
 
 export async function enviarRelato(texto) {
-  try {
-    const data = await fetchJsonComTimeout(`${API_BASE}/relatos`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ texto }),
-    })
-    return { data, origem: 'api' }
-  } catch (err) {
-    console.warn('[Cooper] API indisponível para POST /relatos, usando mock:', err.message)
-    const data = await fetchJsonComTimeout('/mock/relato_novo.json')
-    return { data, origem: 'mock', erroApi: err.message }
-  }
+  const data = await fetchJsonComTimeout(`${API_BASE}/relatos`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ texto }),
+  })
+  return { data, origem: 'api' }
 }
 
 export async function buscarMetricas() {

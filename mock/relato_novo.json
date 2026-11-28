@@ -72,5 +72,6 @@
   "confianca": "alta",
   "tracos": [
     "telefone_contato: 11999998888"
-  ]
+  ],
+  "extracao_por_regras": false
 }

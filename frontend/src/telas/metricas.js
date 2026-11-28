@@ -1,4 +1,5 @@
 import { buscarMetricas } from '../api/cooperApi.js'
+import { escapeHtml } from '../escapeHtml.js'
 
 function pct(v) {
   return `${(Number(v || 0) * 100).toFixed(1).replace('.', ',')}%`
@@ -27,7 +28,7 @@ function cardModo(titulo, subtitulo, dados, destaque = false) {
   const falsasZero = Number(dados.ligacoes_falsas) === 0
   const chipFalsas = falsasZero
     ? `<span class="cooper-chip cooper-chip--confirmado"><span class="cooper-chip__dot"></span>0 ligações falsas</span>`
-    : `<span class="cooper-chip cooper-chip--risco"><span class="cooper-chip__dot"></span>${dados.ligacoes_falsas} ligações falsas</span>`
+    : `<span class="cooper-chip cooper-chip--risco"><span class="cooper-chip__dot"></span>${escapeHtml(dados.ligacoes_falsas)} ligações falsas</span>`
 
   return `
     <article class="cooper-card ${destaque ? 'cooper-card--destaque' : ''}">
@@ -43,7 +44,7 @@ function cardModo(titulo, subtitulo, dados, destaque = false) {
         <div class="cooper-kpi-mini">
           <span class="cooper-kpi-mini__label">Quadrilhas recuperadas</span>
           <strong class="cooper-kpi-mini__num cooper-mono ${destaque ? 'cooper-cobalto' : ''}">
-            ${dados.quadrilhas_recuperadas}/${dados.quadrilhas_total}
+            ${escapeHtml(dados.quadrilhas_recuperadas)}/${escapeHtml(dados.quadrilhas_total)}
           </strong>
           <span class="cooper-meta">pureza ≥ 90% e cobertura ≥ 80%</span>
         </div>
@@ -57,7 +58,7 @@ function cardModo(titulo, subtitulo, dados, destaque = false) {
         <div class="cooper-kpi-mini">
           <span class="cooper-kpi-mini__label">Isolados sozinhos</span>
           <strong class="cooper-kpi-mini__num cooper-mono">
-            ${dados.isolados_sozinhos}/${dados.isolados_total}
+            ${escapeHtml(dados.isolados_sozinhos)}/${escapeHtml(dados.isolados_total)}
           </strong>
           <span class="cooper-meta">sem falso agrupamento</span>
         </div>
@@ -80,7 +81,7 @@ export async function renderMetricas(container) {
           <span class="cooper-eyebrow">Avaliação · GET /metricas</span>
           <h1 class="cooper-titulo">Só chave Pix × Chave + traços</h1>
           <p class="cooper-subtitulo">
-            Comparação lado a lado no conjunto de teste (20% mantidos fora da calibração).
+            Comparação lado a lado no conjunto de avaliação indicado abaixo.
           </p>
         </div>
         <button type="button" class="cooper-btn cooper-btn--tinta" id="cooper-recarregar-metricas">
@@ -113,22 +114,22 @@ export async function renderMetricas(container) {
           <div class="cooper-salvia-banner__topo">
             <span class="cooper-eyebrow">Contraste principal</span>
             <span class="cooper-fonte-tag">
-              ${fonteTexto}${origem === 'mock' ? ' · mock offline' : ''}
+              ${escapeHtml(fonteTexto)}${origem === 'mock' ? ' · mock offline' : ''}
             </span>
           </div>
           <div class="cooper-contraste-grid">
             <div class="cooper-contraste-item">
               <span class="cooper-contraste-item__label">Quadrilhas recuperadas</span>
               <div class="cooper-contraste-item__valores cooper-mono">
-                <span class="cooper-dim">${chave.quadrilhas_recuperadas}/${chave.quadrilhas_total}</span>
+                <span class="cooper-dim">${escapeHtml(chave.quadrilhas_recuperadas)}/${escapeHtml(chave.quadrilhas_total)}</span>
                 <span class="cooper-seta">→</span>
-                <strong class="cooper-cobalto">${completo.quadrilhas_recuperadas}/${completo.quadrilhas_total}</strong>
+                <strong class="cooper-cobalto">${escapeHtml(completo.quadrilhas_recuperadas)}/${escapeHtml(completo.quadrilhas_total)}</strong>
               </div>
               <span class="cooper-meta">só chave → chave + traços</span>
             </div>
 
             <div class="cooper-contraste-item">
-              <span class="cooper-contraste-item__label">ARI no teste (20%)</span>
+              <span class="cooper-contraste-item__label">ARI no conjunto exibido</span>
               <div class="cooper-contraste-item__valores cooper-mono">
                 <span class="cooper-dim">${dec(chave.ari)}</span>
                 <span class="cooper-seta">→</span>
@@ -140,7 +141,7 @@ export async function renderMetricas(container) {
             <div class="cooper-contraste-item">
               <span class="cooper-contraste-item__label">Ligações falsas</span>
               <div class="cooper-contraste-item__valores cooper-mono">
-                <strong class="${completo.ligacoes_falsas === 0 ? 'cooper-ok' : 'cooper-risco-txt'}">${completo.ligacoes_falsas}</strong>
+                <strong class="${completo.ligacoes_falsas === 0 ? 'cooper-ok' : 'cooper-risco-txt'}">${escapeHtml(completo.ligacoes_falsas)}</strong>
               </div>
               <span class="cooper-meta">pares sem relação unidos por erro</span>
             </div>
@@ -148,7 +149,7 @@ export async function renderMetricas(container) {
             <div class="cooper-contraste-item">
               <span class="cooper-contraste-item__label">Isolados preservados</span>
               <div class="cooper-contraste-item__valores cooper-mono">
-                <strong>${completo.isolados_sozinhos}/${completo.isolados_total}</strong>
+                <strong>${escapeHtml(completo.isolados_sozinhos)}/${escapeHtml(completo.isolados_total)}</strong>
               </div>
               <span class="cooper-meta">incluindo relatos com isca de kit</span>
             </div>
@@ -163,8 +164,8 @@ export async function renderMetricas(container) {
         <section class="cooper-card cooper-nota-metodo">
           <h3>Nota metodológica</h3>
           <p>
-            Os parâmetros de ligação foram calibrados exclusivamente nos 80% de treino e avaliados nestes
-            <strong>${data.n_relatos} relatos de ${data.conjunto}</strong> (dados sintéticos com gabarito gerado por código antes da reescrita).
+            Os parâmetros de ligação foram calibrados nos 80% de treino. Os resultados acima se referem ao conjunto exibido
+            (dados sintéticos com gabarito gerado por código antes da reescrita).
             Por serem traços controlados, os números são otimistas — o relato real é mais ruidoso e o piloto em banco mede a repetição de infraestrutura em produção.
           </p>
         </section>
@@ -173,7 +174,7 @@ export async function renderMetricas(container) {
       corpo.innerHTML = `
         <div class="cooper-card cooper-erro">
           <strong>Erro ao carregar métricas.</strong>
-          <p class="cooper-meta">${err.message}</p>
+          <p class="cooper-meta">${escapeHtml(err.message)}</p>
         </div>
       `
     } finally {

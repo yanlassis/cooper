@@ -1,16 +1,19 @@
 """API do Cooper.
 
 GET /grupos, /grupos/{id} e /metricas já são reais (backend/app/servico.py).
-POST /grupos/{id}/dossie e POST /relatos ainda servem mock/ — P2 liga a extração e o dossiê com LLM.
+POST /relatos usa extração por regras até a integração com o LLM.
+POST /grupos/{id}/dossie ainda serve mock/.
 """
 import json
 from pathlib import Path
+from uuid import uuid4
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from . import servico
 from .contrato import (Dossie, DetalheGrupo, Metricas, Modo, NovoRelato, RespostaGrupos, RespostaRelato)
+from .regex_base import extrair
 
 RAIZ = Path(__file__).resolve().parents[2]
 MOCK = RAIZ / "mock"
@@ -48,7 +51,10 @@ def dossie(grupo_id: str):
 
 @app.post("/relatos", response_model=RespostaRelato)
 def novo_relato(r: NovoRelato):
-    return _mock("relato_novo.json")
+    relato_id = f"R-NOVO-{uuid4()}"
+    extracao = extrair(relato_id, r.texto)
+    return RespostaRelato(relato_id=relato_id, extracao=extracao, extracao_por_regras=True,
+                         **servico.ligar_novo(extracao))
 
 
 @app.get("/metricas", response_model=Metricas)

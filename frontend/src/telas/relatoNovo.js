@@ -1,5 +1,6 @@
 import { enviarRelato } from '../api/cooperApi.js'
 import { EXEMPLOS_AO_VIVO } from '../dados/exemplosAoVivo.js'
+import { escapeHtml } from '../escapeHtml.js'
 
 const ROTEIRO_LABEL = {
   falsa_central: 'Falsa central do banco',
@@ -14,15 +15,6 @@ const CANAL_LABEL = {
   instagram: 'Instagram',
   site: 'Site',
   sms: 'SMS',
-}
-
-function escapeHtml(str) {
-  return String(str ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;')
 }
 
 function coletarEvidencias(extracao) {
@@ -143,7 +135,7 @@ function renderCampoTraco(rotulo, campo, tipoPeso) {
   `
 }
 
-function renderResultado(res, textoOriginal, origem, options) {
+function renderResultado(res, textoOriginal, options) {
   const ex = res.extracao || {}
   const ass = ex.assinatura || {}
   const evidencias = coletarEvidencias(ex)
@@ -189,7 +181,7 @@ function renderResultado(res, textoOriginal, origem, options) {
             <div class="cooper-decisao__eyebrow">
               <span>Resultado da análise</span>
               <span class="cooper-mono cooper-id">${escapeHtml(res.relato_id || 'R-NOVO')}</span>
-              ${origem === 'mock' ? '<span class="cooper-tag cooper-tag--mock">Modo offline (mock)</span>' : ''}
+              ${res.extracao_por_regras ? '<span class="cooper-tag cooper-tag--mock">Demonstração · extração por regras</span>' : ''}
             </div>
             <h2 class="cooper-decisao__titulo">
               ${
@@ -205,6 +197,7 @@ function renderResultado(res, textoOriginal, origem, options) {
         </div>
 
         <p class="cooper-decisao__motivo">${escapeHtml(res.motivo || 'Sem motivo detalhado retornado.')}</p>
+        ${res.extracao_por_regras ? '<p class="cooper-meta">O resultado é preliminar. As regras não distinguem o papel de cada telefone; confirme as pistas antes de agir.</p>' : ''}
 
         ${
           tracos.length > 0
@@ -286,7 +279,7 @@ function renderResultado(res, textoOriginal, origem, options) {
                     (t) => `
                   <div class="cooper-pista">
                     <div class="cooper-pista__topo">
-                      <span class="cooper-pista__rotulo">Telefone do golpista</span>
+                      <span class="cooper-pista__rotulo">${res.extracao_por_regras ? 'Telefone mencionado' : 'Telefone do golpista'}</span>
                       <span class="cooper-tag cooper-tag--infra">Núcleo</span>
                     </div>
                     <div class="cooper-pista__valor cooper-mono">${escapeHtml(t.valor)}</div>
@@ -446,7 +439,7 @@ export function renderRelatoNovo(container, options = {}) {
 
     try {
       const { data, origem } = await enviarRelato(texto)
-      saida.innerHTML = renderResultado(data, texto, origem, options)
+      saida.innerHTML = renderResultado(data, texto, options)
 
       const btnGrupo = saida.querySelector('[data-abrir-grupo]')
       if (btnGrupo && typeof options.onAbrirGrupo === 'function') {

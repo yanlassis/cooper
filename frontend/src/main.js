@@ -74,10 +74,11 @@ function iniciarApp() {
     const titulo = rotaId === 'painel' ? 'Painel e grafo' : `Detalhe do grupo ${params.grupoId || ''}`
     conteudo.innerHTML = `
       <div class="cooper-placeholder">
-        <h2>${titulo.trim()}</h2>
+        <h2></h2>
         <p>Tela em construção pelo P3 (Gregol). As telas de <strong>Relato novo</strong> e <strong>Métricas</strong> (P4) são módulos independentes prontos para integração.</p>
       </div>
     `
+    conteudo.querySelector('h2').textContent = titulo.trim()
   }
 
   navBotoes.forEach((btn) => {
@@ -88,9 +89,10 @@ function iniciarApp() {
 
   verificarSaude().then((saude) => {
     if (saude?.ok) {
-      statusEl.textContent = `API conectada (${saude.extracao || 'ok'})`
+      const { cache = 0, oraculo = 0 } = saude.extracao || {}
+      statusEl.textContent = `API conectada · extrações: ${cache} LLM, ${oraculo} gabarito`
     } else {
-      statusEl.textContent = 'API offline — usando mocks locais'
+      statusEl.textContent = 'API offline — análise de relatos indisponível'
     }
   })
 }
