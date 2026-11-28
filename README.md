@@ -117,4 +117,4 @@ docs/contrato.md          resumo das rotas
 - Gregol: P3, front-end.
 - Gabre: P4, front, testes e QA.
 
-Como contribuir: veja [CONTRIBUTING.md](CONTRIBUTING.md).
+Como contribuir: veja [CONTRIBUTING.md](CONTRIBUTING.md). Tarefas do momento: [docs/AGORA.md](docs/AGORA.md).
