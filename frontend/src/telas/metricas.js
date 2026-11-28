@@ -15,7 +15,7 @@ function barra(rotulo, valor, destaque = false) {
     <div class="cooper-metrica-barra">
       <div class="cooper-metrica-barra__topo">
         <span>${rotulo}</span>
-        <strong class="cooper-mono">${pct(valor)}</strong>
+        <span>${pct(valor)}</span>
       </div>
       <div class="cooper-metrica-barra__trilho">
         <div class="cooper-metrica-barra__fill ${destaque ? 'is-cobalto' : 'is-tinta'}" style="width: ${largura}%"></div>
@@ -24,50 +24,45 @@ function barra(rotulo, valor, destaque = false) {
   `
 }
 
-function cardModo(titulo, subtitulo, dados, destaque = false) {
+function painelModo(titulo, subtitulo, dados, destaque = false) {
   const falsasZero = Number(dados.ligacoes_falsas) === 0
-  const chipFalsas = falsasZero
-    ? `<span class="cooper-chip cooper-chip--confirmado"><span class="cooper-chip__dot"></span>0 ligações falsas</span>`
-    : `<span class="cooper-chip cooper-chip--risco"><span class="cooper-chip__dot"></span>${escapeHtml(dados.ligacoes_falsas)} ligações falsas</span>`
+  const tagFalsas = falsasZero
+    ? `<span class="cooper-tag cooper-tag--ok">0 ligações falsas</span>`
+    : `<span class="cooper-tag cooper-tag--risco">${escapeHtml(dados.ligacoes_falsas)} ligações falsas</span>`
 
   return `
-    <article class="cooper-card ${destaque ? 'cooper-card--destaque' : ''}">
-      <div class="cooper-card__header">
+    <article class="cooper-painel">
+      <div class="cooper-painel__topo">
         <div>
-          <span class="cooper-eyebrow">${subtitulo}</span>
-          <h2>${titulo}</h2>
+          <span class="cooper-label-muted">${subtitulo}</span>
+          <h3>${titulo}</h3>
         </div>
-        ${chipFalsas}
+        ${tagFalsas}
       </div>
 
-      <div class="cooper-kpis-mini">
-        <div class="cooper-kpi-mini">
-          <span class="cooper-kpi-mini__label">Quadrilhas recuperadas</span>
-          <strong class="cooper-kpi-mini__num cooper-mono ${destaque ? 'cooper-cobalto' : ''}">
-            ${escapeHtml(dados.quadrilhas_recuperadas)}/${escapeHtml(dados.quadrilhas_total)}
-          </strong>
-          <span class="cooper-meta">pureza ≥ 90% e cobertura ≥ 80%</span>
-        </div>
-        <div class="cooper-kpi-mini">
-          <span class="cooper-kpi-mini__label">ARI</span>
-          <strong class="cooper-kpi-mini__num cooper-mono ${destaque ? 'cooper-cobalto' : ''}">
-            ${dec(dados.ari)}
-          </strong>
-          <span class="cooper-meta">Adjusted Rand Index</span>
-        </div>
-        <div class="cooper-kpi-mini">
-          <span class="cooper-kpi-mini__label">Isolados sozinhos</span>
-          <strong class="cooper-kpi-mini__num cooper-mono">
-            ${escapeHtml(dados.isolados_sozinhos)}/${escapeHtml(dados.isolados_total)}
-          </strong>
-          <span class="cooper-meta">sem falso agrupamento</span>
-        </div>
-      </div>
+      <div class="cooper-painel__corpo">
+        <table class="cooper-tabela cooper-tabela--metricas">
+          <tbody>
+            <tr>
+              <th>Quadrilhas recuperadas</th>
+              <td class="${destaque ? 'cooper-cobalto' : ''}">${escapeHtml(dados.quadrilhas_recuperadas)}/${escapeHtml(dados.quadrilhas_total)}</td>
+            </tr>
+            <tr>
+              <th>ARI (Adjusted Rand Index)</th>
+              <td class="${destaque ? 'cooper-cobalto' : ''}">${dec(dados.ari)}</td>
+            </tr>
+            <tr>
+              <th>Isolados preservados</th>
+              <td>${escapeHtml(dados.isolados_sozinhos)}/${escapeHtml(dados.isolados_total)}</td>
+            </tr>
+          </tbody>
+        </table>
 
-      <div class="cooper-barras">
-        ${barra('Precisão (pares)', dados.precisao, destaque)}
-        ${barra('Revocação (pares)', dados.revocacao, destaque)}
-        ${barra('F1 (pares)', dados.f1, destaque)}
+        <div class="cooper-barras">
+          ${barra('Precisão (pares)', dados.precisao, destaque)}
+          ${barra('Revocação (pares)', dados.revocacao, destaque)}
+          ${barra('F1 (pares)', dados.f1, destaque)}
+        </div>
       </div>
     </article>
   `
@@ -79,17 +74,18 @@ export async function renderMetricas(container) {
       <header class="cooper-pagina__header">
         <div>
           <span class="cooper-eyebrow">Avaliação · GET /metricas</span>
-          <h1 class="cooper-titulo">Só chave Pix × Chave + traços</h1>
-          <p class="cooper-subtitulo">
-            Comparação lado a lado no conjunto de avaliação indicado abaixo.
+          <h1 class="cooper-headline">Só chave Pix × Chave + traços</h1>
+          <p class="cooper-body cooper-subtitulo">
+            Comparação lado a lado nos 20% de teste mantidos fora da calibração.
           </p>
         </div>
-        <button type="button" class="cooper-btn cooper-btn--tinta" id="cooper-recarregar-metricas">
-          Atualizar
+        <button type="button" class="cooper-link" id="cooper-recarregar-metricas">
+          Atualizar métricas
         </button>
       </header>
+
       <div id="cooper-metricas-corpo">
-        <div class="cooper-card cooper-loading">
+        <div class="cooper-painel cooper-loading">
           <div class="cooper-spinner" aria-hidden="true"></div>
           <div><strong>Carregando métricas...</strong></div>
         </div>
@@ -107,74 +103,54 @@ export async function renderMetricas(container) {
       const chave = data.chave
       const completo = data.completo
       const ganhoAri = completo.ari - chave.ari
-      const fonteTexto = `${data.n_relatos} relatos de ${data.conjunto}, dados sintéticos`
+      const fonteTexto = `${data.n_relatos} relatos de ${data.conjunto}, dados sintéticos${origem === 'mock' ? ' · mock offline' : ''}`
 
       corpo.innerHTML = `
-        <section class="cooper-salvia-banner">
-          <div class="cooper-salvia-banner__topo">
-            <span class="cooper-eyebrow">Contraste principal</span>
-            <span class="cooper-fonte-tag">
-              ${escapeHtml(fonteTexto)}${origem === 'mock' ? ' · mock offline' : ''}
-            </span>
+        <section class="cooper-tiles">
+          <div class="cooper-tile cooper-tile--lead">
+            <span class="cooper-tile__label">Quadrilhas recuperadas · Chave + traços</span>
+            <strong class="cooper-display">${escapeHtml(completo.quadrilhas_recuperadas)}/${escapeHtml(completo.quadrilhas_total)}</strong>
+            <span class="cooper-tile__legenda">${escapeHtml(fonteTexto)}</span>
           </div>
-          <div class="cooper-contraste-grid">
-            <div class="cooper-contraste-item">
-              <span class="cooper-contraste-item__label">Quadrilhas recuperadas</span>
-              <div class="cooper-contraste-item__valores cooper-mono">
-                <span class="cooper-dim">${escapeHtml(chave.quadrilhas_recuperadas)}/${escapeHtml(chave.quadrilhas_total)}</span>
-                <span class="cooper-seta">→</span>
-                <strong class="cooper-cobalto">${escapeHtml(completo.quadrilhas_recuperadas)}/${escapeHtml(completo.quadrilhas_total)}</strong>
-              </div>
-              <span class="cooper-meta">só chave → chave + traços</span>
-            </div>
 
-            <div class="cooper-contraste-item">
-              <span class="cooper-contraste-item__label">ARI no conjunto exibido</span>
-              <div class="cooper-contraste-item__valores cooper-mono">
-                <span class="cooper-dim">${dec(chave.ari)}</span>
-                <span class="cooper-seta">→</span>
-                <strong class="cooper-cobalto">${dec(completo.ari)}</strong>
-              </div>
-              <span class="cooper-meta">${ganhoAri >= 0 ? '+' : ''}${dec(ganhoAri)} de ganho com traços</span>
-            </div>
+          <div class="cooper-tile cooper-tile--strong">
+            <span class="cooper-tile__label">Só chave Pix (linha de base)</span>
+            <strong class="cooper-display">${escapeHtml(chave.quadrilhas_recuperadas)}/${escapeHtml(chave.quadrilhas_total)}</strong>
+            <span class="cooper-tile__legenda">ARI ${dec(chave.ari)} → ${dec(completo.ari)} (${ganhoAri >= 0 ? '+' : ''}${dec(ganhoAri)})</span>
+          </div>
 
-            <div class="cooper-contraste-item">
-              <span class="cooper-contraste-item__label">Ligações falsas</span>
-              <div class="cooper-contraste-item__valores cooper-mono">
-                <strong class="${completo.ligacoes_falsas === 0 ? 'cooper-ok' : 'cooper-risco-txt'}">${escapeHtml(completo.ligacoes_falsas)}</strong>
-              </div>
-              <span class="cooper-meta">pares sem relação unidos por erro</span>
-            </div>
+          <div class="cooper-tile">
+            <span class="cooper-tile__label">Ligações falsas</span>
+            <strong class="cooper-display">${escapeHtml(completo.ligacoes_falsas)}</strong>
+            <span class="cooper-tile__legenda">Pares sem relação unidos por erro</span>
+          </div>
 
-            <div class="cooper-contraste-item">
-              <span class="cooper-contraste-item__label">Isolados preservados</span>
-              <div class="cooper-contraste-item__valores cooper-mono">
-                <strong>${escapeHtml(completo.isolados_sozinhos)}/${escapeHtml(completo.isolados_total)}</strong>
-              </div>
-              <span class="cooper-meta">incluindo relatos com isca de kit</span>
-            </div>
+          <div class="cooper-tile">
+            <span class="cooper-tile__label">Isolados preservados</span>
+            <strong class="cooper-display">${escapeHtml(completo.isolados_sozinhos)}/${escapeHtml(completo.isolados_total)}</strong>
+            <span class="cooper-tile__legenda">Incluindo iscas de nome e frase</span>
           </div>
         </section>
 
         <section class="cooper-grid-2">
-          ${cardModo('Só chave Pix', 'Como se cruza hoje', chave, false)}
-          ${cardModo('Chave + traços', 'Cooper completo', completo, true)}
+          ${painelModo('Só chave Pix', 'Como se cruza hoje', chave, false)}
+          ${painelModo('Chave + traços', 'Cooper completo', completo, true)}
         </section>
 
-        <section class="cooper-card cooper-nota-metodo">
+        <section class="cooper-nota-metodo">
           <h3>Nota metodológica</h3>
-          <p>
-            Os parâmetros de ligação foram calibrados nos 80% de treino. Os resultados acima se referem ao conjunto exibido
-            (dados sintéticos com gabarito gerado por código antes da reescrita).
-            Por serem traços controlados, os números são otimistas — o relato real é mais ruidoso e o piloto em banco mede a repetição de infraestrutura em produção.
+          <p class="cooper-small">
+            Os parâmetros de ligação foram calibrados exclusivamente nos 80% de treino e avaliados nestes
+            ${escapeHtml(data.n_relatos)} relatos de ${escapeHtml(data.conjunto)} (dados sintéticos com gabarito gerado por código antes da reescrita).
+            Os números são otimistas por virem de traços controlados; o piloto em banco mede a repetição de infraestrutura em relatos reais.
           </p>
         </section>
       `
     } catch (err) {
       corpo.innerHTML = `
-        <div class="cooper-card cooper-erro">
+        <div class="cooper-painel cooper-erro">
           <strong>Erro ao carregar métricas.</strong>
-          <p class="cooper-meta">${escapeHtml(err.message)}</p>
+          <p class="cooper-label-muted">${escapeHtml(err.message)}</p>
         </div>
       `
     } finally {
