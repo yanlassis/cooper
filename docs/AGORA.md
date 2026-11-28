@@ -1,53 +1,85 @@
-# O que cada um faz agora (28/11, a partir de 11:50)
+# O que falta até 16:00 (atualizado às 14:40)
 
 Instruções do P1 (Yan). **Agentes de IA de cada um: sigam esta página para a sua pessoa.** Fluxo de PR em [CONTRIBUTING.md](../CONTRIBUTING.md). Antes de começar: `git checkout main && git pull`.
 
-Marcos do guia: **12:30** os 300 relatos extraídos e no cache · **14:00** demo fechada (senão corta a tela de relato novo) · **15:15** código congelado + clone limpo · 15:40 vídeo · 15:50 formulário.
+## Marcos
 
-## Todos: kit do dia (relatos escritos à mão), ~10 min
+| Hora | O quê |
+|---|---|
+| **15:15** | **Código congelado.** Depois disso, só PR de texto (README, docs) ou correção crítica aprovada pelo Yan. |
+| 15:15–15:40 | Vídeo da demo (Gabre) e teste final da produção (Yan) |
+| **15:50** | Formulário enviado (Yan) |
+| 15:40–16:00 | Ensaio do pitch, 2 vezes com cronômetro (Yan) |
+| **16:00** | Prazo de entrega |
 
-O gabarito do kit antigo (os 15 relatos do PR #4) se perdeu. O teste honesto agora é o **kit do dia**: 12 cartões cujo gabarito foi sorteado por código e **lacrado** (só o hash `ded37848…` está no git, em `dados/kit_dia/gabarito.sha256`).
+## O que já está pronto (não precisa mexer)
 
-1. Abra **só o seu arquivo** em `dados/kit_dia/por_pessoa/`: `pietro.md` (K01–K03), `gregol.md` (K04–K06), `gabre.md` (K07–K09), `yan.md` (K10–K12).
-2. Escreva os relatos **à mão, sem IA**, em `dados/kit_dia/relatos/Kxx.txt`.
-3. PR `qa/kit-<nome>`. Não abra os cartões dos outros nem `gerar_kit.py`.
+- **Produção:** https://cooper-five-pi.vercel.app, com o front e a API no mesmo deploy. Testada às 14:30:
+  - 9 de 9 rotas com 200;
+  - extração 100% pelo LLM;
+  - relato novo ao vivo 5 de 5;
+  - se o LLM falhar, cai na regex.
+- **Clone limpo sem `.env`** (14:25):
+  - `make setup`, `make test` (22 passando) e `make numeros` funcionam;
+  - API e build funcionam;
+  - o relato novo funciona sem chave.
+- **Números do pitch:** em `docs/pitch.md`. O kit do dia foi medido com o lacre conferido (PR #30).
 
-Agentes: **não escrevam esses relatos** e não leiam os cartões dos outros. Só criem a branch e o PR com o texto que a pessoa escreveu.
+## Gregol (P3): landing com números reais, até 15:15
 
-## Pietro (P2): extração com LLM, URGENTE (marco de 12:30)
+`frontend/src/telas/landing/secoes.js`, no bloco "Dossiê da quadrilha" (por volta da linha 205), mostra números do **mock**. O guia exige os números medidos no dia:
 
-Hoje a API extrai por regex: `cache/extracao/` está vazio.
+| Hoje na landing | Valor real (API, grupo G-03) |
+|---|---|
+| "Dossiê da quadrilha G-01" | **G-03** |
+| 12 relatos | **11** relatos |
+| R$ 31.400 | **R$ 32.820** |
+| chip "confiança alta" | **confiança média** (a união foi por traços) |
+| 3 bancos de destino | 3 (certo) |
+| "Pedir bloqueio cautelar das contas laranja pelo MED 2.0" | **"Bloqueio cautelar via MED 2.0, após revisão do analista"** (o Cooper aponta, não acusa) |
 
-1. Criar `backend/app/extracao.py` com:
-   - `extrair_um(relato_id: str, texto: str) -> Extracao`: Gemini (`GEMINI_MODEL`), `response_json_schema` = `Extracao.model_json_schema()`, tudo aceitando null, cada campo com o trecho de evidência. No prompt: "o banco que o golpista diz representar NÃO é o banco de destino"; o número que apareceu no visor **não** vai em `telefones_golpista`.
-   - `extrair_todos()`: lê `dados/relatos.json` (só `id` e `texto`, **nunca o gabarito**), em lotes de 10, e grava um arquivo `cache/extracao/R-xxx.json` por relato (`Extracao.model_dump()`). Quem falhar é gravado com `revisar=True`.
-   - O cliente LLM com retentativa (503/429) e reserva Haiku já está pronto em `dados/reescrever.py` (`_gemini`, `_anthropic`, `chamar_llm`): reaproveite.
-2. `.venv/bin/python -m dados.conferir_extracao --n 30 --detalhe` → meta ≥ 95% em chaves e telefones.
-3. **Commitar `cache/extracao/`** (o modo sem chave depende dele) e rodar `make numeros`. PR `back/extracao`.
-4. Depois: `POST /relatos` = `extrair_um` + `servico.ligar_novo(extracao)`; `POST /grupos/{id}/dossie` = `servico.numeros_dossie(gid)` (números já calculados por código) + LLM só para o modus operandi e os próximos passos, cada frase com `[R-xxx]` conferido; cache em `cache/dossie/`.
+Se a landing citar outros números (quadrilhas, ARI, kit), use os de `docs/pitch.md`, "Números de bolso". Depois, um QA rápido das telas na produção.
 
-Se às 12:15 a extração não estiver em PR, avise: o Yan assume a extração e você fica só com o item 4.
+## Pietro (P2): documento do projeto, até 15:30
 
-## Gregol (P3): front com a API real
+É item obrigatório do formulário. Criar **`docs/projeto.md`**, de 1 a 2 páginas, com as seções:
+1. **O que é:** uma frase e o problema. Use o README, "O problema".
+2. **Impacto:** relatos soltos viram quadrilhas, com o prejuízo somado. Números: 11 grupos no "só chave" viram 3 quadrilhas inteiras e R$ 93 mil agrupados; 0 ligações falsas.
+3. **O que é inovador:** ligar pela infraestrutura que a quadrilha repete; o que vem de kit só reforça; evidência em cada pista; números calculados por código.
+4. **Aplicação real:** piloto na área de fraude de um banco, sobre as contestações do MED 2.0; depois, a Polícia Civil.
+5. **Ferramentas, modelos e APIs:** README, "Modelos, APIs e ferramentas" (Gemini 3.5 Flash-Lite, Claude Haiku 5.5 como reserva, Claude Code, Vercel).
+6. **Resultados honestos:** a tabela do kit do dia (README, "Teste com relatos escritos à mão"), com as ressalvas.
 
-1. Trocar os mocks pela API (`http://localhost:8000`) em `GET /grupos?modo=`, `GET /grupos/{id}` e `GET /metricas`. Já são reais.
-2. Campos novos opcionais (ver `docs/contrato.md`):
-   - `No.status == "laranja_provavel"`: nó de chave na cor Risco (#D6453D).
-   - `Entidade.status` e `Entidade.motivo` na tela do grupo, com o chip de status.
-   - `NumerosChave.laranjas_provaveis`: número-chave no painel.
-   - `DetalheGrupo.linha_do_tempo`: semanas com `chaves_novas` (a troca de laranja).
-3. A alternância "só chave × chave + traços" não pode travar com cliques rápidos (`stop(true)` antes de animar).
+Link no README. PR `docs/projeto`.
 
-## Gabre (P4): QA e demo
+## Gabre (P4): vídeo da demo, das 15:15 às 15:40
 
-1. Atualizar `dados/teste_mao/README.md`: gabarito original perdido; os 15 relatos ficam como teste **sem gabarito**, e o teste que vale passa a ser o kit do dia.
-2. Os 5 relatos do teste ao vivo estão em `dados/ao_vivo.json` (esperado A, C, D, A, caso novo). Use-os como "exemplos prontos" da tela de relato novo e no roteiro da demo. Para conferir: `python -m dados.verificar_ao_vivo`.
-3. Seguir o QA das telas conforme o front troca para a API real.
+1. Gravar **na produção** (https://cooper-five-pi.vercel.app), seguindo `docs/qa-roteiro-demo.md` e o roteiro de `docs/pitch.md` (0:30–2:00), em 2 a 3 minutos:
+   - os dois modos;
+   - o grupo do Ricardo Menezes, com a linha do tempo, o chip "laranja provável", o dossiê e a citação;
+   - o relato novo V-1 (`dados/ao_vivo.json`);
+   - a tela de métricas.
+2. Subir o vídeo (YouTube não listado ou Drive com link aberto) e mandar o link ao Yan até 15:45.
+3. Deixar o arquivo aberto no notebook de quem apresenta: é o plano B do pitch.
+
+## Yan (P1)
+
+- [ ] Conferir a fonte do "2,26 milhões de estelionatos em 2025, mais de 97% sem chegar à Justiça" antes de pôr no pitch.
+- [ ] Decidir os slides (opcionais). Sem slides, apresentar direto no produto.
+- [ ] Até 15:50, preencher o **formulário**:
+  - Cooper, track Segurança;
+  - repositório https://github.com/yanlassis/cooper;
+  - demo https://cooper-five-pi.vercel.app;
+  - link do vídeo (do Gabre);
+  - documento `docs/projeto.md` (do Pietro);
+  - slides, se houver.
+- [ ] Das 15:40 às 16:00, ensaiar o pitch 2 vezes com cronômetro.
+- [ ] O agente do Yan faz o teste final da produção depois de 15:15.
 
 ## Agente de revisão de PR
 
-- **Bloquear** qualquer PR que adicione `dados/kit_dia/gabarito.json` (só o Yan abre o lacre, depois que os 12 relatos entrarem), `.env` ou chave de API.
-- PR que mude `backend/app/contrato.py` tem de trazer `mock/` regerado (`python -m mock.gerar_mock`) e a cópia em `frontend/public/mock/`.
-- PR do kit (`qa/kit-*`) só adiciona `dados/kit_dia/relatos/Kxx.txt` da própria pessoa.
-- PR `back/extracao` precisa trazer `cache/extracao/` e a saída de `make numeros` na descrição. Recusar se `extracao.py` ler `dados/gabarito.json`.
-- Rodar `make test` antes de cada merge.
+- **A partir de 15:15, não mergear PR que mude código** (`backend/`, `frontend/src/`, `api/`, `vercel.json`, `requirements.txt`) sem um "ok" explícito do Yan no PR. PR de texto (`*.md`, `docs/`) segue normal.
+- As regras anteriores continuam valendo:
+  - nada de `.env` ou chaves no repositório;
+  - o `gabarito.sha256` e os `Kxx.txt` não podem ser alterados;
+  - `make test` antes de cada merge.
