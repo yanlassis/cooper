@@ -4,6 +4,20 @@ O Cooper lê relatos de vítimas de golpe no Pix, extrai as pistas com o trecho 
 
 Track: Segurança. Feito na hackathon de 28/11/2026, do zero, neste repositório.
 
+## Demo online (sem instalar nada)
+
+**https://cooper-five-pi.vercel.app**
+
+O front e a API estão no mesmo deploy (Vercel); a API responde em `/api`, com a documentação em [`/api/docs`](https://cooper-five-pi.vercel.app/api/docs).
+
+Para testar em 2 minutos:
+1. Abra o site e entre no app. No **Painel**, alterne **"só chave" × "chave + traços"**: 11 grupos pequenos viram 3 quadrilhas inteiras.
+2. Abra um grupo, por exemplo "Falsa central — Ricardo Menezes": relatos com evidência grifada, linha do tempo das contas laranja e o chip "laranja provável". Clique em **Gerar dossiê**.
+3. Em **Relato novo**, cole um dos relatos de [`dados/ao_vivo.json`](dados/ao_vivo.json), ou escreva um com as suas palavras a partir de um [cartão do jurado](docs/cartoes-jurado.md). A extração usa o Gemini ao vivo, em cerca de 3 s, e mostra o grupo, o motivo e a confiança. Um relato sem traço em comum deve dar "caso novo".
+4. Em **Métricas**, os dois modos lado a lado, nos 20% de teste.
+
+Os dados são fictícios (veja "Dados" abaixo). Se o LLM falhar ou a cota acabar, o relato novo cai na extração por regex, e o painel e os dossiês vêm do cache.
+
 ## O problema
 
 Cada contestação de golpe chega ao banco sozinha, e o cruzamento usual é pela chave Pix. Como a quadrilha troca de laranja toda semana, os casos dela se espalham em grupos pequenos, que parecem golpes soltos. O Cooper segue o relato, não só o dinheiro: liga pela infraestrutura que a quadrilha repete (telefone de contato, link, perfil). O que pode vir de um kit vendido pronto (nome do atendente, formato do protocolo, frase) só reforça uma ligação, nunca liga sozinho.
