@@ -5,3 +5,5 @@ networkx
 scikit-learn
 rapidfuzz
 unidecode
+python-dotenv   # backend/app/extracao.py importa no topo
+google-genai    # POST /relatos e dossiê com LLM quando GEMINI_API_KEY está configurada

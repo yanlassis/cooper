@@ -45,7 +45,10 @@ def extrair_e_agrupar(relatos: list[dict]) -> dict:
             e = Extracao(**json.loads(arq.read_text(encoding="utf-8")))
         else:
             e = extrair_um(r["id"], r["texto"])
-            arq.write_text(json.dumps(e.model_dump(), ensure_ascii=False, indent=1), encoding="utf-8")
+            if e.revisar:  # LLM falhou: não grava, para tentar de novo na próxima rodada
+                print(f"  {r['id']}: extração falhou (revisar=True); rode de novo antes de abrir o lacre")
+            else:
+                arq.write_text(json.dumps(e.model_dump(), ensure_ascii=False, indent=1), encoding="utf-8")
         exs.append(e)
     ag = agrupar(exs, "completo")
     grupos = {r: (g or "caso_novo") for r, g in ag.grupo_de.items()}
