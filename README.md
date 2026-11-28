@@ -12,6 +12,10 @@ make api     # API em http://localhost:8000 (sem chave, usa cache/)
 make front   # front em http://localhost:5173
 ```
 
+## Como contribuir
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md): branch por tarefa, PR para a `main`, revisão do Yan.
+
 ## Ferramentas de IA usadas
 
 - Claude Code (assistente de código)
