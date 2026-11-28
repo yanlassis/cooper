@@ -1,0 +1,105 @@
+{
+ "grupo_id": "G-05",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "3 vítimas e R$ 3.255,85 de prejuízo entre 21/10/2026 e 29/10/2026.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    },
+    {
+     "texto": "67% das vítimas têm 60 anos ou mais.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha entra em contato com as vítimas através do WhatsApp usando o número (62) 9 4967-7155, passando-se por um familiar que teve o celular danificado por água.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    },
+    {
+     "texto": "Os criminosos pressionam as vítimas a realizarem transferências via Pix com urgência, contando com a atuação de um atendente chamado Sandro.",
+     "citacoes": [
+      "R-107",
+      "R-137"
+     ]
+    },
+    {
+     "texto": "Os valores das transferências são direcionados para a mesma chave Pix em nome de Gabriel Carlos Rocha no Banco do Brasil.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "95acb359-9ca1-fb7f-2563-6f1b38aab99e (chave Pix aleatoria) aparece em 3 relato(s).",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    },
+    {
+     "texto": "62949677155 (telefone) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-107",
+      "R-247"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar o bloqueio cautelar da chave Pix utilizada no esquema e das contas vinculadas aos valores fraudulentos.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    },
+    {
+     "texto": "Entrar em contato com as vítimas para formalizar as contestações das transações realizadas.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    },
+    {
+     "texto": "Comunicar os dados da fraude e da conta receptora aos órgãos policiais competentes para investigação.",
+     "citacoes": [
+      "R-107",
+      "R-137",
+      "R-247"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:03:40"
+}

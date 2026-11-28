@@ -43,7 +43,7 @@ PARAMS_PADRAO = {"limiar": 1.0, "frase_similaridade": 85, "min_suporte": 1}
 
 def carregar_params() -> dict:
     if ARQ_CALIBRACAO.exists():
-        return {**PARAMS_PADRAO, **json.loads(ARQ_CALIBRACAO.read_text()).get("params", {})}
+        return {**PARAMS_PADRAO, **json.loads(ARQ_CALIBRACAO.read_text(encoding="utf-8")).get("params", {})}
     return dict(PARAMS_PADRAO)
 
 

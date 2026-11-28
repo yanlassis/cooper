@@ -14,7 +14,7 @@ AQUI = Path(__file__).parent
 
 
 def carregar_gabarito() -> dict:
-    return json.loads((AQUI / "gabarito.json").read_text())
+    return json.loads((AQUI / "gabarito.json").read_text(encoding="utf-8"))
 
 
 def _c(v):

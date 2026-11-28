@@ -1,0 +1,186 @@
+{
+ "grupo_id": "G-03",
+ "secoes": [
+  {
+   "titulo": "Resumo",
+   "frases": [
+    {
+     "texto": "11 vítimas e R$ 32.820,13 de prejuízo entre 01/10/2026 e 15/11/2026.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "54% das vítimas têm 60 anos ou mais.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Modus operandi",
+   "frases": [
+    {
+     "texto": "A quadrilha entra em contato com as vítimas por ligação telefônica, passando-se por falsa central de segurança de diferentes instituições bancárias.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Os golpistas geram pânico ao alegar invasão de conta e utilizam consistentemente a frase sobre o bloqueio em trinta minutos, além de fornecerem números de protocolo falsos e orientarem ligações para o número de telefone 11 90533 0697.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Para dar credibilidade ao golpe, o atendente frequentemente se identifica com o nome Ricardo de Menezes e instrui as vítimas a realizarem transferências via Pix para contas de terceiros.",
+     "citacoes": [
+      "R-017",
+      "R-072",
+      "R-102",
+      "R-175",
+      "R-201",
+      "R-208",
+      "R-294"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Chaves e contas",
+   "frases": [
+    {
+     "texto": "ana.ferreira53@yahoo.com.br (chave Pix email) aparece em 3 relato(s).",
+     "citacoes": [
+      "R-072",
+      "R-175",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "lucas.soares14@outlook.com (chave Pix email) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-042",
+      "R-208"
+     ]
+    },
+    {
+     "texto": "e1db3a7a-a0ec-bcde-d92a-f01c034c6745 (chave Pix aleatoria) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-067",
+      "R-201"
+     ]
+    },
+    {
+     "texto": "9648c09a-909a-87f9-f0dd-7ab034d78238 (chave Pix aleatoria) aparece em 2 relato(s).",
+     "citacoes": [
+      "R-102",
+      "R-163"
+     ]
+    },
+    {
+     "texto": "98953281299 (telefone) aparece em 1 relato(s).",
+     "citacoes": [
+      "R-175"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Próximos passos",
+   "frases": [
+    {
+     "texto": "Solicitar o bloqueio cautelar das chaves Pix e das contas dos titulares envolvidos no esquema fraudulento.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Entrar em contato com as vítimas para prestar suporte e consolidar as informações sobre a fraude relatada.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    },
+    {
+     "texto": "Comunicar os casos e repassar os dados da quadrilha para as autoridades policiais competentes.",
+     "citacoes": [
+      "R-017",
+      "R-042",
+      "R-067",
+      "R-072",
+      "R-102",
+      "R-163",
+      "R-175",
+      "R-201",
+      "R-204",
+      "R-208",
+      "R-294"
+     ]
+    }
+   ]
+  }
+ ],
+ "do_cache": false,
+ "gerado_em": "2026-11-28T12:07:56"
+}

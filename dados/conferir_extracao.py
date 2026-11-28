@@ -53,15 +53,15 @@ if __name__ == "__main__":
     ap.add_argument("--fonte", default="cache")
     ap.add_argument("--detalhe", action="store_true")
     a = ap.parse_args()
-    gab = {f["id"]: f for f in json.loads((RAIZ / "dados" / "gabarito.json").read_text())["relatos"]}
+    gab = {f["id"]: f for f in json.loads((RAIZ / "dados" / "gabarito.json").read_text(encoding="utf-8"))["relatos"]}
     if a.fonte == "regex":
         from backend.app.regex_base import extrair
-        rel = {r["id"]: r["texto"] for r in json.loads((RAIZ / "dados" / "relatos.json").read_text())}
+        rel = {r["id"]: r["texto"] for r in json.loads((RAIZ / "dados" / "relatos.json").read_text(encoding="utf-8"))}
         ex = [extrair(i, rel[i]) for i in sorted(gab)[: a.n]]
     else:
         from backend.app.contrato import Extracao
         arqs = sorted((RAIZ / "cache" / "extracao").glob("R-*.json"))[: a.n]
-        ex = [Extracao(**json.loads(p.read_text())) for p in arqs]
+        ex = [Extracao(**json.loads(p.read_text(encoding="utf-8"))) for p in arqs]
     if not ex:
         raise SystemExit("nenhuma extração em cache/extracao/ (um Extracao por arquivo, R-xxx.json)")
     tot = {}

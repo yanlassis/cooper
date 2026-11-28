@@ -62,15 +62,15 @@ def carregar_extracoes(fonte: str, ids: list[str]):
         return [extracao(por_id[r]) for r in ids]
     if fonte == "regex":
         from .regex_base import extrair
-        rel = {r["id"]: r["texto"] for r in json.loads((RAIZ / "dados" / "relatos.json").read_text())}
+        rel = {r["id"]: r["texto"] for r in json.loads((RAIZ / "dados" / "relatos.json").read_text(encoding="utf-8"))}
         return [extrair(r, rel[r]) for r in ids]
     from .servico import extracoes_do_cache  # extração real do LLM (cache/extracao/)
     return extracoes_do_cache(ids)
 
 
 def calcular(conjunto: str = "teste", fonte: str = "oraculo", params=None) -> Metricas:
-    gab = json.loads((RAIZ / "dados" / "gabarito.json").read_text())
-    split = json.loads((RAIZ / "dados" / "split.json").read_text())
+    gab = json.loads((RAIZ / "dados" / "gabarito.json").read_text(encoding="utf-8"))
+    split = json.loads((RAIZ / "dados" / "split.json").read_text(encoding="utf-8"))
     ids = split[conjunto] if conjunto in split else [f["id"] for f in gab["relatos"]]
     ex = carregar_extracoes(fonte, ids)
     verdade = rotulos_verdade(gab, ids)
