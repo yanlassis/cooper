@@ -109,3 +109,11 @@ def test_linha_do_tempo_cobre_o_grupo():
         assert abs(sum(p.prejuizo for p in lt) - d.grupo.prejuizo) < 0.05
         novas = [c for p in lt for c in p.chaves_novas]
         assert len(novas) == len(set(novas))            # cada chave é "nova" uma vez só
+
+
+def test_nome_completo_vem_da_evidencia():
+    from backend.app.ligar import _nome_completo
+    assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo Menezes")) == "ricardo menezes"
+    assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo de Menezes")) == "ricardo menezes"
+    assert _nome_completo(Campo(valor="Ricardo", evidencia="Ricardo me ligou dizendo")) == "ricardo"
+    assert _nome_completo(Campo(valor="Bruna", evidencia="uma moça chamada Bruna")) == "bruna"
