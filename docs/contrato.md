@@ -23,3 +23,7 @@ Regra: chave Pix que recebe de 3 ou mais vítimas em até 7 dias (`backend/app/a
 - `NumerosChave.laranjas_provaveis`: quantas chaves têm alerta.
 
 O Cooper só aponta, nunca acusa: o texto do motivo sempre termina com "revisar antes de qualquer bloqueio".
+
+## Linha do tempo do grupo (campo opcional, 28/11 ~10:10)
+
+`DetalheGrupo.linha_do_tempo`: uma entrada por semana (segunda a domingo), do primeiro ao último relato, sem pular semana vazia. Cada `PontoTempo` traz `relatos`, `prejuizo`, `chaves` ativas na semana e `chaves_novas` (a chave aparece pela primeira vez → troca de laranja).
