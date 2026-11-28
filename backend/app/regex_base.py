@@ -18,7 +18,7 @@ RE_CNPJ = re.compile(r"\b\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}\b")
 RE_CPF = re.compile(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b")
 RE_TEL = re.compile(r"(?:\+55\s?)?\(?\b\d{2}\)?\s?9\s?\d{4}[\s-]?\d{4}\b")
 RE_PERFIL = re.compile(r"(?<![\w.])@[a-zA-Z][\w.]{2,}")
-RE_URL = re.compile(r"\b(?:https?://)?(?:www\.)?[a-z0-9-]+\.(?:com|net|org)(?:\.br)?(?:/[\w/-]*)?", re.I)
+RE_URL = re.compile(r"\b(?:https?://)?(?:www\.)?[a-z0-9-]+\.(?:com|net|org)(?:\.br)?(?:/[\w./-]*[\w/])?", re.I)
 RE_PROTO = re.compile(r"protocolo\D{0,15}([A-Z]{2,5}-\d{4,8}|\d{4}/\d{4,8})", re.I)
 
 

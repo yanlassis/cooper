@@ -73,6 +73,8 @@ def pistas(e: Extracao) -> Pistas:
         n = nz.telefone(_v(t))
         if n:
             p.nucleo.add("telefone:" + n)
+            # o mesmo número pode aparecer como "contato" em outro relato: os dois são infraestrutura
+            p.tracos["telefone_contato"].add(n)
     a = e.assinatura
     if a:
         tel = nz.telefone(_v(a.telefone_contato))

@@ -74,3 +74,14 @@ def test_gabarito_A_e_D_separadas_no_teste():
     for ms in ag.grupos.values():
         c = Counter(por[m]["quadrilha"] or "iso" for m in ms)
         assert len(c) == 1, f"grupo misturado: {c}"
+
+
+def test_relatos_ao_vivo_com_regex():
+    from backend.app import servico
+    from backend.app.regex_base import extrair
+    gab = {f["id"]: f["quadrilha"] for f in json.loads((RAIZ / "dados" / "gabarito.json").read_text())["relatos"]}
+    ag = servico._ag("completo")
+    quad = {g: Counter(gab[m] for m in ms).most_common(1)[0][0] for g, ms in ag.grupos.items()}
+    for c in json.loads((RAIZ / "dados" / "ao_vivo.json").read_text()):
+        r = servico.ligar_novo(extrair(c["id"], c["texto"]))
+        assert (quad.get(r["grupo_id"]) if r["grupo_id"] else None) == c["esperado"], c["id"]
