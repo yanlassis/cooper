@@ -14,7 +14,8 @@ Compara, para cada método:
 Como conta: olha cada PAR de relatos.
   - Ligação certa: o par está junto na resposta e no gabarito.
   - Ligação errada: o par está junto na resposta, mas o gabarito diz que não.
-  - Total de ligações certas possíveis: 3 quadrilhas de 4 relatos = 3 x 6 = 18.
+  - Total de ligações certas possíveis: soma de n x (n - 1) / 2 para cada quadrilha
+    de n relatos no gabarito (o script calcula e mostra no cabeçalho).
   - Isolado como caso novo: relato isolado no gabarito que ficou sozinho na resposta.
   - Quadrilha inteira: todos os relatos dela num grupo só, sem nenhum relato de fora.
 """
