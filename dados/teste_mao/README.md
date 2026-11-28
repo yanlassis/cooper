@@ -1,4 +1,6 @@
-# Teste com relatos escritos à mão
+# Teste com relatos escritos à mão (sem gabarito)
+
+> **Status:** o gabarito original destes 15 relatos foi perdido. Por isso, este conjunto fica registrado como **teste sem gabarito** (útil para inspeção qualitativa e consistência entre rodadas). O **teste oficial com gabarito** de relatos escritos à mão passa a ser o **kit do dia** em `dados/kit_dia/` (12 cartões com gabarito sorteado por código e lacrado em `dados/kit_dia/gabarito.sha256`).
 
 Os 300 relatos de `dados/` saem de um gerador em que o próprio time planta os traços da quadrilha, então o método acerta por construção. Este teste quebra esse círculo: relatos escritos à mão, do jeito que uma vítima escreve, por pessoas do time que **não viram o gabarito**. Elas receberam só um resumo do caso, na voz da vítima.
 
@@ -31,7 +33,7 @@ Sem chave de API, o `avaliar.py` funciona com o `grupos_llm.json` commitado.
 | `resposta_gemini_N.json` | Resposta completa do Gemini na rodada N: traços com o trecho de prova, ligações e grupos |
 | `grupos_llm_N.json` | Só o mapa relato → grupo da rodada N, lido pelo `avaliar.py` |
 | `rodadas_temperatura_padrao/` | As 3 primeiras rodadas, com a temperatura padrão do modelo |
-| `gabarito.json` | Ainda não chegou |
+| `gabarito.json` | Perdido (estes 15 relatos ficam como teste sem gabarito; avaliação oficial em `dados/kit_dia/`) |
 
 ## Andamento
 
@@ -42,4 +44,4 @@ Sem chave de API, o `avaliar.py` funciona com o `grupos_llm.json` commitado.
 
 ## Resultado
 
-(preencher quando o gabarito chegar: `python dados/teste_mao/avaliar.py relatos_mao.json gabarito.json grupos_llm_1.json grupos_llm_2.json grupos_llm_3.json`)
+Sem pontuação numérica contra gabarito porque o gabarito original foi perdido. Os 15 relatos e as 6 rodadas permanecem aqui como registro de consistência sem gabarito; para a métrica oficial em relatos escritos à mão (LLM × regex), veja o **kit do dia** em `dados/kit_dia/` (`dados/kit_dia/avaliar_kit.py`).
