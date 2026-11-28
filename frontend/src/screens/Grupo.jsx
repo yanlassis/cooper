@@ -68,16 +68,26 @@ export default function Grupo({ id, voltar }) {
         </div>
       </div>
 
+      <nav className="sumario" aria-label="Seções da quadrilha">
+        {d.linha_do_tempo?.length > 0 && <a href="#linha-do-tempo">Linha do tempo</a>}
+        <a href="#pistas">Chaves e pistas</a>
+        <a href="#ligacoes">Ligações ({d.ligacoes.length})</a>
+        <a href="#dossie">Dossiê</a>
+        <a href="#relatos">Relatos ({d.relatos.length})</a>
+      </nav>
+
       {d.linha_do_tempo && d.linha_do_tempo.length > 0 && (
-        <TimelineSemanal pontos={d.linha_do_tempo} />
+        <div id="linha-do-tempo">
+          <TimelineSemanal pontos={d.linha_do_tempo} />
+        </div>
       )}
 
       <div className="cols">
         <div className="stack">
-          <div className="card">
+          <div className="card" id="pistas">
             <div className="card-head">
               <h3>Chaves Pix ({d.entidades.chaves.length})</h3>
-              <span className="muted small">contas de destino</span>
+              <span className="muted small">contas que receberam o Pix</span>
             </div>
             <div className="ent">
               {d.entidades.chaves.map((k) => (
@@ -104,8 +114,8 @@ export default function Grupo({ id, voltar }) {
             </div>
 
             <div className="card-head" style={{ marginTop: 24 }}>
-              <h3>Traços de infraestrutura</h3>
-              <span className="muted small">o que a quadrilha repete</span>
+              <h3>Pistas que a quadrilha repete</h3>
+              <span className="muted small">o que liga os relatos além da chave</span>
             </div>
             <div className="ent">
               {d.entidades.tracos.map((t, idx) => (
@@ -116,17 +126,17 @@ export default function Grupo({ id, voltar }) {
                     <span className="mono">{t.valor}</span>
                   </div>
                   <span className={`small ${t.peso >= 1 ? 'tag-infra' : 'muted'}`}>
-                    {t.peso >= 1 ? 'infraestrutura (une)' : 'traço auxiliar'}
+                    {t.peso >= 1 ? 'liga sozinha' : 'só reforça'}
                   </span>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="card">
+          <div className="card" id="ligacoes">
             <div className="card-head">
-              <h3>Ligações entre casos</h3>
-              <span className="muted small">conexões identificadas</span>
+              <h3>Ligações entre relatos</h3>
+              <span className="muted small">por que cada relato entrou aqui</span>
             </div>
             {d.ligacoes.map((l, i) => {
               const k = `${l.de}-${l.para}`
@@ -161,11 +171,26 @@ export default function Grupo({ id, voltar }) {
         </div>
 
         <div className="stack">
-          {(dossie || gerando) && (
-            <div className="card salvia dossie">
+          {!dossie && !gerando && (
+            <div className="card salvia dossie" id="dossie">
               <div className="card-head">
-                <h2>Dossiê Consolidado para Autoridades / MED</h2>
-                {gerando && <span className="muted small">gerando via LLM…</span>}
+                <h2>Dossiê</h2>
+              </div>
+              <p className="muted" style={{ marginBottom: 16 }}>
+                Um resumo da quadrilha para a contestação no MED 2.0 e para a polícia: prejuízo, contas laranja e
+                próximos passos. Cada frase cita os relatos de onde saiu; clique na citação para abrir o relato.
+              </p>
+              <button type="button" className="btn" onClick={gerar}>
+                Gerar dossiê da quadrilha
+              </button>
+            </div>
+          )}
+
+          {(dossie || gerando) && (
+            <div className="card salvia dossie" id="dossie">
+              <div className="card-head">
+                <h2>Dossiê para o MED 2.0 e a polícia</h2>
+                {gerando && <span className="muted small">gerando o dossiê, leva alguns segundos…</span>}
               </div>
               {dossie &&
                 dossie.secoes.map((s) => (
@@ -196,9 +221,9 @@ export default function Grupo({ id, voltar }) {
             </div>
           )}
 
-          <div className="card-head" style={{ marginBottom: 0 }}>
+          <div className="card-head" style={{ marginBottom: 0 }} id="relatos">
             <h2>Relatos das vítimas ({d.relatos.length})</h2>
-            <span className="muted small">trechos grifados são as evidências de infraestrutura</span>
+            <span className="muted small">os trechos marcados são as pistas encontradas</span>
           </div>
 
           {relatos.map((x) => (

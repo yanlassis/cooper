@@ -4,20 +4,15 @@ import { getMetricas } from '../api.js'
 const LINHAS = [
   [
     'precisao',
-    'Precisão por pares',
-    'De cada 100 ligações feitas pelo sistema, quantas ligam casos que de fato pertencem à mesma quadrilha',
+    'Ligações certas',
+    'De cada 100 ligações que o sistema fez, quantas juntaram vítimas da mesma quadrilha. Nome técnico: precisão.',
   ],
   [
     'revocacao',
-    'Revocação por pares',
-    'Dos pares de relatos da mesma quadrilha, quantos foram correlacionados com sucesso',
+    'Ligações encontradas',
+    'Das ligações que deveriam existir entre vítimas da mesma quadrilha, quantas foram feitas. Nome técnico: revocação.',
   ],
-  ['f1', 'F1-Score', 'Média harmônica entre precisão e revocação'],
-  [
-    'ari',
-    'ARI (Adjusted Rand Index)',
-    'Concordância matemática do agrupamento gerado com o gabarito real',
-  ],
+  ['ari', 'Índice de agrupamento (ARI)', 'Concordância dos grupos com o gabarito, de 0 a 1. Para quem quer o número técnico.'],
 ]
 
 export default function Metricas() {
@@ -33,36 +28,39 @@ export default function Metricas() {
     <>
       <div className="page-head">
         <div>
-          <h1>Métricas Comparativas</h1>
+          <h1>Resultados do teste</h1>
           <p className="muted">
-            Avaliação comparativa no conjunto de validação ({m.teste?.descricao || '20% de teste'}). Dados que o algoritmo nunca viu durante a calibração.
+            {m.teste?.relatos || 60} relatos simulados que o Cooper não viu durante o ajuste. A comparação é com o cruzamento só pela
+            chave Pix, que é como se faz hoje.
           </p>
         </div>
       </div>
 
       {m.fonte === 'exemplo' && (
         <div className="banner">
-          Valores de referência: a API local ainda está inicializando ou rodando com cache de ensaio.
+          Valores de exemplo: o servidor não respondeu agora. Recarregue em alguns segundos para ver os números medidos.
         </div>
       )}
 
       <div className="mcols">
-        <Coluna titulo="Como se resolve hoje: Só chave Pix" d={m.chave} alt />
-        <Coluna titulo="Cooper: Chave + Traços de infraestrutura" d={m.completo} destaque />
+        <Coluna titulo="Hoje: só pela chave Pix" d={m.chave} alt />
+        <Coluna titulo="Com o Cooper: chave Pix e pistas repetidas" d={m.completo} destaque />
       </div>
 
       <div className="card white" style={{ marginTop: 24 }}>
         <div className="card-head">
-          <h3>Teste honesto: Relatos escritos à mão ({m.kit?.relatos ?? 17} casos reais)</h3>
-          <span className="muted small">docs/kit-relatos</span>
+          <h3>Relatos escritos à mão ({m.kit?.relatos ?? 12})</h3>
+          <span className="muted small">gabarito lacrado antes de os relatos existirem</span>
         </div>
         <p className="muted" style={{ lineHeight: 1.6 }}>
-          {m.kit?.ligacoes_total != null
-            ? `Nos relatos escritos por pessoas que não sabiam de qual quadrilha eram, o Cooper acertou ${m.kit.ligacoes_certas} de ${m.kit.ligacoes_total} ligações de traços, com 0 falso-positivos; a busca por texto/regex sem IA acertou apenas ${m.kit.regex}.`
-            : 'Em 17 relatos escritos por pessoas que não sabiam de qual quadrilha eram: o Cooper separou as quadrilhas e achou as ligações por infraestrutura sem fundir kits vendidos prontos, enquanto a busca por texto tradicional sem IA não encontrou correlações.'}
+          Relatos escritos pelo time, sem saber de qual quadrilha eram. Só pela chave Pix, {m.kit?.so_chave ?? 2} de{' '}
+          {m.kit?.ligacoes_total ?? 12} ligações apareceram. O Cooper achou {m.kit?.ligacoes_certas ?? 4} de{' '}
+          {m.kit?.ligacoes_total ?? 12}, com {m.kit?.erradas ?? 0} ligações erradas, e as iscas (nome parecido, sem a mesma
+          chave, telefone ou perfil) ficaram de fora ({m.kit?.iscas ?? '2 de 2'}). É pouco, e por isso toda ligação passa
+          pelo analista.
         </p>
         <div className="kit-callout">
-          <strong>Por que a IA é indispensável?</strong> Diferentes vítimas descrevem o mesmo golpe com palavras totalmente distintas (ex: <em>"ligue no 11 3013-5590"</em> vs <em>"pediram para eu retornar para o telefone fixo 30135590"</em>). Um regex simples erra; o LLM normaliza os fatos e extrai a infraestrutura.
+          <strong>Por que usar IA?</strong> Vítimas diferentes descrevem o mesmo golpe com palavras diferentes (<em>"ligue no 11 3013-5590"</em> e <em>"pediram para eu retornar no fixo 30135590"</em>). Uma busca por texto exato perde essa ligação; a IA lê as duas como o mesmo telefone.
         </div>
       </div>
     </>
@@ -83,7 +81,7 @@ function Coluna({ titulo, d, alt, destaque }) {
         return (
           <div className="mrow" key={k}>
             <div className="muted small">{nome}</div>
-            <div className="v">{val.toFixed(2).replace('.', ',')}</div>
+            <div className="v">{k === 'ari' ? val.toFixed(2).replace('.', ',') : `${Math.round(val * 100)}%`}</div>
             <div className={'bar' + (alt ? ' alt' : '')}>
               <div style={{ width: `${Math.max(0, Math.min(1, val)) * 100}%` }} />
             </div>
@@ -93,26 +91,26 @@ function Coluna({ titulo, d, alt, destaque }) {
       })}
 
       <div className="mrow">
-        <div className="muted small">Quadrilhas recuperadas</div>
+        <div className="muted small">Quadrilhas encontradas inteiras</div>
         <div className="v">
           {d.quadrilhas[0]} de {d.quadrilhas[1]}
         </div>
         <div className="muted small">
-          Grupo com pureza ≥ 90% e cobertura ≥ 80% do gabarito
+          Grupo com pelo menos 90% de vítimas certas e 80% da quadrilha reunida
         </div>
       </div>
 
       <div className="mrow">
-        <div className="muted small">Isolados que ficaram sozinhos (ruído não agrupado)</div>
+        <div className="muted small">Casos sem quadrilha mantidos sozinhos</div>
         <div className="v">
           {d.isolados[0]} de {d.isolados[1]}
         </div>
-        <div className="muted small">Casos independentes preservados sem falsas conexões</div>
+        <div className="muted small">O sistema não forçou ligação onde não havia</div>
       </div>
 
       {d.ligacoes_falsas != null && (
         <div className="mrow">
-          <div className="muted small">Ligações falsas entre casos distintos</div>
+          <div className="muted small">Ligações erradas (vítimas de quadrilhas diferentes)</div>
           <div className="v" style={{ color: d.ligacoes_falsas > 0 ? 'var(--risco-txt)' : 'var(--ok-txt)' }}>
             {d.ligacoes_falsas}
           </div>

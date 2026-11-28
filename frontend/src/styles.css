@@ -984,3 +984,106 @@ ul.clean li {
   .main { padding: 24px 20px 48px; }
   .stats, .cols, .novo-grid, .mcols { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   Alinhamento ao DESIGN.md (o mesmo da landing): branco, tinta e um cobalto
+   raro; plano (filete de 1px, sem sombra); Geist 500 nos títulos; sálvia só
+   no palco da landing. Sobrescreve as regras acima sem mudar a estrutura.
+   ========================================================================== */
+h1, h2, h3 { font-weight: 500; }
+h1 { font-size: clamp(28px, 2.6vw, 36px); letter-spacing: -0.04em; line-height: 1.05; }
+h2 { letter-spacing: -0.03em; }
+.bold, .gitem .t { font-weight: 500; }
+
+/* barra lateral clara, como a nav da landing */
+.side {
+  background: #ffffff;
+  color: var(--tinta);
+  border-right: 1px solid #e3e8ee;
+}
+.brand { text-decoration: none; color: inherit; }
+.brand span { color: var(--tinta); font-weight: 600; letter-spacing: -0.05em; }
+.nav button { color: var(--grafite); font-weight: 500; }
+.nav button:hover { background: var(--nevoa); color: var(--tinta); }
+.nav button.on { background: var(--tinta); color: #ffffff; font-weight: 500; }
+.nav-dica {
+  display: block;
+  margin-top: 1px;
+  font-size: 12px;
+  font-weight: 400;
+  color: inherit;
+  opacity: 0.72;
+}
+.side-foot { color: var(--grafite); font-size: 13px; }
+.side-foot a { color: var(--tinta); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.side-foot a:hover { color: var(--cobalto); }
+.status-api { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500; color: var(--tinta); }
+.status-api i { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); flex: none; }
+.status-api.mock i { background: var(--analise); }
+
+/* tiles e cartões: névoa, sem sombra */
+.stat { background: var(--nevoa); }
+.card.salvia { background: var(--nevoa); }
+.seg button.on { box-shadow: none; background: var(--tinta); color: #ffffff; }
+.graph-wrap, .graph-controls, .graph-tooltip, .gitem:hover { box-shadow: none; }
+.graph-tooltip { border: 1px solid #d5dde6; }
+.gitem:hover { border-color: var(--tinta); }
+.dot.laranja { box-shadow: none; outline: 1.5px solid var(--risco); outline-offset: 1px; }
+.alerta-box { border-radius: 8px; border-color: transparent; }
+.alerta-box strong { font-weight: 500; }
+.step-badge-laranja { font-weight: 500; }
+
+/* atalhos do painel: o que dá para fazer aqui */
+.atalhos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 24px;
+}
+.atalho {
+  appearance: none;
+  text-align: left;
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px;
+  border: 1px solid #d5dde6;
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--tinta);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 180ms cubic-bezier(.2, .7, .2, 1), transform 180ms cubic-bezier(.2, .7, .2, 1);
+}
+.atalho:hover { border-color: var(--tinta); transform: translateY(-2px); }
+.atalho:active { transform: scale(0.99); }
+.atalho:focus-visible { outline: 2px solid var(--cobalto); outline-offset: 3px; }
+.atalho strong { font-weight: 500; font-size: 15px; }
+.atalho span { font-size: 13px; color: var(--grafite); line-height: 1.45; }
+.atalho .seta { color: var(--cobalto); }
+
+/* sumário da tela do grupo */
+.sumario {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0 0 20px;
+  padding: 12px 0;
+  background: #ffffff;
+  border-bottom: 1px solid #e3e8ee;
+  font-size: 14px;
+}
+.sumario a { color: var(--grafite); text-decoration: none; }
+.sumario a:hover { color: var(--cobalto); }
+
+@media (max-width: 1100px) {
+  .atalhos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .atalhos { grid-template-columns: 1fr; }
+}
+
+.ent-row > div { min-width: 0; }
+.ent-row .mono { overflow-wrap: anywhere; }

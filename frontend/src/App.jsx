@@ -10,9 +10,9 @@ import { useUsandoMock } from './api.js'
 const BASE = '/painel'
 
 const NAV = [
-  [BASE, 'Painel'],
-  [`${BASE}/relato-novo`, 'Relato novo'],
-  [`${BASE}/metricas`, 'Métricas'],
+  [BASE, 'Painel', 'quadrilhas e grafo de relatos'],
+  [`${BASE}/relato-novo`, 'Relato novo', 'analisar uma contestação'],
+  [`${BASE}/metricas`, 'Resultados', 'o que o teste mostrou'],
 ]
 
 function parseLocation() {
@@ -71,46 +71,44 @@ export default function App() {
   return (
     <div className="app">
       <aside className="side">
-        <div
-          className="brand"
-          style={{ cursor: 'pointer' }}
-          onClick={() => navegar(BASE)}
-        >
-          <img src="/cooper-simbolo-branco.svg" width="30" height="30" alt="" />
+        <a className="brand" href="/" title="Voltar à página inicial">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M24 9.5A10 10 0 1 0 24 22.5" stroke="#0c1424" strokeWidth="3.2" strokeLinecap="round" />
+            <circle cx="24.5" cy="9" r="3" fill="#2a45e0" />
+            <circle cx="24.5" cy="23" r="3" fill="#2a45e0" />
+          </svg>
           <span>cooper</span>
-        </div>
+        </a>
         <nav className="nav">
-          {NAV.map(([path, nome]) => (
+          {NAV.map(([path, nome, dica]) => (
             <button
               key={path}
               type="button"
               className={ativo === path ? 'on' : ''}
+              aria-current={ativo === path ? 'page' : undefined}
               onClick={() => navegar(path)}
             >
               {nome}
+              <span className="nav-dica">{dica}</span>
             </button>
           ))}
         </nav>
         <div className="side-foot">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
-            <span
-              style={{
-                width: 8,
-                height: 8,
-                borderRadius: '50%',
-                background: mock ? '#f6ad55' : '#48bb78',
-                display: 'inline-block',
-              }}
-            />
-            <span style={{ color: mock ? '#fbd38d' : '#9ae6b4', fontWeight: 500 }}>
-              {mock ? 'Modo demonstração' : 'Conectado à API'}
-            </span>
+          <div className={`status-api ${mock ? 'mock' : ''}`}>
+            <i aria-hidden="true" />
+            {mock ? 'Modo demonstração: servidor fora do ar' : 'Conectado ao servidor'}
           </div>
-          <span style={{ opacity: 0.65, fontSize: 12 }}>Dados sintéticos calibrados</span>
+          <p style={{ marginBottom: 12 }}>Relatos simulados para teste.</p>
+          <a href="/">← Página inicial</a>
         </div>
       </aside>
       <main className="main">
-        {rota.tela === 'painel' && <Painel abrirGrupo={irParaGrupo} />}
+        {rota.tela === 'painel' && (
+          <Painel
+            abrirGrupo={irParaGrupo}
+            irPara={(r) => navegar(r === 'relato' ? `${BASE}/relato-novo` : `${BASE}/metricas`)}
+          />
+        )}
         {rota.tela === 'grupo' && (
           <Grupo id={rota.grupoId} voltar={() => navegar(BASE)} />
         )}

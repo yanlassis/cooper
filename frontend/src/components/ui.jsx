@@ -21,10 +21,10 @@ export function Legenda({ completo }) {
     <div className="legend">
       <span><i className="dot tinta" />relato</span>
       <span><i className="dot cobalto" />chave Pix</span>
-      <span><i className="dot laranja" />laranja provável</span>
-      {completo && <span><i className="diamond" />traço de infraestrutura</span>}
-      {completo && <span><i className="dash" />ligação por traço</span>}
-      <span><i className="dot risco" />isolado</span>
+      <span><i className="dot laranja" />conta laranja provável</span>
+      {completo && <span><i className="diamond" />pista em comum (telefone, perfil, link)</span>}
+      {completo && <span><i className="dash" />ligação por pista</span>}
+      <span><i className="dot risco" />caso sem grupo</span>
     </div>
   )
 }
@@ -63,7 +63,7 @@ export function TimelineSemanal({ pontos = [] }) {
       <div className="card-head">
         <div>
           <h3>Linha do tempo da quadrilha</h3>
-          <p className="muted small">Evolução semanal: volume de vítimas, valores e substituição de laranjas</p>
+          <p className="muted small">Vítimas e prejuízo por semana, e quando a quadrilha trocou de conta laranja</p>
         </div>
       </div>
       <div className="timeline-track">
@@ -85,7 +85,7 @@ export function TimelineSemanal({ pontos = [] }) {
                 <span className="step-valor muted small">R$ {Math.round(p.prejuizo || 0).toLocaleString('pt-BR')}</span>
                 {hasNovas && (
                   <span className="step-badge-laranja" title={`Novas contas identificadas: ${p.chaves_novas.join(', ')}`}>
-                    ⚡ Troca de laranja
+                    Trocou de laranja
                   </span>
                 )}
               </div>
