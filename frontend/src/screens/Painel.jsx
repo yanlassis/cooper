@@ -3,7 +3,7 @@ import Graph from '../components/Graph.jsx'
 import { Chip, Legenda } from '../components/ui.jsx'
 import { getGrupos, brl, pct, dataBR } from '../api.js'
 
-export default function Painel({ abrirGrupo }) {
+export default function Painel({ abrirGrupo, irPara }) {
   const [modo, setModo] = useState('completo')
   const [dados, setDados] = useState(null)
   const [carregando, setCarregando] = useState(false)
@@ -36,11 +36,11 @@ export default function Painel({ abrirGrupo }) {
     <>
       <div className="page-head">
         <div>
-          <h1>Painel de Fraudes</h1>
+          <h1>Quadrilhas de golpe no Pix</h1>
           <p className="muted">
             {completo
-              ? 'Cooper: relatos ligados pela chave Pix e pela infraestrutura repetida (telefone de contato, WhatsApp, link do token, perfil).'
-              : 'Como se vê hoje no banco: cada relato só se liga a outro quando a chave Pix é a mesma. As quadrilhas trocam de laranja e somem em dezenas de casos soltos.'}
+              ? 'Com o Cooper: relatos ligados pela mesma chave Pix e pelas pistas que a quadrilha repete, como o telefone de retorno, o WhatsApp, o link ou o perfil.'
+              : 'Como é hoje no banco: um relato só se liga a outro quando a chave Pix é a mesma. Como a quadrilha troca de conta laranja, ela se espalha em vários casos soltos.'}
           </p>
         </div>
         <div className="seg" role="group" aria-label="Modo de ligação">
@@ -49,50 +49,80 @@ export default function Painel({ abrirGrupo }) {
             className={!completo ? 'on' : ''}
             onClick={() => setModo('chave')}
           >
-            Só chave
+            Só chave Pix (hoje)
           </button>
           <button
             type="button"
             className={completo ? 'on' : ''}
             onClick={() => setModo('completo')}
           >
-            Chave + traços
+            Com o Cooper
           </button>
         </div>
+      </div>
+
+      <div className="atalhos" aria-label="O que dá para fazer aqui">
+        <button
+          type="button"
+          className="atalho"
+          onClick={() => document.getElementById('quadrilhas')?.scrollIntoView({ behavior: 'smooth' })}
+        >
+          <strong>Investigar uma quadrilha <span className="seta">↓</span></strong>
+          <span>Relatos, chaves Pix, linha do tempo e as ligações com a prova de cada uma.</span>
+        </button>
+        <button
+          type="button"
+          className="atalho"
+          disabled={!dados?.grupos?.length}
+          onClick={() => dados?.grupos?.[0] && abrirGrupo(dados.grupos[0].abre || dados.grupos[0].id)}
+        >
+          <strong>Gerar um dossiê <span className="seta">→</span></strong>
+          <span>Resumo para a contestação no MED 2.0 e para a polícia, citando os relatos.</span>
+        </button>
+        <button type="button" className="atalho" onClick={() => irPara?.('relato')}>
+          <strong>Analisar um relato novo <span className="seta">→</span></strong>
+          <span>Cole a contestação e veja em segundos se ela pertence a uma quadrilha.</span>
+        </button>
+        <button type="button" className="atalho" onClick={() => setModo(completo ? 'chave' : 'completo')}>
+          <strong>{completo ? 'Ver como é hoje' : 'Ver com o Cooper'} <span className="seta">⇄</span></strong>
+          <span>
+            {completo
+              ? 'Ligue só pela chave Pix e veja as quadrilhas se desfazerem em casos soltos.'
+              : 'Volte a ligar pelas pistas que a quadrilha repete e veja os grupos se formarem.'}
+          </span>
+        </button>
       </div>
 
       <div className="stats">
         <Stat
           num={n ? n.relatos : '—'}
           lab="relatos analisados"
-          src={n?.fonte || 'dados sintéticos calibrados'}
+          src="relatos simulados para teste"
         />
         <Stat
           num={n ? n.grupos : '—'}
-          lab={completo ? 'quadrilhas identificadas' : 'grupos e casos soltos'}
-          src={
-            completo
-              ? '4 de 4 quadrilhas recuperadas'
-              : '0 de 4 quadrilhas recuperadas'
-          }
+          lab={completo ? 'quadrilhas encontradas' : 'grupos pequenos'}
+          src={completo ? 'ligadas por chave Pix, telefone ou perfil' : 'só relatos com a mesma chave Pix'}
         />
         <Stat
           num={n ? brl(n.prejuizo_agrupado) : '—'}
-          lab="prejuízo agrupado"
-          src="soma dos valores dos relatos ligados"
+          lab="prejuízo somado"
+          src="valores dos relatos que entraram em algum grupo"
         />
         <Stat
           num={n ? pct(n.pct_ligados) : '—'}
           lab="relatos ligados"
-          src={n ? `${n.isolados} casos sem ligação (ruído)` : ''}
+          src={n ? `${n.isolados} ${n.isolados === 1 ? 'caso ficou' : 'casos ficaram'} sem grupo` : ''}
         />
       </div>
 
       {n?.laranjas_provaveis > 0 && (
-        <div className="alerta-box">
-          <span className="alerta-icon">⚠️</span>
+        <div className="alerta-box" role="note">
           <div>
-            <strong>Alerta de inteligência:</strong> {n.laranjas_provaveis} chave Pix com padrão de possível conta laranja (recebeu de múltiplas vítimas em poucos dias) — revisar antes de qualquer pedido de bloqueio.
+            <strong>
+              {n.laranjas_provaveis} {n.laranjas_provaveis === 1 ? 'chave Pix parece' : 'chaves Pix parecem'} conta laranja.
+            </strong>{' '}
+            {n.laranjas_provaveis === 1 ? 'Recebeu' : 'Receberam'} de várias vítimas em poucos dias. Revise antes de pedir bloqueio.
           </div>
         </div>
       )}
@@ -112,13 +142,13 @@ export default function Painel({ abrirGrupo }) {
       </div>
 
       {dados && (
-        <div className="grupos-section">
+        <div className="grupos-section" id="quadrilhas">
           <div className="card-head">
-            <h2>{completo ? 'Quadrilhas identificadas' : 'Grupos formados só por chave Pix'}</h2>
+            <h2>{completo ? 'Quadrilhas encontradas' : 'Grupos formados só pela chave Pix'}</h2>
             <span className="muted small">
               {completo
-                ? 'Clique num grupo para inspecionar as evidências e emitir o dossiê'
-                : 'Muitos núcleos pequenos devido à rotação semanal de contas laranja'}
+                ? 'Abra uma quadrilha para ver os relatos, as provas e gerar o dossiê'
+                : 'A quadrilha troca de conta laranja toda semana e se espalha em grupos pequenos'}
             </span>
           </div>
 
@@ -159,7 +189,7 @@ export default function Painel({ abrirGrupo }) {
                   )}
                 </div>
                 <div className="gitem-action">
-                  <span>Investigar quadrilha →</span>
+                  <span>Abrir quadrilha →</span>
                 </div>
               </button>
             ))}

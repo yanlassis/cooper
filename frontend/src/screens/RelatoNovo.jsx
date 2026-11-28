@@ -87,7 +87,7 @@ export default function RelatoNovo({ abrirGrupo }) {
         <div>
           <h1>Relato novo</h1>
           <p className="muted">
-            Cole um relato real ou digite com as suas palavras. O Cooper extrai as pistas, normaliza a infraestrutura e determina a qual quadrilha ele pertence.
+            Cole o texto da contestação ou escreva com as suas palavras. O Cooper separa as pistas (chave Pix, telefone, perfil, link) e diz se o relato pertence a uma quadrilha já conhecida, e por quê.
           </p>
         </div>
       </div>
@@ -121,7 +121,7 @@ export default function RelatoNovo({ abrirGrupo }) {
             disabled={carregando || !texto.trim()}
           >
             {carregando && <span className="spin" />}
-            Ligar ao grupo
+            Analisar relato
           </button>
         </div>
 
@@ -130,26 +130,26 @@ export default function RelatoNovo({ abrirGrupo }) {
 
           {!res && !erro && (
             <div className="card empty">
-              O resultado da análise e conexão aparecerá aqui após o envio.
+              Cole um relato ou escolha um dos exemplos embaixo do campo, e clique em “Analisar relato”. O resultado aparece aqui e o relato entra no grafo abaixo.
             </div>
           )}
 
           {res && (
             <div className="card">
               <div className="card-head">
-                <h2>{gid ? nomeGrupo || gid : 'Nenhum grupo: caso novo'}</h2>
+                <h2>{gid ? `Pertence à quadrilha ${nomeGrupo || gid}` : 'Caso novo: nenhuma quadrilha conhecida'}</h2>
                 <ChipConfianca nivel={gid ? res.confianca : 'baixa'} />
               </div>
 
               {res.extracao_por_regras && (
                 <p className="muted small">
-                  Demonstração · extração por regras. O resultado é preliminar: as regras não distinguem o papel de
-                  cada telefone; confirme as pistas antes de agir.
+                  A IA não respondeu e o relato foi lido por regras simples. O resultado é preliminar: as regras não
+                  sabem qual telefone é do golpista; confira as pistas antes de agir.
                 </p>
               )}
 
               <div className="resultado-motivos">
-                <strong>Motivo da classificação:</strong>
+                <strong>Por que:</strong>
                 <ul className="clean" style={{ marginTop: 6 }}>
                   {res.motivos.map((m, idx) => (
                     <li key={idx}>{m}</li>
@@ -160,12 +160,12 @@ export default function RelatoNovo({ abrirGrupo }) {
               {res.extracao && (
                 <div className="extracao-resumo muted small" style={{ marginTop: 12 }}>
                   <span>
-                    Chaves Pix extraídas:{' '}
+                    Chaves Pix encontradas:{' '}
                     <strong>{res.extracao.chaves_pix?.length || 0}</strong>
                   </span>
                   <span> · </span>
                   <span>
-                    Telefones informados:{' '}
+                    Telefones do golpista:{' '}
                     <strong>{res.extracao.telefones_golpista?.length || 0}</strong>
                   </span>
                   {res.extracao.canal?.valor && (
@@ -184,11 +184,11 @@ export default function RelatoNovo({ abrirGrupo }) {
                   style={{ marginTop: 16 }}
                   onClick={() => abrirGrupo(gid)}
                 >
-                  Abrir investigação do grupo →
+                  Abrir a quadrilha →
                 </button>
               ) : (
                 <p className="muted small" style={{ marginTop: 12 }}>
-                  Sem traços repetidos suficientes com quadrilhas catalogadas. O relato fica registrado como caso independente para correlações futuras.
+                  Nenhuma chave Pix, telefone ou perfil em comum com as quadrilhas conhecidas. O Cooper não força a ligação: o caso segue para análise individual.
                 </p>
               )}
             </div>

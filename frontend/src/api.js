@@ -283,7 +283,8 @@ function normalizeMetricas(m) {
     },
     chave: normModo(m.chave),
     completo: normModo(m.completo),
-    kit: m.kit || { relatos: 17, ligacoes_certas: 4, ligacoes_total: 6, regex: '1 de 6' },
+    // /metricas não traz o kit do dia; valores medidos às 14:10 com o lacre conferido (docs/pitch.md)
+    kit: m.kit || { relatos: 12, ligacoes_certas: 4, ligacoes_total: 12, so_chave: 2, erradas: 0, iscas: '2 de 2' },
   }
 }
 
