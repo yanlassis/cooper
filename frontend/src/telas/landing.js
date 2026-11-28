@@ -1,6 +1,7 @@
 import '../styles/landing-panxo.css'
 import { buscarMetricas, enviarRelato } from '../api/cooperApi.js'
 import { EXEMPLOS_AO_VIVO } from '../dados/exemplosAoVivo.js'
+import { escapeHtml } from '../escapeHtml.js'
 
 const CARDS_INICIAIS = [
   {
@@ -413,10 +414,10 @@ export async function renderLanding(container, { onAbrirApp }) {
         quickOut.innerHTML = `
           <div class="px-quick-res">
             <span class="px-signal-pill ${ligado ? 'px-signal-pill--violet' : 'px-signal-pill--mint'}">
-              ${ligado ? `Grupo ${data.grupo_id}` : 'Caso novo (isolado)'}
+              ${ligado ? `Grupo ${escapeHtml(data.grupo_id)}` : 'Caso novo (isolado)'}
             </span>
-            <span class="px-quick-motivo">${data.motivo}</span>
-            <span class="px-quick-traco">${traco}</span>
+            <span class="px-quick-motivo">${escapeHtml(data.motivo)}</span>
+            <span class="px-quick-traco">${escapeHtml(traco)}</span>
           </div>
         `
       } catch {

@@ -1,4 +1,5 @@
 import { buscarMetricas } from '../api/cooperApi.js'
+import { escapeHtml } from '../escapeHtml.js'
 
 function pct(v) {
   return `${(Number(v || 0) * 100).toFixed(1).replace('.', ',')}%`
@@ -27,7 +28,7 @@ function painelModo(titulo, subtitulo, dados, destaque = false) {
   const falsasZero = Number(dados.ligacoes_falsas) === 0
   const tagFalsas = falsasZero
     ? `<span class="cooper-tag cooper-tag--ok">0 ligações falsas</span>`
-    : `<span class="cooper-tag cooper-tag--risco">${dados.ligacoes_falsas} ligações falsas</span>`
+    : `<span class="cooper-tag cooper-tag--risco">${escapeHtml(dados.ligacoes_falsas)} ligações falsas</span>`
 
   return `
     <article class="cooper-painel">
@@ -44,7 +45,7 @@ function painelModo(titulo, subtitulo, dados, destaque = false) {
           <tbody>
             <tr>
               <th>Quadrilhas recuperadas</th>
-              <td class="${destaque ? 'cooper-cobalto' : ''}">${dados.quadrilhas_recuperadas}/${dados.quadrilhas_total}</td>
+              <td class="${destaque ? 'cooper-cobalto' : ''}">${escapeHtml(dados.quadrilhas_recuperadas)}/${escapeHtml(dados.quadrilhas_total)}</td>
             </tr>
             <tr>
               <th>ARI (Adjusted Rand Index)</th>
@@ -52,7 +53,7 @@ function painelModo(titulo, subtitulo, dados, destaque = false) {
             </tr>
             <tr>
               <th>Isolados preservados</th>
-              <td>${dados.isolados_sozinhos}/${dados.isolados_total}</td>
+              <td>${escapeHtml(dados.isolados_sozinhos)}/${escapeHtml(dados.isolados_total)}</td>
             </tr>
           </tbody>
         </table>
@@ -108,25 +109,25 @@ export async function renderMetricas(container) {
         <section class="cooper-tiles">
           <div class="cooper-tile cooper-tile--lead">
             <span class="cooper-tile__label">Quadrilhas recuperadas · Chave + traços</span>
-            <strong class="cooper-display">${completo.quadrilhas_recuperadas}/${completo.quadrilhas_total}</strong>
-            <span class="cooper-tile__legenda">${fonteTexto}</span>
+            <strong class="cooper-display">${escapeHtml(completo.quadrilhas_recuperadas)}/${escapeHtml(completo.quadrilhas_total)}</strong>
+            <span class="cooper-tile__legenda">${escapeHtml(fonteTexto)}</span>
           </div>
 
           <div class="cooper-tile cooper-tile--strong">
             <span class="cooper-tile__label">Só chave Pix (linha de base)</span>
-            <strong class="cooper-display">${chave.quadrilhas_recuperadas}/${chave.quadrilhas_total}</strong>
+            <strong class="cooper-display">${escapeHtml(chave.quadrilhas_recuperadas)}/${escapeHtml(chave.quadrilhas_total)}</strong>
             <span class="cooper-tile__legenda">ARI ${dec(chave.ari)} → ${dec(completo.ari)} (${ganhoAri >= 0 ? '+' : ''}${dec(ganhoAri)})</span>
           </div>
 
           <div class="cooper-tile">
             <span class="cooper-tile__label">Ligações falsas</span>
-            <strong class="cooper-display">${completo.ligacoes_falsas}</strong>
+            <strong class="cooper-display">${escapeHtml(completo.ligacoes_falsas)}</strong>
             <span class="cooper-tile__legenda">Pares sem relação unidos por erro</span>
           </div>
 
           <div class="cooper-tile">
             <span class="cooper-tile__label">Isolados preservados</span>
-            <strong class="cooper-display">${completo.isolados_sozinhos}/${completo.isolados_total}</strong>
+            <strong class="cooper-display">${escapeHtml(completo.isolados_sozinhos)}/${escapeHtml(completo.isolados_total)}</strong>
             <span class="cooper-tile__legenda">Incluindo iscas de nome e frase</span>
           </div>
         </section>
@@ -140,7 +141,7 @@ export async function renderMetricas(container) {
           <h3>Nota metodológica</h3>
           <p class="cooper-small">
             Os parâmetros de ligação foram calibrados exclusivamente nos 80% de treino e avaliados nestes
-            ${data.n_relatos} relatos de ${data.conjunto} (dados sintéticos com gabarito gerado por código antes da reescrita).
+            ${escapeHtml(data.n_relatos)} relatos de ${escapeHtml(data.conjunto)} (dados sintéticos com gabarito gerado por código antes da reescrita).
             Os números são otimistas por virem de traços controlados; o piloto em banco mede a repetição de infraestrutura em relatos reais.
           </p>
         </section>
@@ -149,7 +150,7 @@ export async function renderMetricas(container) {
       corpo.innerHTML = `
         <div class="cooper-painel cooper-erro">
           <strong>Erro ao carregar métricas.</strong>
-          <p class="cooper-label-muted">${err.message}</p>
+          <p class="cooper-label-muted">${escapeHtml(err.message)}</p>
         </div>
       `
     } finally {

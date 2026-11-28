@@ -1,5 +1,6 @@
 import { enviarRelato } from '../api/cooperApi.js'
 import { EXEMPLOS_AO_VIVO } from '../dados/exemplosAoVivo.js'
+import { escapeHtml } from '../escapeHtml.js'
 
 const ROTEIRO_LABEL = {
   falsa_central: 'Falsa central do banco',
@@ -16,14 +17,6 @@ const CANAL_LABEL = {
   sms: 'SMS',
 }
 
-function escapeHtml(str) {
-  return String(str ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;')
-}
 
 function coletarEvidencias(extracao) {
   if (!extracao) return []
@@ -149,7 +142,7 @@ function renderResultado(res, textoOriginal, origem, options) {
     ),
     ...telefones.map((t) =>
       linhaTabela(
-        'Telefone do golpista',
+        res.extracao_por_regras ? 'Telefone mencionado' : 'Telefone do golpista',
         t.valor,
         `<span class="cooper-tag">Núcleo</span>`,
         t.evidencia
@@ -208,7 +201,7 @@ function renderResultado(res, textoOriginal, origem, options) {
           <div class="cooper-decisao__meta">
             <span>Resultado</span>
             <span class="cooper-tag">${escapeHtml(res.relato_id || 'R-NOVO')}</span>
-            ${origem === 'mock' ? '<span class="cooper-tag cooper-tag--atencao">Mock offline</span>' : ''}
+            ${res.extracao_por_regras ? '<span class="cooper-tag cooper-tag--atencao">Demonstração · extração por regras</span>' : ''}
           </div>
           ${tagConfianca(res.confianca, res.grupo_id)}
         </div>
@@ -222,6 +215,7 @@ function renderResultado(res, textoOriginal, origem, options) {
             }
           </h2>
           <p class="cooper-body cooper-decisao__motivo">${escapeHtml(res.motivo || 'Sem motivo detalhado retornado.')}</p>
+          ${res.extracao_por_regras ? '<p class="cooper-label-muted">O resultado é preliminar. As regras não distinguem o papel de cada telefone; confirme as pistas antes de agir.</p>' : ''}
 
           ${
             tracos.length > 0
