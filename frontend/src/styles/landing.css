@@ -1919,3 +1919,49 @@
     border-left: 1px solid #e3e8ee;
   }
 }
+
+/* hero simétrico: mesma margem nos dois lados, colunas de mesma largura */
+.lp-vhero {
+  --lp-vhero-margem: clamp(24px, 4vw, 64px);
+  --lp-vhero-coluna: min(360px, 28vw);
+}
+
+.lp-vhero .lp-vhero__grade,
+.lp-vhero .lp-vhero__base {
+  max-width: none;
+  padding-inline: var(--lp-vhero-margem);
+}
+
+.lp-vhero__esq {
+  flex: 0 0 var(--lp-vhero-coluna);
+  max-width: var(--lp-vhero-coluna);
+}
+
+.lp-vhero__tit {
+  font-size: clamp(38px, 3.6vw, 56px);
+}
+
+.lp-vhero__dir {
+  flex: 0 0 var(--lp-vhero-coluna);
+  max-width: var(--lp-vhero-coluna);
+  display: grid;
+  justify-content: end;
+  align-content: center;
+}
+
+.lp-vhero__pausa {
+  right: var(--lp-vhero-margem);
+}
+
+@media (max-width: 1023px) {
+  .lp-vhero__esq {
+    flex: none;
+    max-width: 520px;
+  }
+}
+
+/* nav alinhada às margens do hero */
+.lp-nav .lp-nav__in {
+  max-width: none;
+  padding-inline: clamp(24px, 4vw, 64px);
+}

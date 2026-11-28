@@ -52,7 +52,15 @@ export async function renderLanding(container, { onAbrirApp }) {
   // --- rede: grafo real, interativo (arrastar + detalhes de relatos e ligações) ---
   let grafo = null
   const onInfo = criarInfoGrafo($('#lp-info'), { fechar: () => grafo?.fecharInfo() })
-  grafo = criarGrafoHero($('#lp-grafo'), { reduzido, onInfo, tema: 'claro', regiao: 'centro' })
+  const canvas = $('#lp-grafo')
+  const limites = () => {
+    const c = canvas.getBoundingClientRect()
+    const esq = $('.lp-vhero__esq')?.getBoundingClientRect()
+    const linha = $('.lp-vhero__dir p')?.getBoundingClientRect()
+    if (!esq || !linha || !linha.width) return null
+    return { esq: esq.right - c.left, dir: linha.left - c.left }
+  }
+  grafo = criarGrafoHero(canvas, { reduzido, onInfo, tema: 'claro', regiao: 'centro', limites })
   const btnPausa = $('#lp-pausa')
   if (reduzido) btnPausa.hidden = true
   btnPausa.addEventListener('click', () => {
