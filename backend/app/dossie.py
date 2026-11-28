@@ -136,8 +136,11 @@ def gerar(gid: str, usar_cache: bool = True) -> Optional[Dossie]:
         return Dossie(grupo_id=gid, secoes=[resumo, chaves], gerado_em=datetime.now().isoformat(timespec="seconds"))
     d = Dossie(grupo_id=gid, secoes=[resumo, modus, chaves, passos],
                gerado_em=datetime.now().isoformat(timespec="seconds"))
-    CACHE.mkdir(parents=True, exist_ok=True)
-    (CACHE / f"{gid}.json").write_text(json.dumps(d.model_dump(), ensure_ascii=False, indent=1), encoding="utf-8")
+    try:
+        CACHE.mkdir(parents=True, exist_ok=True)
+        (CACHE / f"{gid}.json").write_text(json.dumps(d.model_dump(), ensure_ascii=False, indent=1), encoding="utf-8")
+    except OSError as e:  # disco só de leitura (Vercel): devolve o dossiê sem gravar o cache
+        print("dossiê não gravado no cache:", e)
     return d
 
 
