@@ -5,31 +5,33 @@ import RelatoNovo from './screens/RelatoNovo.jsx'
 import Metricas from './screens/Metricas.jsx'
 import { useUsandoMock } from './api.js'
 
+// O painel (P3) é uma página à parte, aberta em outra aba a partir do app principal:
+// /painel, /painel/grupo/:id, /painel/relato-novo, /painel/metricas
+const BASE = '/painel'
+
 const NAV = [
-  ['/painel', 'Painel'],
-  ['/relato-novo', 'Relato novo'],
-  ['/metricas', 'Métricas'],
+  [BASE, 'Painel'],
+  [`${BASE}/relato-novo`, 'Relato novo'],
+  [`${BASE}/metricas`, 'Métricas'],
 ]
 
 function parseLocation() {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
-  const decoded = decodeURIComponent(path).toLowerCase()
+  const resto = path.toLowerCase().startsWith(BASE) ? path.slice(BASE.length) || '/' : path
+  const decoded = decodeURIComponent(resto).toLowerCase()
 
-  if (decoded === '/' || decoded === '/painel') {
-    return { tela: 'painel', grupoId: null, path: '/painel' }
-  }
   if (decoded.startsWith('/grupo/') || decoded.startsWith('/grupos/')) {
-    const parts = path.split('/')
+    const parts = resto.split('/')
     const id = parts[2] ? decodeURIComponent(parts[2]) : null
-    return { tela: 'grupo', grupoId: id, path: `/grupo/${id || ''}` }
+    return { tela: 'grupo', grupoId: id, path: `${BASE}/grupo/${id || ''}` }
   }
-  if (decoded === '/relato-novo' || decoded === '/relato' || decoded === '/relato novo') {
-    return { tela: 'relato', grupoId: null, path: '/relato-novo' }
+  if (decoded === '/relato-novo' || decoded === '/relato') {
+    return { tela: 'relato', grupoId: null, path: `${BASE}/relato-novo` }
   }
   if (decoded === '/metricas' || decoded === '/metrica') {
-    return { tela: 'metricas', grupoId: null, path: '/metricas' }
+    return { tela: 'metricas', grupoId: null, path: `${BASE}/metricas` }
   }
-  return { tela: 'painel', grupoId: null, path: '/painel' }
+  return { tela: 'painel', grupoId: null, path: BASE }
 }
 
 export default function App() {
@@ -41,11 +43,6 @@ export default function App() {
       setRota(parseLocation())
     }
     window.addEventListener('popstate', onPopState)
-
-    // Se estiver na raiz "/", atualiza a barra para "/painel" sem criar entrada no histórico
-    if (window.location.pathname === '/' || window.location.pathname === '') {
-      window.history.replaceState({}, '', '/painel')
-    }
 
     return () => window.removeEventListener('popstate', onPopState)
   }, [])
@@ -59,17 +56,17 @@ export default function App() {
   }
 
   const irParaGrupo = (grupoId) => {
-    navegar(`/grupo/${encodeURIComponent(grupoId)}`)
+    navegar(`${BASE}/grupo/${encodeURIComponent(grupoId)}`)
   }
 
   const ativo =
     rota.tela === 'grupo'
-      ? '/painel'
+      ? BASE
       : rota.tela === 'relato'
-        ? '/relato-novo'
+        ? `${BASE}/relato-novo`
         : rota.tela === 'metricas'
-          ? '/metricas'
-          : '/painel'
+          ? `${BASE}/metricas`
+          : BASE
 
   return (
     <div className="app">
@@ -77,7 +74,7 @@ export default function App() {
         <div
           className="brand"
           style={{ cursor: 'pointer' }}
-          onClick={() => navegar('/painel')}
+          onClick={() => navegar(BASE)}
         >
           <img src="/cooper-simbolo-branco.svg" width="30" height="30" alt="" />
           <span>cooper</span>
@@ -115,7 +112,7 @@ export default function App() {
       <main className="main">
         {rota.tela === 'painel' && <Painel abrirGrupo={irParaGrupo} />}
         {rota.tela === 'grupo' && (
-          <Grupo id={rota.grupoId} voltar={() => navegar('/painel')} />
+          <Grupo id={rota.grupoId} voltar={() => navegar(BASE)} />
         )}
         {rota.tela === 'relato' && <RelatoNovo abrirGrupo={irParaGrupo} />}
         {rota.tela === 'metricas' && <Metricas />}
