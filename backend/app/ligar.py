@@ -132,8 +132,7 @@ def pistas(e: Extracao) -> Pistas:
         tel = nz.telefone(_v(a.telefone_contato))
         if tel:
             p.tracos["telefone_contato"].add(tel)
-        ln = nz.link(_v(a.link_perfil))
-        if ln:
+        for ln in nz.links(_v(a.link_perfil)):
             p.tracos["link_perfil"].add(ln)
         nm = _nome_completo(a.nome_atendente)
         if nm:

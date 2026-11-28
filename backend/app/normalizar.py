@@ -98,6 +98,19 @@ def link(s: Optional[str]) -> Optional[str]:
     return "site:" + dominio
 
 
+def links(s: Optional[str]) -> list[str]:
+    """Um campo pode trazer vários links ("@perfil, site.com.br" ou "@perfil e site.com"): normaliza cada um."""
+    if not s:
+        return []
+    partes = re.split(r"\s*(?:,|;|\s+e\s+|\s+ou\s+|\s+/\s+)\s*", s.strip())
+    out = []
+    for p in partes:
+        n = link(p)
+        if n and n not in out:
+            out.append(n)
+    return out
+
+
 def protocolo_formato(s: Optional[str]) -> Optional[str]:
     """SEG-482913 → 'SEG-NNNNNN'; 2026/123456 → 'NNNN/NNNNNN'. Mesmo formato = traço de kit (0,5)."""
     if not s:

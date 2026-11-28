@@ -136,3 +136,11 @@ def test_dossie_em_cache_de_outro_grupo_e_ignorado(tmp_path, monkeypatch):
     (tmp_path / "G-09.json").write_text(json.dumps(d.model_dump()), encoding="utf-8")
     assert dossie.ler_cache("G-09", {"R-001", "R-002"}) is not None
     assert dossie.ler_cache("G-09", {"R-001", "R-003"}) is None
+
+
+def test_campo_com_varios_links():
+    assert nz.links("@megaofertas.celulares, megaofertascelulares.com.br") == [
+        "perfil:megaofertas.celulares", "site:megaofertascelulares.com.br"]
+    assert nz.links("@loja e www.loja.com.br/x") == ["perfil:loja", "site:loja.com.br"]
+    assert nz.links("https://token-seguranca.net/validar") == ["site:token-seguranca.net"]
+    assert nz.links(None) == []
