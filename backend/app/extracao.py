@@ -78,7 +78,7 @@ def _gemini(prompt: str, esquema: dict) -> dict:
     modelo = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     # no lote offline vale esperar; numa requisição (Vercel) LLM_TENTATIVAS/LLM_ESPERA_MAX baixos
     # fazem o erro chegar rápido e o POST /relatos cair na regex antes do timeout
-    tentativas = int(os.environ.get("LLM_TENTATIVAS", "6"))
+    tentativas = max(1, int(os.environ.get("LLM_TENTATIVAS", "6")))  # 0 faria _gemini devolver None
     espera_max = float(os.environ.get("LLM_ESPERA_MAX", "30"))
     for tentativa in range(tentativas):
         try:
