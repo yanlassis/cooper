@@ -1,8 +1,9 @@
 import '../../styles/landing.css'
-import { buscarGrupos, buscarMetricas, enviarRelato, verificarSaude } from '../../api/cooperApi.js'
+import { buscarGrupos, buscarMetricas, enviarRelato } from '../../api/cooperApi.js'
 import { EXEMPLOS_AO_VIVO } from '../../dados/exemplosAoVivo.js'
 import { escapeHtml } from '../../escapeHtml.js'
 import { criarGrafoHero } from './grafoHero.js'
+import { criarInfoGrafo } from './infoGrafo.js'
 import { montarMovimento, rolarNumero } from './movimento.js'
 import { landingHtml } from './secoes.js'
 
@@ -52,14 +53,10 @@ export async function renderLanding(container, { onAbrirApp }) {
 
   separarPalavras($('#lp-manifesto'))
 
-  // --- hero: grafo real + legenda do grupo em destaque ---
-  const grafo = criarGrafoHero($('#lp-grafo'), {
-    reduzido,
-    onDestaque: (g) => {
-      $('#lp-legenda-nome').textContent = `${g.id} · ${g.rotulo}`
-      $('#lp-legenda-val').textContent = brl(g.prejuizo)
-    },
-  })
+  // --- hero: grafo real, interativo (arrastar + detalhes de relatos e ligações) ---
+  let grafo = null
+  const onInfo = criarInfoGrafo($('#lp-info'), { fechar: () => grafo?.fecharInfo() })
+  grafo = criarGrafoHero($('#lp-grafo'), { reduzido, onInfo })
   const btnPausa = $('#lp-pausa')
   if (reduzido) btnPausa.hidden = true
   btnPausa.addEventListener('click', () => {
@@ -88,15 +85,6 @@ export async function renderLanding(container, { onAbrirApp }) {
     })
   })
 
-  // --- status da API ---
-  verificarSaude().then((s) => {
-    const ponto = $('#lp-status-ponto')
-    const txt = $('#lp-status-txt')
-    if (!ponto) return
-    ponto.classList.toggle('is-off', !s?.ok)
-    txt.textContent = s?.ok ? 'API ao vivo · extração por LLM' : 'API offline · dados de demonstração'
-  })
-
   // --- grafo e fatos do manifesto (GET /grupos) ---
   buscarGrupos('completo')
     .then(({ data }) => {
@@ -114,7 +102,7 @@ export async function renderLanding(container, { onAbrirApp }) {
       mov.atualizar()
     })
     .catch(() => {
-      $('#lp-legenda-nome').textContent = 'Grafo indisponível'
+      $('#lp-grafo').hidden = true
     })
 
   // --- métricas (GET /metricas) ---
