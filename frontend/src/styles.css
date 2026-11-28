@@ -1278,3 +1278,15 @@ h2 { letter-spacing: -0.03em; }
   .mrow { padding: 5px 0; }
   .grupo-tela .timeline-card .card-head .muted { display: none; }
 }
+
+/* ============ barra lateral mais estreita: mais espaço para o conteúdo ============ */
+@media (min-width: 901px) {
+  .app { grid-template-columns: 184px minmax(0, 1fr); }
+  .side { padding: 18px 10px; }
+  .brand { padding: 0 6px; }
+  .brand span { font-size: 20px; }
+  .nav button { padding: 8px 10px; font-size: 14px; }
+  .nav button small, .nav button .muted, .nav button span:not(:first-child) { font-size: 11px; }
+  .side-foot { font-size: 12px; padding: 0 6px; }
+  .main { padding-left: 28px; padding-right: 28px; }
+}
