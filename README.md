@@ -2,7 +2,7 @@
 
 **O Cooper lê relatos de vítimas de golpe no Pix, extrai as pistas com o trecho de onde cada uma saiu e liga os relatos da mesma quadrilha, mesmo quando ela troca de conta laranja.**
 
-> Projeto desenvolvido em um dia, na hackathon de **28/11/2026** (track **Segurança**), do zero, neste repositório. É um protótipo de pesquisa: os dados são fictícios e os números abaixo foram medidos com eles. Não é um produto em produção.
+> Projeto desenvolvido em um dia no **[Hack IA Brasil](https://www.hackiabrasil.com/)**, hackathon realizada em **28/11/2026** na Medway, em João Pessoa, pela **IA Brasil**, **Trilha** e **Cognition** (track **Segurança**). Foi feito do zero, neste repositório. É um protótipo: os dados são fictícios e os números abaixo foram medidos com eles. Não é um produto em produção.
 
 **Demo online:** https://cooper-five-pi.vercel.app (API em `/api`, documentação em [`/api/docs`](https://cooper-five-pi.vercel.app/api/docs))
 
@@ -14,7 +14,6 @@
 - [O que o Cooper faz](#o-que-o-cooper-faz)
 - [Resultados](#resultados)
 - [Como funciona](#como-funciona)
-- [Como rodar](#como-rodar)
 - [Teste rápido da demo](#teste-rápido-da-demo)
 - [Dados sintéticos e gabarito](#dados-sintéticos-e-gabarito)
 - [Teste com relatos escritos à mão (kit do dia)](#teste-com-relatos-escritos-à-mão-kit-do-dia)
@@ -95,43 +94,11 @@ relato ──LLM──> pistas com evidência ──código──> normaliza ─
 
 Os parâmetros da ligação são calibrados **só nos 80% de treino** (`backend/app/calibrar.py`) e salvos em `dados/calibracao.json`. A API só lê esse arquivo.
 
-## Como rodar
-
-Pré-requisitos: Python 3.11+ e Node 20+. O `uv` é opcional (se existir, o `setup` usa). **Não precisa de chave de API.**
-
-```bash
-make setup   # cria .venv e instala as dependências do Python e do front
-make api     # API em http://localhost:8000 (docs em /docs)
-make front   # front em http://localhost:5173
-```
-
-**No Windows** (sem `make`), no PowerShell, a partir da pasta do repositório:
-
-```powershell
-python -m venv .venv; .venv\Scripts\python -m pip install -r requirements.txt; cd frontend; npm install; cd ..
-.venv\Scripts\python -m uvicorn backend.app.main:app --port 8000     # API em http://localhost:8000
-cd frontend; npm run dev                                               # em outro terminal: front em http://localhost:5173
-```
-
-**Modo sem chave:** os relatos reescritos (`dados/relatos.json` e `cache/reescrita/`), as extrações (`cache/extracao/`) e os dossiês (`cache/dossie/`) estão commitados. Sem `.env`, tudo sai do cache. O relato novo cai na extração por regex.
-
-Pra chamar os modelos de novo, copie `.env.example` para `.env` e preencha `GEMINI_API_KEY` (ou `ANTHROPIC_API_KEY` com `S1_LLM=anthropic`).
-
-Outros comandos:
-
-```bash
-make test        # testes (normalização, ligação, métricas, kits)
-make metricas    # os dois modos nos 20% de teste, com a extração do gabarito
-make numeros     # todos os números deste README, com a extração real do LLM (cache)
-```
-
-No Windows, troque `make test` por `.venv\Scripts\python -m pytest -q backend/tests` e `.venv/bin/python` por `.venv\Scripts\python`.
-
 ## Teste rápido da demo
 
 1. Abra o site e entre no app. No **Painel**, alterne **"só chave" × "chave + traços"**: 11 grupos pequenos viram 3 quadrilhas inteiras.
 2. Abra um grupo, por exemplo "Falsa central — Ricardo Menezes". Ali aparecem os relatos com a evidência grifada, a linha do tempo das contas laranja e o chip "laranja provável". Clique em **Gerar dossiê** e depois numa citação `[R-xxx]`.
-3. Em **Relato novo**, cole um relato de [`dados/ao_vivo.json`](dados/ao_vivo.json) ou escreva um com as suas palavras a partir de um [cartão do jurado](docs/cartoes-jurado.md). O resultado mostra o grupo, o motivo e a confiança. Um relato sem traço em comum deve dar "caso novo", e isso também é acerto: o Cooper não inventa ligação.
+3. Em **Relato novo**, cole um relato de [`dados/ao_vivo.json`](dados/ao_vivo.json) ou escreva um com as suas palavras. O resultado mostra o grupo, o motivo e a confiança. Um relato sem traço em comum deve dar "caso novo", e isso também é acerto: o Cooper não inventa ligação.
 4. Em **Métricas**, veja os dois modos lado a lado nos 20% de teste.
 
 ## Dados sintéticos e gabarito
@@ -246,7 +213,7 @@ backend/app/calibrar.py   calibração nos 80% de treino
 dados/                    gerador, gabarito, relatos, split, calibração, kit do dia
 cache/                    reescrita, extração e dossiê (commitados)
 frontend/                 Vite + cytoscape
-docs/                     contrato das rotas, roteiro do pitch, cartões do jurado
+docs/contrato.md          resumo das rotas
 ```
 
 ## Modelos e ferramentas
@@ -258,9 +225,9 @@ docs/                     contrato das rotas, roteiro do pitch, cartões do jura
 
 ## Time
 
-Feito na hackathon de 28/11/2026 por:
+Feito no Hack IA Brasil, em 28/11/2026, por:
 
-- **Yan** ([@yanlassis](https://github.com/yanlassis)): repositório, dados, ligação e métricas; apresentou o pitch.
+- **Yan** ([@yanlassis](https://github.com/yanlassis)): repositório, dados, ligação e métricas.
 - **Pietro** ([@pietrotoledo](https://github.com/pietrotoledo)): backend e extração.
 - **Gregol** ([@gabrielgregol](https://github.com/gabrielgregol)): front-end.
 - **Gabre** ([@leitecavalcanti-lab](https://github.com/leitecavalcanti-lab)): front, testes e QA.
